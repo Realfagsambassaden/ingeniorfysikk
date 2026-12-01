@@ -2,6 +2,7 @@
 title: "Kapasitans"
 tema: kondensatorer
 undertema: kapasitans
+begreper: ["kondensator", "kondensatoren", "kapasitans", "kapasitansen", "platekondensator"]
 ---
 
 <!-- video: kommer (videoer/ingeniorfysikk/13-01-kapasitans) -->

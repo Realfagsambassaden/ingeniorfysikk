@@ -2,6 +2,7 @@
 title: "Satellitter og baner"
 tema: gravitasjon
 undertema: satellitter
+begreper: ["omløpstid", "omløpstiden", "unnslippingsfart", "unnslippingsfarten", "Keplers lover", "Keplers 3. lov"]
 ---
 
 <!-- video: kommer (videoer/ingeniorfysikk/07-02-satellitter-og-baner) -->

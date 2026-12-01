@@ -2,6 +2,7 @@
 title: "Emf og indre resistans"
 tema: kretser
 undertema: emf
+begreper: ["elektromotorisk spenning", "indre resistans", "polspenning", "polspenningen"]
 ---
 
 <!-- video: kommer (videoer/ingeniorfysikk/14-03-emf-og-indre-resistans) -->

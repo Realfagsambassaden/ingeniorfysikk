@@ -2,6 +2,7 @@
 title: "Størrelser og enheter"
 tema: storrelser-og-enheter
 undertema: si
+begreper: ["SI-systemet", "SI-enhet", "SI-enheter", "grunnenhet", "grunnenheter", "dimensjonsanalyse"]
 ---
 
 {{< video https://www.youtube.com/watch?v=N2us1vvGqfY >}}

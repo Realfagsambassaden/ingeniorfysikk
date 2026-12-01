@@ -2,6 +2,7 @@
 title: "Volumstrøm og kontinuitetslikningen"
 tema: stromning
 undertema: kontinuitet
+begreper: ["volumstrøm", "volumstrømmen", "kontinuitetslikningen", "massestrøm"]
 ---
 
 {{< video https://www.youtube.com/watch?v=tZ6qrCHnFaE >}}

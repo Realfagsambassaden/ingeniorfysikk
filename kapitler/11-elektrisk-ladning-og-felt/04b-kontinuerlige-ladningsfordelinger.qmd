@@ -2,6 +2,7 @@
 title: "Felt fra kontinuerlige ladningsfordelinger"
 tema: elektrisk-felt
 undertema: ladningsfordelinger
+begreper: ["ladningstetthet", "linjeladning", "flateladning", "kontinuerlig ladningsfordeling"]
 ---
 
 <!-- tillegg: Claude -->

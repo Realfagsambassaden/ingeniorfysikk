@@ -2,6 +2,7 @@
 title: "Vinkelfart og vinkelakselerasjon"
 tema: rotasjon
 undertema: rotasjonskinematikk
+begreper: ["vinkelfart", "vinkelfarten", "vinkelakselerasjon", "vinkelakselerasjonen"]
 ---
 
 <!-- video: kommer (videoer/ingeniorfysikk/06-01-rotasjonskinematikk) -->

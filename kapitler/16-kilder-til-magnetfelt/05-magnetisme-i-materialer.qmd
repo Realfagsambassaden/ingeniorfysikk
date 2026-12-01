@@ -2,6 +2,7 @@
 title: "Magnetisme i materialer"
 tema: kilder-magnetfelt
 undertema: materialer
+begreper: ["ferromagnetisme", "ferromagnetisk", "paramagnetisk", "diamagnetisk", "permeabilitet", "hysterese", "Curie-temperaturen"]
 ---
 
 <!-- tillegg: Claude -->

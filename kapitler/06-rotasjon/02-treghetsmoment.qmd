@@ -3,6 +3,7 @@ title: "Treghetsmoment og rotasjonsenergi"
 tema: rotasjon
 undertema: treghetsmoment
 aliases: ["02-treghetsmoment-og-massesenter.html"]
+begreper: ["treghetsmoment", "treghetsmomentet", "rotasjonsenergi", "Steiners sats", "parallellakseteoremet"]
 ---
 
 <!-- video: kommer (videoer/ingeniorfysikk/06-02-treghetsmoment) -->

@@ -2,6 +2,7 @@
 title: "Viskositet og Reynolds' tall"
 tema: stromning
 undertema: viskositet
+begreper: ["viskositet", "viskositeten", "Reynolds' tall", "Reynoldstallet", "Reynolds tall", "laminær strømning", "turbulent strømning"]
 ---
 
 <!-- video: kommer (videoer/ingeniorfysikk/08-06-viskositet-og-reynolds-tall) -->

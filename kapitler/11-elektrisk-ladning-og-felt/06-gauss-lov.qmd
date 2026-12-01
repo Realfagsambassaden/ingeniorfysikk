@@ -2,6 +2,7 @@
 title: "Elektrisk fluks og Gauss' lov"
 tema: elektrisk-felt
 undertema: gauss
+begreper: ["Gauss' lov", "elektrisk fluks", "gaussflate"]
 ---
 
 <!-- video: kommer (videoer/ingeniorfysikk/11-06-gauss-lov) -->

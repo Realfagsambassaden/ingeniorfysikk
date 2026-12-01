@@ -2,6 +2,7 @@
 title: "Tvungne svingninger og resonans"
 tema: svingninger
 undertema: tvungen
+begreper: ["resonans", "resonansfrekvens", "resonansfrekvensen", "tvungen svingning", "tvungne svingninger"]
 ---
 
 <!-- video: kommer (videoer/ingeniorfysikk/09-04-tvungne-svingninger) -->
@@ -149,7 +150,7 @@ Ved resonans er farten i fase med kraften. Vis at den gjennomsnittlige effekten 
 
 :::
 
-::: {.oppgave tittel="Lekeapparatet" variabler="m=30:70:5 F0=60:150:10 w=0.8:2.5:0.1 A=0.3:1.5:0.1" avledet="w0=sqrt(100/m); b=sqrt(abs((F0/A)^2-(100-m*w^2)^2))/w; Ar=F0/(b*w0)" krav="(F0/A)^2>(100-m*w^2)^2+1; abs(w-w0)>0.15; b>5; Ar<6"}
+::: {.oppgave tittel="Lekeapparatet" variabler="m=30:70:5 F0=60:150:10 w=0.8:2.5:0.1 A=0.3:1.5:0.1" avledet="w0=sqrt(100/m); b=sqrt(abs((F0/A)^2-(100-m*w^2)^2))/w; Ar=F0/(b*w0)" krav="(F0/A)^2>(100-m*w^2)^2+1; abs(w-w0)>0.15; b>5; Ar<2"}
 <!-- tillegg: Claude -->
 Et lekeapparat med barn har samlet masse {{m}} kg og henger i en fjær med fjærkonstant $100\ \mathrm{N/m}$. En demper gir kraften $-b\dot x$, og en ytre kraft $F(t) = {{F0}}\sin(\omega t)$ (i newton) driver apparatet med $\omega = {{w}}$ rad/s.
 

@@ -2,6 +2,7 @@
 title: "Solenoide"
 tema: kilder-magnetfelt
 undertema: solenoide
+begreper: ["solenoide", "solenoiden", "toroide"]
 ---
 
 <!-- video: kommer (videoer/ingeniorfysikk/16-04-solenoide) -->

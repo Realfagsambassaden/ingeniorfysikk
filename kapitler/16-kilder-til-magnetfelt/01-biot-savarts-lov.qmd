@@ -2,6 +2,7 @@
 title: "Biot–Savarts lov"
 tema: kilder-magnetfelt
 undertema: biot-savart
+begreper: ["Biot–Savarts lov", "Biot-Savarts lov"]
 ---
 
 <!-- video: kommer (videoer/ingeniorfysikk/16-01-biot-savarts-lov) -->

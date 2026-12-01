@@ -2,6 +2,7 @@
 title: "Bevegelseslikningene for konstant akselerasjon"
 tema: kinematikk
 undertema: konstant-akselerasjon
+begreper: ["bevegelseslikningene", "bevegelseslikningen", "konstant akselerasjon", "fritt fall"]
 ---
 
 {{< video https://www.youtube.com/watch?v=1rukKt6DYr0 >}}

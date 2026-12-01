@@ -2,6 +2,7 @@
 title: "Energi i en kondensator"
 tema: kondensatorer
 undertema: energi-felt
+begreper: ["energitetthet", "energien i en kondensator"]
 ---
 
 <!-- video: kommer (videoer/ingeniorfysikk/13-03-energi-i-kondensator) -->

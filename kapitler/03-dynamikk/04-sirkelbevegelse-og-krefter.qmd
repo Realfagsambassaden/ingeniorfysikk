@@ -2,6 +2,7 @@
 title: "Newtons 2. lov i sirkelbevegelse"
 tema: sirkelbevegelse
 undertema: sirkel-krefter
+begreper: ["sentripetalkraft", "sentripetalkraften"]
 ---
 
 <!-- video: kommer (videoer/ingeniorfysikk/03-04-sirkelbevegelse-og-krefter) -->

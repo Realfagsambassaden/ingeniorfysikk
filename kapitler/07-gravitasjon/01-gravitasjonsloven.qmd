@@ -2,6 +2,7 @@
 title: "Newtons gravitasjonslov"
 tema: gravitasjon
 undertema: gravitasjonsloven
+begreper: ["gravitasjonsloven", "Newtons gravitasjonslov", "gravitasjonskonstanten", "gravitasjonskraft", "gravitasjonskraften"]
 ---
 
 <!-- video: kommer (videoer/ingeniorfysikk/07-01-gravitasjonsloven) -->

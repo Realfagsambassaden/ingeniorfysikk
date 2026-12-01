@@ -2,6 +2,7 @@
 title: "Strømning i rør: tap og Moody-diagrammet"
 tema: stromning
 undertema: rortap
+begreper: ["Moody-diagrammet", "friksjonsfaktor", "friksjonsfaktoren", "tapshøyde", "tapshøyden", "Colebrooks likning", "Haalands formel", "tapskoeffisient"]
 ---
 
 {{< video https://www.youtube.com/watch?v=UAEZfgxVHZ8 >}}

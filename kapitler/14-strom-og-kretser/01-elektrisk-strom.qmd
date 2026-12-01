@@ -2,6 +2,7 @@
 title: "Elektrisk strøm"
 tema: kretser
 undertema: strom-spenning
+begreper: ["elektrisk strøm", "strømtetthet", "strømtettheten", "driftfart", "driftfarten"]
 ---
 
 <!-- video: kommer (videoer/ingeniorfysikk/14-01-elektrisk-strom) -->

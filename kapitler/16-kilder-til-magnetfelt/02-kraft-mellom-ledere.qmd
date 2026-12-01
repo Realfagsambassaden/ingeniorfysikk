@@ -2,6 +2,7 @@
 title: "Kraft mellom ledere"
 tema: kilder-magnetfelt
 undertema: ledere
+begreper: ["kraft mellom ledere", "kraft mellom to ledere"]
 ---
 
 <!-- video: kommer (videoer/ingeniorfysikk/16-02-kraft-mellom-ledere) -->

@@ -2,6 +2,7 @@
 title: "RC-kretser"
 tema: kretser
 undertema: rc
+begreper: ["RC-krets", "RC-kretsen", "tidskonstant", "tidskonstanten"]
 ---
 
 <!-- video: kommer (videoer/ingeniorfysikk/14-06-rc-kretser) -->

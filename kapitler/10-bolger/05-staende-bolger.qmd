@@ -2,6 +2,7 @@
 title: "Stående bølger"
 tema: bolger-og-lyd
 undertema: staende
+begreper: ["stående bølge", "stående bølger", "grunnfrekvens", "grunnfrekvensen"]
 ---
 
 <!-- video: kommer (videoer/ingeniorfysikk/10-05-staende-bolger) -->

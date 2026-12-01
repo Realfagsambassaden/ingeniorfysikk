@@ -2,6 +2,7 @@
 title: "Kraft på ladning i bevegelse"
 tema: magnetisme
 undertema: kraft-ladning
+begreper: ["Lorentzkraften", "Lorentz-kraften", "magnetisk kraft", "massespektrometer", "syklotron", "Hall-effekten", "hastighetsvelger"]
 ---
 
 <!-- video: kommer (videoer/ingeniorfysikk/15-02-kraft-pa-ladning) -->

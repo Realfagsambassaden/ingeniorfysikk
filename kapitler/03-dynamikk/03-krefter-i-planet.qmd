@@ -3,6 +3,7 @@ title: "Krefter i planet: skråplan og kraftdiagram"
 tema: newtons-lover
 undertema: krefter-i-planet
 aliases: ["02-krefter-i-planet.html"]
+begreper: ["skråplan", "kraftdiagram"]
 ---
 
 {{< video https://www.youtube.com/watch?v=yUWWR755VEY >}}

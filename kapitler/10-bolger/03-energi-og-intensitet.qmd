@@ -2,6 +2,7 @@
 title: "Energi og intensitet"
 tema: bolger-og-lyd
 undertema: bolgeenergi
+begreper: ["intensiteten"]
 ---
 
 <!-- video: kommer (videoer/ingeniorfysikk/10-03-energi-og-intensitet) -->
@@ -133,7 +134,7 @@ $5.0\cdot10^{-9}\ \mathrm{m}$
 :::
 :::
 
-::: {.oppgave tittel="Strengvibratoren" variabler="L=1.0:3.0:0.5 m=30:100:5 S=50:120:5 f=40:120:10 A=0.5:3.0:0.5" avledet="mu=m/1000/L; v=sqrt(S/mu); w=2*pi*f; P=0.5*mu*w^2*(A/100)^2*v; E=0.5*mu*w^2*(A/100)^2*v/f" krav="P<300"}
+::: {.oppgave tittel="Strengvibratoren" variabler="L=1.0:3.0:0.5 m=30:100:5 S=50:120:5 f=40:120:10 A=0.5:3.0:0.5" avledet="mu=m/1000/L; v=sqrt(S/mu); w=2*pi*f; P=0.5*mu*w^2*(A/100)^2*v; E=0.5*mu*w^2*(A/100)^2*v/f" krav="P<50"}
 <!-- tillegg: Claude -->
 En streng er {{L}} m lang og har masse {{m}} g. Den strammes med {{S}} N og drives av en vibrator med frekvens {{f}} Hz, slik at det går en sinusbølge med amplitude {{A}} cm bortover strengen.
 

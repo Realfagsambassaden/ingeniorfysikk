@@ -2,6 +2,7 @@
 title: "Generator og motor"
 tema: induksjon
 undertema: generator
+begreper: ["vekselstrømgenerator"]
 ---
 
 <!-- video: kommer (videoer/ingeniorfysikk/17-03-generator-og-motor) -->

@@ -2,6 +2,7 @@
 title: "Effekt"
 tema: arbeid-og-energi
 undertema: effekt
+begreper: ["virkningsgrad"]
 ---
 
 <!-- video: kommer (videoer/ingeniorfysikk/04-03-effekt) -->

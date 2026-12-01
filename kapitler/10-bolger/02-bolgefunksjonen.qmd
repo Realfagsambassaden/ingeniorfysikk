@@ -2,6 +2,7 @@
 title: "Bølgefunksjonen og bølgefart"
 tema: bolger-og-lyd
 undertema: bolgefart
+begreper: ["bølgefunksjonen", "bølgefart", "bølgefarten", "bølgetall", "bølgetallet", "bølgelikningen"]
 ---
 
 <!-- video: kommer (videoer/ingeniorfysikk/10-02-bolgefunksjonen) -->
@@ -173,7 +174,7 @@ $\lambda =$ {{lam}} m, $T =$ {{T}} s, $v =$ {{v}} m/s, $v_{y,\text{maks}} =$ {{v
 :::
 :::
 
-::: {.oppgave tittel="Tynn og tykk streng" variabler="mu=2.0:8.0:0.5 n=2.0:5.0:0.5 S=40:120:5" avledet="v=sqrt(S/(mu/1000)); S2=n*S"}
+::: {.oppgave tittel="Tynn og tykk streng" variabler="mu=2.0:8.0:0.5 n=1.5:3.0:0.5 S=40:120:5" krav="n*S<250" avledet="v=sqrt(S/(mu/1000)); S2=n*S"}
 <!-- tillegg: Claude -->
 To strenger på en bassgitar har lineær massetetthet {{mu}} g/m og {{n}} ganger så mye.
 

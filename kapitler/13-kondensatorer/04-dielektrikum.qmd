@@ -2,6 +2,7 @@
 title: "Dielektrikum"
 tema: kondensatorer
 undertema: dielektrikum
+begreper: ["dielektrikum", "dielektrisitetskonstant", "dielektrisitetskonstanten", "permittivitet"]
 ---
 
 <!-- video: kommer (videoer/ingeniorfysikk/13-04-dielektrikum) -->

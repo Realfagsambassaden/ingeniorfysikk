@@ -2,6 +2,7 @@
 title: "Superposisjon og interferens"
 tema: bolger-og-lyd
 undertema: interferens
+begreper: ["superposisjon", "superposisjonsprinsippet", "interferens", "konstruktiv interferens", "destruktiv interferens"]
 ---
 
 <!-- video: kommer (videoer/ingeniorfysikk/10-04-interferens) -->

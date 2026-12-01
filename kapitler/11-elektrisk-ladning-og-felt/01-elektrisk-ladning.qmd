@@ -3,6 +3,7 @@ title: "Elektrisk ladning"
 tema: elektrisk-felt
 undertema: ladning
 aliases: ["../07-elektrisk-ladning-og-felt/01-elektrisk-ladning.html"]
+begreper: ["elektrisk ladning", "elementærladningen", "ladningsbevaring", "influens"]
 ---
 
 <!-- tillegg: Claude: notasjon v2 (desimalpunktum; konstantene k_e, G, m_e, m_p og µ i rett skrift) -->

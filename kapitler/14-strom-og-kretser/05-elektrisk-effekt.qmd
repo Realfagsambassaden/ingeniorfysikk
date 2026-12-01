@@ -2,6 +2,7 @@
 title: "Elektrisk effekt og energi"
 tema: kretser
 undertema: effekt
+begreper: ["elektrisk effekt", "kilowattime"]
 ---
 
 <!-- video: kommer (videoer/ingeniorfysikk/14-05-elektrisk-effekt) -->
