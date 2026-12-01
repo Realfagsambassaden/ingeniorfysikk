@@ -101,4 +101,35 @@ $2IRB$
 :::
 :::
 
+::: {.oppgave tittel="Fra ladning til leder"}
+<!-- tillegg: Claude -->
+Vis at kraften på en rett leder med lengde $l$ og strøm $I$ i et homogent magnetfelt er $\vec F = I\vec l\times\vec B$. Start fra kraften $\vec F = q\vec v\times\vec B$ på én ladning.
+
+::: {.fasit}
+Se løsningen
+:::
+:::
+
+::: {.oppgave tittel="Last opp skråplanet med magnetkraft" variabler="th=10:40:5 l=0.5:3.0:0.5 B=0.05:0.50:0.05 m=20:200:10" avledet="I=m*g*sind(th)/(l*B)" krav="I<20000"}
+<!-- tillegg: Claude -->
+En metallplate glir uten friksjon over to parallelle metallskinner som ligger på et skråplan med helning {{th}}°. Avstanden mellom skinnene er {{l}} m. Et homogent magnetfelt på {{B}} T står vinkelrett på skråplanet. Plata og lasten har til sammen massen {{m}} kg. Hvor stor strøm må gå gjennom plata for at lasten skal gå oppover skråplanet med konstant fart?
+
+::: {.fasit}
+{{I}} A
+:::
+:::
+
+::: {.oppgave tittel="Skinnekanon mot verdensrommet" variabler="B=0.5:2.0:0.5 I=500:5000:500 l=0.5:2.0:0.5 m=10:100:10" avledet="s=11200^2*m/(2*I*l*B)/1000"}
+<!-- tillegg: Claude -->
+En metallstang med masse $m$ og lengde $l$ glir friksjonsfritt på to vannrette skinner med strømmen $I$ gjennom stanga. Et magnetfelt $B$ står vinkelrett på skinnene og stanga. Se bort fra tyngden og luftmotstanden.
+
+a) Hva er akselerasjonen til stanga?
+
+b) Med $B = {{B}}$ T, $I = {{I}}$ A, $l = {{l}}$ m og $m = {{m}}$ kg: hvor lang må banen være for at stanga skal nå $11.2\ \mathrm{km/s}$ (unnslippingsfarten fra jorda)?
+
+::: {.fasit}
+a) $a = IlB/m$ · b) {{s}} km
+:::
+:::
+
 ::::

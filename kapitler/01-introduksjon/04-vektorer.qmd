@@ -196,4 +196,17 @@ d) Er kraft en vektor?
 
 :::
 
+::: {.oppgave tittel="Regn ut et kryssprodukt" variabler="a1=1:6:1 a2=-3:5:1 a3=1:4:1 b1=1:5:1 b2=-2:5:1" avledet="cx=a2*0-a3*b2; cy=a3*b1-a1*0; cz=a1*b2-a2*b1; C=sqrt(cx^2+cy^2+cz^2)" krav="abs(a1*b2-a2*b1)>0"}
+<!-- tillegg: Claude -->
+Gitt vektorene $\vec A = [{{a1}}, {{a2}}, {{a3}}]$ og $\vec B = [{{b1}}, {{b2}}, 0]$.
+
+a) Regn ut $\vec C = \vec A\times\vec B$.
+
+b) Hvordan henger lengden av $\vec C$ sammen med lengdene av $\vec A$ og $\vec B$? Kontroller med tallene.
+
+::: {.fasit}
+a) $\vec C = [{{cx|h}}, {{cy|h}}, {{cz|h}}]$ · b) $|\vec C| = |\vec A||\vec B|\sin\theta =$ {{C|3}}
+:::
+:::
+
 ::::

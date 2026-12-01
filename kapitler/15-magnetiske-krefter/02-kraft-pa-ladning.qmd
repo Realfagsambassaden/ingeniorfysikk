@@ -184,4 +184,37 @@ $B = 0.48\ \mathrm{T}$
 :::
 :::
 
+::: {.oppgave tittel="Kraft på et elektron i magnetfelt" variabler="v=0.5:5.0:0.1 B=0.10:2.00:0.05 th=20:90:5" avledet="F=qe*v*1000*B*sind(th)"}
+<!-- tillegg: Claude -->
+Et elektron beveger seg med farten {{v}} km/s i et homogent magnetfelt på {{B}} T. Vinkelen mellom fartsretningen og feltet er {{th}}°.
+
+a) Hvor stor er den magnetiske kraften på elektronet?
+
+b) Hvor stor ville kraften vært om farten var parallell med feltet?
+
+::: {.fasit}
+a) {{F}} N · b) null
+:::
+:::
+
+::: {.oppgave tittel="Elektrisk og magnetisk kraft"}
+<!-- tillegg: Claude -->
+a) Hva er SI-enheten for magnetfelt, uttrykt ved grunnenhetene?
+
+b) Sammenlign kraften fra et elektrisk felt og fra et magnetfelt på en ladet partikkel. Hva er likt, og hva er forskjellig?
+
+::: {.fasit}
+a) $\mathrm{T} = \mathrm{N/(A\,m)} = \mathrm{kg/(A\,s^2)}$ · b) se løsningen
+:::
+:::
+
+::: {.oppgave tittel="Protoner i en sirkelbane" variabler="R=1.0:5.0:0.1 v=1.0:5.0:0.5" avledet="B=mp*v*1e7/(qe*R*1000)"}
+<!-- tillegg: Claude -->
+I en partikkelakselerator holdes protoner i en sirkelbane med radius {{R}} km av magnetfelt vinkelrett på farten. Protonene har farten {{v}} $\cdot 10^7$ m/s. Hvor sterkt må feltet være? (Se bort fra relativistiske effekter.)
+
+::: {.fasit}
+{{B}} T
+:::
+:::
+
 ::::

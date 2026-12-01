@@ -143,4 +143,28 @@ $4.0\ \mathrm{V}$
 :::
 :::
 
+::: {.oppgave tittel="Største kapasitans" variabler="n=3:8:1 C=0.5:5.0:0.5" avledet="Cp=n*C; Cs=C/n"}
+<!-- tillegg: Claude -->
+Du har {{n}} like kondensatorer på {{C}} mF og skal bruke alle. Hvordan kobler du dem for å få størst mulig kapasitans, og hvor stor blir den? Hva blir kapasitansen hvis du i stedet kobler alle i serie?
+
+::: {.fasit}
+Parallell: {{Cp}} mF. Serie: {{Cs}} mF.
+:::
+:::
+
+::: {.oppgave tittel="To i serie, én i parallell" variabler="C1=1.0:6.0:0.5 C2=2.0:10.0:1.0 C3=1.0:5.0:0.5 U=6:24:2" avledet="Cs=C1*C2/(C1+C2); Ct=Cs+C3; Q1=Cs*U; Q3=C3*U; U1=Q1/C1; U2=Q1/C2"}
+<!-- tillegg: Claude -->
+Kondensatorene $C_1 = {{C1}}$ µF og $C_2 = {{C2}}$ µF står i serie. Denne grenen står i parallell med $C_3 = {{C3}}$ µF. Spenningen over hele koblingen er {{U}} V.
+
+a) Hva er den samlede kapasitansen?
+
+b) Hvor stor ladning har hver kondensator?
+
+c) Hva er spenningen over hver kondensator?
+
+::: {.fasit}
+a) {{Ct}} µF · b) $Q_1 = Q_2 =$ {{Q1}} µC, $Q_3 =$ {{Q3}} µC · c) $U_1 =$ {{U1}} V, $U_2 =$ {{U2}} V, $U_3 =$ {{U}} V
+:::
+:::
+
 ::::

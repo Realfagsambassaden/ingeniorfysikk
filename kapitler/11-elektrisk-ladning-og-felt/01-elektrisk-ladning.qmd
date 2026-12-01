@@ -132,4 +132,17 @@ Negativ: elektroner strømmer inn fra jorda mot staven og blir sittende igjen.
 :::
 :::
 
+::: {.oppgave tittel="Ladning med egne ord"}
+<!-- tillegg: Claude -->
+a) Hva er elementærladningen, og hvor stor er den?
+
+b) Hvilken enhet måles ladning i?
+
+c) Hva skiller en leder, en halvleder og en isolator?
+
+::: {.fasit}
+a) Ladningen til et proton, $\mathrm{e} = 1.60\cdot10^{-19}\ \mathrm{C}$ · b) coulomb (C) · c) hvor lett ladningene kan bevege seg
+:::
+:::
+
 ::::

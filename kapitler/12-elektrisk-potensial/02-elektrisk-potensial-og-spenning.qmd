@@ -182,4 +182,50 @@ a) $2.0\cdot10^{5}\ \mathrm{V/m}$ · b) $2.0\ \mathrm{keV}$ · b) $3.2\cdot10^{-
 :::
 :::
 
+::: {.oppgave tittel="Potensialet fra tre ladninger" variabler="q=1.0:5.0:0.5 a=2.0:10.0:1.0" avledet="V=ke*q*1e-9/(a/100)"}
+<!-- tillegg: Claude -->
+To ladninger $+q$ ligger i $(0, a)$ og $(0, -a)$, og en ladning $-q$ ligger i $(-a, 0)$. Her er $q = {{q}}$ nC og $a = {{a}}$ cm.
+
+a) Hvor stort er det elektriske potensialet i origo?
+
+b) Skriv opp potensialet i et vilkårlig punkt $(x, y)$.
+
+::: {.fasit}
+a) {{V}} V · b) $V = k_\mathrm{e}q\left(\dfrac{1}{\sqrt{x^2+(y-a)^2}} + \dfrac{1}{\sqrt{x^2+(y+a)^2}} - \dfrac{1}{\sqrt{(x+a)^2+y^2}}\right)$
+:::
+:::
+
+::: {.oppgave tittel="Kraft, energi, felt og potensial"}
+<!-- tillegg: Claude -->
+a) Hvordan henger elektrisk potensiell energi og elektrisk kraft sammen?
+
+b) Hvordan henger elektrisk potensial og elektrisk felt sammen?
+
+::: {.fasit}
+a) $F_x = -\dfrac{\mathrm{d}U}{\mathrm{d}x}$ · b) $E_x = -\dfrac{\mathrm{d}V}{\mathrm{d}x}$ (og $V = U/q$, $\vec E = \vec F/q$)
+:::
+:::
+
+::: {.oppgave tittel="Elektronet i bilderøret" variabler="d=10:30:2 U=0.5:2.5:0.1" avledet="v=sqrt(2*qe*U*1000/me); E=U*1000/(d/100)/1000" krav="v<0.1*c"}
+<!-- tillegg: Claude -->
+I et gammeldags TV-bilderør akselereres elektroner fra ro mellom to parallelle plater som står {{d}} cm fra hverandre. Spenningen mellom platene er {{U}} kV.
+
+a) Hvor stor fart har elektronet når det når den positive plata?
+
+b) Hvor sterkt er feltet mellom platene?
+
+::: {.fasit}
+a) {{v}} m/s · b) {{E}} kV/m
+:::
+:::
+
+::: {.oppgave tittel="Energien i bilbatteriet" variabler="U=12.0:12.0:1.0 Q=30000:90000:5000" avledet="W=Q*U/1e6"}
+<!-- tillegg: Claude -->
+Et bilbatteri på {{U}} V kan flytte totalt {{Q}} C gjennom kretsen før det er tomt. Hvor mye energi er lagret i batteriet?
+
+::: {.fasit}
+{{W}} MJ
+:::
+:::
+
 ::::

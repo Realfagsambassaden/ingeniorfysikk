@@ -86,4 +86,13 @@ $-3.2\cdot10^{-19}\ \mathrm{C}$ · $2$
 :::
 :::
 
+::: {.oppgave tittel="Blekkskriveren" variabler="m=10:20:1 v0=15:25:1 L=1.0:3.0:0.5 E=5.0:12.0:0.5 y=0.10:0.50:0.05" avledet="q=2*y/1000*m*1e-9*v0^2/(E*1e4*(L/100)^2)"}
+<!-- tillegg: Claude -->
+I en blekkskriver får en blekkdråpe med masse {{m}} µg en ladning $q$ og farten {{v0}} m/s vannrett. Den går mellom to metallplater som er {{L}} cm lange, med et homogent felt {{E}} $\cdot 10^4$ N/C på tvers. Dråpen bøyes av {{y}} mm mens den er mellom platene. Hvor stor er ladningen? Se bort fra tyngden.
+
+::: {.fasit}
+{{q}} C
+:::
+:::
+
 ::::

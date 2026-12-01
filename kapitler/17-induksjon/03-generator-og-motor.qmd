@@ -123,4 +123,17 @@ $2.5\cdot10^{2}\ \mathrm{W}$ · $0.78\ \mathrm{N\,m}$
 :::
 :::
 
+::: {.oppgave tittel="Den håndsveivde generatoren" variabler="N=50:500:50 A=20:200:10 w=10:100:5 B=0.05:0.50:0.05" avledet="E=N*B*A/1e4*w; T=2*pi/w"}
+<!-- tillegg: Claude -->
+En generator har {{N}} vindinger med areal {{A}} cm² som roterer med konstant vinkelfart {{w}} rad/s i et homogent felt på {{B}} T. $\varphi = \omega t$ er vinkelen mellom normalvektoren og feltet.
+
+a) Skriv opp den induserte emsen som funksjon av tiden. Når er den størst?
+
+b) Hvor stor er den største emsen, og hvor lang tid tar ett omløp?
+
+::: {.fasit}
+a) $\mathcal E = NBA\omega\sin\omega t$, størst når normalvektoren står vinkelrett på feltet · b) {{E}} V, {{T}} s
+:::
+:::
+
 ::::

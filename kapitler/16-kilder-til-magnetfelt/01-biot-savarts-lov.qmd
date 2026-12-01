@@ -168,4 +168,17 @@ $8.9\cdot10^{-6}\ \mathrm{T}$, som er $35\ \%$
 :::
 :::
 
+::: {.oppgave tittel="To ledere med strøm samme vei" variabler="d=2.0:10.0:1.0 I=2:20:1" avledet="d2=2*d; B=mu0*I/(2*pi)*(1/(d/100)+1/(2*d/100))*1e6"}
+<!-- tillegg: Claude -->
+To lange, parallelle ledere står {{d}} cm fra hverandre og fører begge strømmen {{I}} A i samme retning.
+
+a) Hvor sterkt er magnetfeltet midt mellom lederne?
+
+b) Hvor sterkt er feltet i et punkt i samme plan, {{d}} cm utenfor den ene lederen (altså {{d2}} cm fra den andre)?
+
+::: {.fasit}
+a) 0 · b) {{B}} µT
+:::
+:::
+
 ::::

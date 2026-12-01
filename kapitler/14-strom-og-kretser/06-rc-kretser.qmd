@@ -134,4 +134,41 @@ Vis at under en fullstendig opplading gjennom en motstand går like mye energi t
 
 :::
 
+::: {.oppgave tittel="RC-krets som lades opp" variabler="R=0.5:5.0:0.5 C=1.0:10.0:1.0 e=10:50:5 t=2:20:1 p=50:95:5" avledet="tau=R*C; I=e/R*exp(-t/tau); tp=-tau*ln(1-p/100)" krav="t<4*tau"}
+<!-- tillegg: Claude -->
+En motstand på {{R}} MΩ, en kondensator på {{C}} µF, et batteri med ems {{e}} V og en bryter er koblet i serie. Kondensatoren er uladet, og bryteren lukkes ved $t = 0$.
+
+a) Hva er tidskonstanten?
+
+b) Hvor stor er strømmen {{t}} s etter at bryteren ble lukket?
+
+c) Hvor lang tid tar det før kondensatoren har {{p}} % av den største ladningen den kan få?
+
+::: {.fasit}
+a) {{tau}} s · b) {{I}} µA · c) {{tp}} s
+:::
+:::
+
+::: {.oppgave tittel="Fra halveringstid til tidskonstant" variabler="th=1.0:20.0:0.5" avledet="tau=th/ln(2)"}
+<!-- tillegg: Claude -->
+En kondensator med ladning $Q_0$ lades ut gjennom en motstand. Etter {{th}} s er ladningen halvert.
+
+a) Hva er tidskonstanten?
+
+b) Skriv opp strømmen og spenningen over kondensatoren som funksjoner av tiden, uttrykt ved $Q_0$, $R$, $C$ og $\tau$.
+
+::: {.fasit}
+a) $\tau = t_{1/2}/\ln2 =$ {{tau}} s · b) $I = \dfrac{Q_0}{RC}e^{-t/\tau}$, $U = \dfrac{Q_0}{C}e^{-t/\tau}$
+:::
+:::
+
+::: {.oppgave tittel="Blinklyset" variabler="e=100:200:10 Uf=60:90:5 R=0.5:5.0:0.5 C=0.10:1.00:0.05" avledet="T=-R*C*ln(1-Uf/e)" krav="Uf<e-10"}
+<!-- tillegg: Claude -->
+En spenningskilde på {{e}} V lader opp en kondensator på {{C}} µF gjennom en motstand på {{R}} MΩ. Over kondensatoren står en glimlampe som leder strøm først når spenningen over den når {{Uf}} V. Da lades kondensatoren ut gjennom lampa nesten momentant, og det blir et lysglimt. Så begynner oppladingen på nytt. Hvor lang tid går det mellom glimtene?
+
+::: {.fasit}
+{{T}} s
+:::
+:::
+
 ::::

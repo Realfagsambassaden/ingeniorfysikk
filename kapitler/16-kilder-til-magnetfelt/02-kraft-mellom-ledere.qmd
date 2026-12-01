@@ -93,4 +93,13 @@ $1.2\cdot10^{-3}\ \mathrm{N/m}$
 :::
 :::
 
+::: {.oppgave tittel="Ledninger som frastøter hverandre" variabler="L=3.0:8.0:0.5 lam=10:50:5 th=6:20:2" avledet="th2=th/2; d=2*L/100*sind(th/2); I=sqrt(2*pi*d*lam/1000*g*tand(th/2)/mu0)"}
+<!-- tillegg: Claude -->
+To lange, parallelle ledninger henger i lette snorer med lengde {{L}} cm fra samme vannrette linje. Hver ledning har massen {{lam}} g per meter, og de fører like store strømmer i motsatte retninger. Snorene danner vinkelen {{th}}° med hverandre ({{th2}}° hver med loddlinjen). Hvor stor er strømmen?
+
+::: {.fasit}
+{{I}} A
+:::
+:::
+
 ::::

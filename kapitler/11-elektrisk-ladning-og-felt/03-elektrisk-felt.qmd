@@ -165,4 +165,43 @@ $3.2\cdot10^{-15}\ \mathrm{N}$
 :::
 :::
 
+::: {.oppgave tittel="Hvor er feltet null?" variabler="n=2:9:1 a=10:50:5" avledet="x=sqrt(n)/(sqrt(n)+1)*a"}
+<!-- tillegg: Claude -->
+To positive punktladninger, $+{{n}}q$ og $+q$, ligger {{a}} cm fra hverandre. Et sted mellom dem er det samlede elektriske feltet null. Hvor langt fra ladningen $+{{n}}q$ ligger dette punktet?
+
+::: {.fasit}
+{{x}} cm
+:::
+:::
+
+::: {.oppgave tittel="Feltvektoren fra en punktladning"}
+<!-- tillegg: Claude -->
+En punktladning $q$ ligger i origo. Punktet $P$ har posisjonsvektoren $\vec r = (x, y)$ og avstanden $r = |\vec r|$ fra origo.
+
+a) Hvilken vei peker $\vec r$?
+
+b) Hvilken vei peker $\vec E$ i $P$ når $q > 0$, og når $q < 0$?
+
+c) Skriv opp $E_x$ og $E_y$ i punktet $P$.
+
+d) En annen ladning $Q$ ligger i $P$. Hvilken vei peker kraften fra $q$ på $Q$ når de har likt fortegn, og når de har motsatt fortegn?
+
+::: {.fasit}
+a) Fra $q$ til $P$ · b) langs $\vec r$ når $q>0$, mot $q$ når $q<0$ · c) $E_x = k_\mathrm{e}qx/r^3$, $E_y = k_\mathrm{e}qy/r^3$ · d) likt fortegn: bort fra $q$; motsatt: mot $q$
+:::
+:::
+
+::: {.oppgave tittel="To ladede kuler i tråder" variabler="m=5:25:1 L=0.50:1.50:0.10 th=10:30:1" avledet="r=2*L*sind(th); Q=r*sqrt(m/1000*g*tand(th)/ke)*1e6; V=2*ke*Q*1e-6/L/1000"}
+<!-- tillegg: Claude -->
+To små kuler med masse {{m}} g henger i hver sin tråd med lengde {{L}} m fra samme punkt i taket. Kulene har samme ladning $+Q$, og hver tråd danner vinkelen {{th}}° med loddlinjen.
+
+a) Finn $Q$.
+
+b) Regn kulene som punktladninger. Hvor stort er det elektriske potensialet fra dem i opphengingspunktet?
+
+::: {.fasit}
+a) {{Q}} µC · b) {{V}} kV
+:::
+:::
+
 ::::

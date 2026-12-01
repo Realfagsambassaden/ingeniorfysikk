@@ -142,4 +142,54 @@ $97\ \mathrm{^\circ C}$
 :::
 :::
 
+::: {.oppgave tittel="Rett linje i strøm–spenningsgrafen"}
+<!-- tillegg: Claude -->
+Du måler strømmen $I$ gjennom to materialer mens du øker spenningen $U$, og får to rette linjer gjennom origo i en graf med $U$ langs førsteaksen og $I$ langs andreaksen.
+
+a) Hva forteller stigningstallet til hver linje?
+
+b) Hvilken lov beskriver en slik rett linje?
+
+c) Hvordan ser du hvilket materiale som leder best?
+
+::: {.fasit}
+a) $1/R$ (konduktansen) · b) Ohms lov · c) Det med brattest linje (minst resistans)
+:::
+:::
+
+::: {.oppgave tittel="Strømtetthet i en kobberkabel" variabler="d=1.0:4.0:0.5 E=2.0:10.0:0.5" avledet="J=5.95e7*E/1000; I=J*pi*(d/1000)^2/4"}
+<!-- tillegg: Claude -->
+En kobberkabel har diameter {{d}} mm og konduktivitet $\sigma = 5.95\cdot10^{7}\ \mathrm{S/m}$. Det elektriske feltet i kabelen er {{E}} mV/m.
+
+a) Hvor stor er strømtettheten?
+
+b) Hvor stor er strømmen i kabelen?
+
+::: {.fasit}
+a) {{J}} A/m² · b) {{I}} A
+:::
+:::
+
+::: {.oppgave tittel="Kobber eller aluminium?" variabler="A1=1.5:6.0:0.5 A2=10:25:5" avledet="r=A2/A1"}
+<!-- tillegg: Claude -->
+Kobber har resistivitet $1.68\cdot10^{-8}\ \mathrm{\Omega\,m}$ og aluminium $2.65\cdot10^{-8}\ \mathrm{\Omega\,m}$.
+
+a) Hvor mange ganger tykkere (i diameter) må en aluminiumsleder være for å ha samme resistans per meter som en kobberleder?
+
+b) To ledere av samme metall har tverrsnitt {{A1}} mm² og {{A2}} mm². Hva er forholdet mellom resistansene per meter?
+
+::: {.fasit}
+a) 1.26 · b) $R_1/R_2 =$ {{r}}
+:::
+:::
+
+::: {.oppgave tittel="Hvor tykk er kobbertråden?" variabler="L=50:200:10 R=2.0:10.0:0.5" avledet="d=sqrt(4*1.68e-8*L/(pi*R))*1000"}
+<!-- tillegg: Claude -->
+En kobbertråd er {{L}} m lang og har resistansen {{R}} Ω. Resistiviteten til kobber er $1.68\cdot10^{-8}\ \mathrm{\Omega\,m}$. Hva er diameteren til tråden?
+
+::: {.fasit}
+{{d}} mm
+:::
+:::
+
 ::::
