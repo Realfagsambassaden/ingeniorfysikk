@@ -160,4 +160,13 @@ $$
 
 :::
 
+::: {.oppgave tittel="Bil med låste hjul i bakken" variabler="th=5:20:1 a=0.10:1.50:0.05" avledet="mu=(g*sind(th)-a)/(g*cosd(th))" krav="mu>0.05; mu<1.0"}
+<!-- tillegg: Claude -->
+En bil glir ned en bakke med låste hjul. Bakken heller {{th}}°, og akselerasjonen nedover er {{a}} m/s². Hva er friksjonstallet mellom dekk og vei?
+
+::: {.fasit}
+$\mu_k =$ {{mu}}
+:::
+:::
+
 ::::

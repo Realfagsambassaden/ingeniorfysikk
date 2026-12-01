@@ -175,4 +175,17 @@ En pianostreng er {{L}} m lang og har lineær massetetthet {{mu}} g/m. Den er sp
 :::
 :::
 
+::: {.oppgave tittel="Hvor mange hørbare overtoner?" variabler="L=0.300:0.800:0.050 m=2.00:6.00:0.25 f1=200:500:10" avledet="F=m/1000/L*(2*L*f1)^2; n=floor(20000/f1)" krav="F<2000; F>100"}
+<!-- tillegg: Claude -->
+En pianostreng er {{L}} m lang, har massen {{m}} g og grunnfrekvensen {{f1}} Hz.
+
+a) Hvor hardt er strengen strammet?
+
+b) Øret hører frekvenser opp til $20\ \mathrm{kHz}$. Hva er den høyeste ordenen $n$ på et stående bølgemønster på strengen som gir en hørbar frekvens?
+
+::: {.fasit}
+a) {{F}} N · b) $n =$ {{n|h}}
+:::
+:::
+
 ::::

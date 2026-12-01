@@ -157,4 +157,13 @@ b) $1.9\,mr^2$ · c) $1.2\ \mathrm{kg\,m^2}$
 :::
 :::
 
+::: {.oppgave tittel="Kule som roterer om en akse på overflaten" variabler="M=1.0:10.0:0.5 R=5:30:1" avledet="I=7/5*M*(R/100)^2"}
+<!-- tillegg: Claude -->
+En massiv, homogen kule med masse {{M}} kg og radius {{R}} cm kan rotere om en fast akse som tangerer overflaten. Hva er treghetsmomentet om denne aksen?
+
+::: {.fasit}
+$\tfrac75 MR^2 =$ {{I}} kg m²
+:::
+:::
+
 ::::

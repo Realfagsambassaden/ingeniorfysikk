@@ -146,4 +146,17 @@ a) {{P}} W · b) {{E}} J
 :::
 :::
 
+::: {.oppgave tittel="Lydkilde i alle retninger" variabler="r1=1.0:5.0:0.5 I1=0.10:1.00:0.05 r2=2.0:10.0:0.5 t=10:60:5" avledet="I2=I1*(r1/r2)^2; E=4*pi*r1^2*I1*t*60/1000" krav="r2>r1+0.5"}
+<!-- tillegg: Claude -->
+En liten lydkilde sender lyd likt i alle retninger med konstant effekt. I avstanden {{r1}} m er intensiteten {{I1}} W/m².
+
+a) Hva er intensiteten i avstanden {{r2}} m?
+
+b) Hvor mye energi sender kilden ut på {{t}} minutter?
+
+::: {.fasit}
+a) {{I2}} W/m² · b) {{E}} kJ
+:::
+:::
+
 ::::

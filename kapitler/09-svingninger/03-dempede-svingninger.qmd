@@ -200,4 +200,22 @@ $a =$ {{a}} s⁻¹
 :::
 :::
 
+::: {.oppgave tittel="Bussgulvet som senkes"}
+<!-- tillegg: Claude -->
+Gulvet i en buss senkes for å slippe på en passasjer i rullestol. Bevegelsen kan beskrives av $\ddot x + 2\delta\dot x + \omega_0^2x = 0$. Hvor kommer denne likningen fra?
+
+::: {.fasit}
+Newtons 2. lov (med fjærkraft og fartsavhengig dempingskraft)
+:::
+:::
+
+::: {.oppgave tittel="Amplituden etter mange perioder" variabler="n=4:10:1 f=0.05:0.50:0.05" avledet="c=2*ln(1/f)/n"}
+<!-- tillegg: Claude -->
+En svakt dempet svingning starter med utslaget $A$. Etter {{n}} hele perioder er utslaget redusert til {{f}} $A$. Finn $b/m$ uttrykt ved perioden $T$.
+
+::: {.fasit}
+$b/m =$ {{c|3}} $/T$
+:::
+:::
+
 ::::

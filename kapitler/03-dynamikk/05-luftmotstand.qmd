@@ -159,4 +159,13 @@ $\eta = 0.38\ \mathrm{Pa\,s}$
 :::
 :::
 
+::: {.oppgave tittel="Luftmotstanden koster energi" variabler="Cd=0.24:0.35:0.01 A=2.0:2.6:0.1 s=100:300:50 v1=100:130:10 v2=60:90:10" avledet="dW=0.5*1.2*Cd*A*s*1000*((v1/3.6)^2-(v2/3.6)^2)/3.6e6"}
+<!-- tillegg: Claude -->
+Luftmotstanden på en bil er $F_D = \tfrac12\rho C_DAv^2$ med $\rho = 1.2\ \mathrm{kg/m^3}$, $C_D = {{Cd}}$ og $A = {{A}}$ m². Bilen kjører {{s}} km, enten i {{v1}} km/h eller i {{v2}} km/h. Hvor mye mer energi går tapt til luftmotstand med den høyeste farten? Svar i kWh.
+
+::: {.fasit}
+{{dW}} kWh
+:::
+:::
+
 ::::

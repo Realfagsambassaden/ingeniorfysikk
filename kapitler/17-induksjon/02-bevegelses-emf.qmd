@@ -119,4 +119,19 @@ Stanga fra avsnittet om oppbremsing får startfarten $v_0$ og slippes. Vis at de
 
 :::
 
+::: {.oppgave tittel="Kobberstang på skinner" variabler="L=0.100:0.400:0.050 v=2.0:10.0:0.5 B=0.20:1.00:0.05 R=0.200:1.000:0.100" avledet="I=B*L*v/R; P=(B*L*v)^2/R" siffer="3"}
+<!-- tillegg: Claude -->
+En kobberstang med lengde {{L}} m glir uten friksjon med konstant fart {{v}} m/s på to vannrette skinner som er koblet sammen i den ene enden. Et homogent felt på {{B}} T står vinkelrett på planet. Den samlede resistansen i sløyfa er {{R}} Ω.
+
+a) Hvor stor er den induserte strømmen?
+
+b) Hvor stor effekt utvikles i kretsen?
+
+c) Kraften som drar stanga, forsvinner plutselig når farten er $v_0$. Vis at farten deretter er $v(t) = v_0e^{-L^2B^2t/(mR)}$, der $m$ er massen til stanga.
+
+::: {.fasit}
+a) {{I}} A · b) {{P}} W
+:::
+:::
+
 ::::

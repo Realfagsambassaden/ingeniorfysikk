@@ -122,4 +122,13 @@ a) Ladning per tid; $P = UI$ · b) {{I}} A
 :::
 :::
 
+::: {.oppgave tittel="Hva koster lampa?" variabler="I=0.10:0.50:0.05 p=0.50:3.00:0.10 t=1:24:1" avledet="k=230*I/1000*t*p"}
+<!-- tillegg: Claude -->
+En lampe på $230\ \mathrm{V}$ trekker {{I}} A. Strømmen koster {{p}} kr per kWh. Hva koster det å ha lampa på i {{t}} timer?
+
+::: {.fasit}
+{{k}} kr
+:::
+:::
+
 ::::

@@ -217,4 +217,13 @@ I en partikkelakselerator holdes protoner i en sirkelbane med radius {{R}} km av
 :::
 :::
 
+::: {.oppgave tittel="Skille uranisotoper" variabler="v=0.80:1.50:0.05 B=0.50:1.00:0.05" avledet="d=2*(3.95e-25-3.90e-25)*v*1e5/(qe*B)*1000"}
+<!-- tillegg: Claude -->
+Ioner av uran-235 ($3.90\cdot10^{-25}\ \mathrm{kg}$) og uran-238 ($3.95\cdot10^{-25}\ \mathrm{kg}$), begge med ladningen $+\mathrm{e}$, sendes med farten {{v}} $\cdot 10^5$ m/s inn i et homogent magnetfelt på {{B}} T vinkelrett på farten. Etter en halv sirkelbane treffer de en detektor. Hvor langt fra hverandre treffer de?
+
+::: {.fasit}
+{{d}} mm
+:::
+:::
+
 ::::

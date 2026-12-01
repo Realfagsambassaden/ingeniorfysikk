@@ -239,4 +239,13 @@ a) {{kap|2}} N m/rad · b) {{T2}} s · c) {{n|2}} omdreininger
 :::
 :::
 
+::: {.oppgave tittel="Hvor lang er huska?" variabler="T=2.0:4.0:0.1" avledet="l=g*(T/(2*pi))^2"}
+<!-- tillegg: Claude -->
+Ei huske svinger med små utslag og bruker {{T}} s på én hel svingning. Anslå lengden.
+
+::: {.fasit}
+{{l}} m
+:::
+:::
+
 ::::
