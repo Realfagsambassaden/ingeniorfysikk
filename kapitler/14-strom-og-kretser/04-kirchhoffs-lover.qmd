@@ -244,7 +244,7 @@ a) {{U}} V; $U_1 =$ {{U1}} V, $U_2 =$ {{U2}} V · b) $P_1 =$ {{P1}} W, $P_2 =$ {
 :::
 :::
 
-::: {.oppgave tittel="Campingvogna" variabler="Ub=24:48:12 Is=10:40:2 Pt=100:400:50 Pp=300:1500:100" avledet="Up=2*Ub-Pt/Is; Ip=Pp/Up; IL=Is-Ip" krav="IL>1; Up>10"}
+::: {.oppgave tittel="Campingvogna" variabler="Ub=24:48:12 Is=10:40:2 Pt=100:400:50 Pp=300:1500:100" avledet="Up=2*Ub-Pt/Is; Ip=Pp/Up; IL=Is-Ip" krav="IL>0.3; IL<5; Up>10"}
 <!-- tillegg: Claude -->
 En hjemmelaget likestrømskrets i en campingvogn har to batterier på {{Ub}} V hver i serie. Fra batteriene går strømmen {{Is}} A først gjennom en brødrister, og deretter deler den seg mellom en lyspære og en panelovn i parallell. Brødristeren bruker {{Pt}} W og panelovnen {{Pp}} W.
 

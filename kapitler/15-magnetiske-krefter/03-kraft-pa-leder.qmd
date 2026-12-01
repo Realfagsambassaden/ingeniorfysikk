@@ -110,7 +110,7 @@ Se løsningen
 :::
 :::
 
-::: {.oppgave tittel="Last opp skråplanet med magnetkraft" variabler="th=10:40:5 l=0.5:3.0:0.5 B=0.05:0.50:0.05 m=20:200:10" avledet="I=m*g*sind(th)/(l*B)" krav="I<20000"}
+::: {.oppgave tittel="Last opp skråplanet med magnetkraft" variabler="th=10:40:5 l=0.5:3.0:0.5 B=0.05:0.50:0.05 m=20:200:10" avledet="I=m*g*sind(th)/(l*B)" krav="I<3000"}
 <!-- tillegg: Claude -->
 En metallplate glir uten friksjon over to parallelle metallskinner som ligger på et skråplan med helning {{th}}°. Avstanden mellom skinnene er {{l}} m. Et homogent magnetfelt på {{B}} T står vinkelrett på skråplanet. Plata og lasten har til sammen massen {{m}} kg. Hvor stor strøm må gå gjennom plata for at lasten skal gå oppover skråplanet med konstant fart?
 
