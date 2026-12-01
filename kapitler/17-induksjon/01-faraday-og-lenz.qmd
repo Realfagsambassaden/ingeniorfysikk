@@ -81,6 +81,33 @@ I figuren nærmer nordpolen seg, og fluksen mot høyre øker. Det induserte felt
 Slipper du en sterk magnet ned i et kobberrør, faller den påfallende sakte. Kobber er ikke magnetisk, men den fallende magneten induserer strømmer i røret som lager felt som bremser den. Slipper du en like tung bit som ikke er magnetisk, faller den rett gjennom.
 :::
 
+## Induserte elektriske felt
+
+<!-- tillegg: Claude -->
+Når fluksen endrer seg gjennom en ledersløyfe som står stille, går det en strøm i sløyfa. Men hva er det som skyver elektronene? Lederen beveger seg ikke, så det kan ikke være magnetisk kraft. Svaret er at et magnetfelt som endrer seg, **lager et elektrisk felt** $\vec E$ i rommet rundt seg. Den induserte emf-en er arbeidet dette feltet gjør per ladning rundt sløyfa:
+
+::: {.graa}
+$$
+\mathcal E = \oint\vec E\cdot\mathrm{d}\vec l = -\frac{\mathrm{d}\Phi_B}{\mathrm{d}t}
+$$
+:::
+
+<!-- tillegg: Claude -->
+Dette er Faradays lov i sin generelle form. Det induserte feltet finnes enten det er en leder der eller ikke; lederen gjør bare feltet synlig ved at det går strøm. Feltlinjene til et indusert elektrisk felt er **lukkede sløyfer**, i motsetning til feltet fra ladninger, som går fra positive til negative ladninger. Derfor er det induserte feltet ikke konservativt, og vi kan ikke knytte et elektrisk potensial til det.
+
+::: {.eksempel}
+<!-- tillegg: Claude -->
+**Eksempel: Felt rundt en solenoide.** En lang solenoide har radius $R = 2.0\ \mathrm{cm}$, og feltet inni øker med $\mathrm{d}B/\mathrm{d}t = 0.40\ \mathrm{T/s}$. Hvor sterkt er det induserte elektriske feltet i avstanden $r = 5.0\ \mathrm{cm}$ fra aksen (utenfor solenoiden)?
+
+::: {.losning}
+Av symmetri er $E$ like stor overalt på en sirkel med radius $r$ og peker langs sirkelen. Fluksen gjennom sirkelen er bare fluksen inni solenoiden, $\Phi_B = B\pi R^2$:
+$$
+E\cdot2\pi r = \pi R^2\frac{\mathrm{d}B}{\mathrm{d}t} \quad\Rightarrow\quad E = \frac{R^2}{2r}\frac{\mathrm{d}B}{\mathrm{d}t} = \frac{(0.020\ \mathrm{m})^2}{2\cdot0.050\ \mathrm{m}}\cdot0.40\ \mathrm{T/s} = 1.6\ \mathrm{mV/m}
+$$
+Feltet finnes også utenfor solenoiden, selv om magnetfeltet der er null.
+:::
+:::
+
 :::: {.oppgaver}
 
 ::: {.oppgave tittel="Dreid sløyfe"}

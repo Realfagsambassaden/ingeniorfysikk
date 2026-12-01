@@ -96,6 +96,14 @@ Resistansen er over ti ganger så stor når lampa lyser. Derfor går det en stor
 :::
 :::
 
+## Superledere
+
+<!-- tillegg: Claude -->
+For noen materialer skjer det noe overraskende når de kjøles ned: under en bestemt **kritisk temperatur** $T_c$ faller resistansen brått til **nøyaktig null**. Materialet er blitt en **superleder**. En strøm i en superledende ring kan gå rundt i årevis uten å avta, fordi ingen energi går tapt som varme.
+
+<!-- tillegg: Claude -->
+Kvikksølv var det første kjente eksempelet ($T_c = 4.2\ \mathrm{K}$, oppdaget i 1911). Noen keramiske materialer blir superledende ved over $90\ \mathrm{K}$, så de kan kjøles med flytende nitrogen ($77\ \mathrm{K}$). Superledende spoler brukes der det trengs svært sterke magnetfelt, for eksempel i MR-maskiner på sykehus og i partikkelakseleratorer. Superledning kan ikke forklares med den enkle modellen for frie elektroner; den krever kvantefysikk.
+
 :::: {.oppgaver}
 
 ::: {.oppgave tittel="Ohms lov"}

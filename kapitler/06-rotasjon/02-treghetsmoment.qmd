@@ -57,6 +57,25 @@ Skiva har halvparten av treghetsmomentet til en ring med samme masse og radius, 
 :::
 :::
 
+::: {.eksempel}
+<!-- tillegg: Claude -->
+**Eksempel: Treghetsmomentet til en stav.** En tynn, jevn stav har masse $M$ og lengde $L$. Finn treghetsmomentet om en akse vinkelrett på staven gjennom enden, og gjennom midten.
+
+::: {.losning}
+Staven har massen $\lambda = M/L$ per lengde. En bit med lengde $\mathrm{d}x$ i avstanden $x$ fra aksen har massen $\mathrm{d}m = \lambda\,\mathrm{d}x$.
+
+Gjennom enden går $x$ fra $0$ til $L$:
+$$
+I_\text{ende} = \int_0^L x^2\lambda\,\mathrm{d}x = \lambda\frac{L^3}{3} = \tfrac13 ML^2
+$$
+Gjennom midten går $x$ fra $-L/2$ til $L/2$:
+$$
+I_\text{midt} = \int_{-L/2}^{L/2} x^2\lambda\,\mathrm{d}x = \lambda\frac{2}{3}\left(\frac L2\right)^3 = \tfrac1{12}ML^2
+$$
+Oppskriften er alltid den samme: del legemet i biter $\mathrm{d}m$ som alle har (nesten) samme avstand $r$ til aksen, uttrykk $\mathrm{d}m$ med en koordinat, og integrer $r^2\,\mathrm{d}m$.
+:::
+:::
+
 ## Steiners sats
 
 Treghetsmomentet om en akse $L$ som er parallell med en akse gjennom massesenteret, i avstand $d$:

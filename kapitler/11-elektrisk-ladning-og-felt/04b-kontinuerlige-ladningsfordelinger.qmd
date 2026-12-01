@@ -1,0 +1,126 @@
+---
+title: "Felt fra kontinuerlige ladningsfordelinger"
+tema: elektrisk-felt
+undertema: ladningsfordelinger
+---
+
+<!-- tillegg: Claude -->
+Til nå har ladningene vært punktladninger. Men ladning sitter ofte spredt utover en stav, en ring eller en plate. Da deler vi ladningen i så små biter at hver bit kan regnes som en punktladning, og legger sammen feltene. Summen blir et integral.
+
+## Ladningstetthet
+
+<!-- tillegg: Claude -->
+Hvor tett ladningen sitter, beskriver vi med en **ladningstetthet**:
+
+| Fordeling | Tetthet | Ladningen i en liten bit |
+|---|---|---|
+| langs en linje | $\lambda$ (C/m) | $\mathrm{d}q = \lambda\,\mathrm{d}l$ |
+| over en flate | $\sigma$ (C/m²) | $\mathrm{d}q = \sigma\,\mathrm{d}A$ |
+| i et volum | $\rho$ (C/m³) | $\mathrm{d}q = \rho\,\mathrm{d}V$ |
+
+Er ladningen jevnt fordelt, er tettheten bare total ladning delt på lengde, areal eller volum, for eksempel $\lambda = Q/L$.
+
+## Oppskriften
+
+::: {.callout-important title="Felt fra en ladningsfordeling"}
+<!-- tillegg: Claude -->
+Hver bit $\mathrm{d}q$ gir et felt som fra en punktladning:
+$$
+\mathrm{d}\vec E = \mathrm{k_e}\frac{\mathrm{d}q}{r^2}\,\hat r, \qquad \vec E = \int\mathrm{d}\vec E
+$$
+1. Tegn fordelingen, punktet $P$ der vi vil finne feltet, og én typisk bit $\mathrm{d}q$.
+2. Bruk **symmetri**: hvilke komponenter av $\mathrm{d}\vec E$ blir borte når vi legger sammen bidragene fra hele fordelingen?
+3. Skriv opp komponenten som blir igjen, uttrykt med én integrasjonsvariabel.
+4. Integrer.
+:::
+
+<!-- tillegg: Claude -->
+Punkt 2 er nøkkelen. Det er bare komponentene, ikke størrelsene $|\mathrm{d}\vec E|$, vi kan legge sammen. Symmetri gjør det ofte så enkelt at bare én komponent må integreres.
+
+## Ring på aksen
+
+::: {.eksempel}
+<!-- tillegg: Claude -->
+**Eksempel: Ladet ring.** En tynn ring med radius $R$ har ladningen $Q$ jevnt fordelt. Finn feltet i et punkt $P$ på aksen gjennom sentrum, en avstand $z$ fra ringens plan.
+
+::: {.losning}
+Alle biter $\mathrm{d}q$ har samme avstand til $P$: $r = \sqrt{z^2 + R^2}$. Hvert bidrag $\mathrm{d}\vec E$ har en komponent langs aksen og en komponent ut fra aksen. Biten på motsatt side av ringen gir en like stor komponent ut fra aksen, men motsatt rettet. Disse blir borte, og bare aksekomponenten blir igjen:
+$$
+\mathrm{d}E_z = \mathrm{k_e}\frac{\mathrm{d}q}{r^2}\cos\theta = \mathrm{k_e}\frac{\mathrm{d}q}{z^2 + R^2}\cdot\frac{z}{\sqrt{z^2 + R^2}}
+$$
+Alt unntatt $\mathrm{d}q$ er konstant rundt ringen, og $\int\mathrm{d}q = Q$:
+$$
+E_z = \frac{\mathrm{k_e}Qz}{(z^2 + R^2)^{3/2}}
+$$
+**Kontroll:** I sentrum ($z = 0$) er feltet null, slik symmetrien sier. Langt unna ($z \gg R$) blir $E_z \approx \mathrm{k_e}Q/z^2$, feltet fra en punktladning.
+:::
+:::
+
+## Lang, rett linjeladning
+
+::: {.eksempel}
+<!-- tillegg: Claude -->
+**Eksempel: Uendelig lang linje.** En lang, rett tråd har jevn ladning $\lambda$ per lengde. Finn feltet i avstanden $a$ fra tråden.
+
+::: {.losning}
+Legg tråden langs $x$-aksen og punktet $P$ i avstanden $a$ på $y$-aksen. Biten $\mathrm{d}q = \lambda\,\mathrm{d}x$ i posisjon $x$ har avstanden $r = \sqrt{x^2 + a^2}$. Biten i $-x$ gir like stor $x$-komponent med motsatt fortegn, så bare $y$-komponenten blir igjen:
+$$
+E_y = \int_{-\infty}^{\infty}\mathrm{k_e}\frac{\lambda\,\mathrm{d}x}{x^2 + a^2}\cdot\frac{a}{\sqrt{x^2 + a^2}} = \mathrm{k_e}\lambda a\int_{-\infty}^{\infty}\frac{\mathrm{d}x}{(x^2 + a^2)^{3/2}} = \mathrm{k_e}\lambda a\cdot\frac{2}{a^2}
+$$
+Med $\mathrm{k_e} = 1/(4\pi\varepsilon_0)$:
+$$
+E = \frac{2\mathrm{k_e}\lambda}{a} = \frac{\lambda}{2\pi\varepsilon_0 a}
+$$
+Feltet avtar som $1/a$, langsommere enn feltet fra en punktladning. Samme resultat følger raskere av [Gauss' lov](06-gauss-lov.qmd).
+:::
+:::
+
+## Stort, plant ladet plan
+
+<!-- tillegg: Claude -->
+Et stort, plant ark med jevn ladning $\sigma$ per areal kan vi bygge opp av tynne ringer. Hver ring gir feltet fra eksempelet over, og integrerer vi over ringer fra radius $0$ til uendelig, blir resultatet
+
+::: {.graa}
+$$
+E = \frac{\sigma}{2\varepsilon_0}
+$$
+:::
+
+<!-- tillegg: Claude -->
+Feltet er **uavhengig av avstanden** til planet, og står vinkelrett på det, bort fra planet når $\sigma > 0$. Det er dette som gjør feltet mellom to motsatt ladde plater homogent: feltene fra de to platene peker samme vei mellom platene og legges sammen til $E = \sigma/\varepsilon_0$, mens de opphever hverandre utenfor. Se [Ladning i homogent felt](05-ladning-i-homogent-felt.qmd) og [Kapasitans](../13-kondensatorer/01-kapasitans.qmd).
+
+:::: {.oppgaver}
+
+::: {.oppgave tittel="Felt fra en ladet ring"}
+<!-- tillegg: Claude -->
+En ring med radius $5.0\ \mathrm{cm}$ har ladningen $Q = 12\ \mathrm{nC}$ jevnt fordelt. Hvor stort er feltet på aksen $10\ \mathrm{cm}$ fra sentrum?
+
+::: {.fasit}
+$7.7\ \mathrm{kN/C}$
+:::
+:::
+
+::: {.oppgave tittel="Hvor er feltet størst?"}
+<!-- tillegg: Claude -->
+Vis at feltet på aksen til en ladet ring er størst i avstanden $z = R/\sqrt2$ fra sentrum. Tips: Deriver $E_z(z)$ og sett den deriverte lik null.
+:::
+
+::: {.oppgave tittel="Ladet ledning"}
+<!-- tillegg: Claude -->
+En lang, rett ledning har ladningen $\lambda = 2.0\ \mathrm{nC/m}$. Hvor stort er feltet $3.0\ \mathrm{cm}$ fra ledningen? Hvor stor kraft virker på et elektron der?
+
+::: {.fasit}
+$1.2\ \mathrm{kN/C}$ og $1.9\cdot10^{-16}\ \mathrm{N}$ (mot ledningen)
+:::
+:::
+
+::: {.oppgave tittel="Stav på aksen"}
+<!-- tillegg: Claude -->
+En tynn stav med lengde $L$ har ladningen $Q$ jevnt fordelt. Finn feltet i et punkt på forlengelsen av staven, en avstand $d$ fra den nærmeste enden. Vis at svaret går mot feltet fra en punktladning når $d \gg L$.
+
+::: {.fasit}
+$E = \dfrac{\mathrm{k_e}Q}{d(d + L)}$
+:::
+:::
+
+::::

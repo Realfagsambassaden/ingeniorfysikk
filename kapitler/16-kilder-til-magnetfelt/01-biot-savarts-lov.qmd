@@ -86,6 +86,20 @@ $$
 :::
 :::
 
+## Felt på aksen til en strømsløyfe
+
+<!-- tillegg: Claude -->
+Utenfor sentrum, i et punkt på aksen en avstand $z$ fra sløyfas plan, er avstanden til hver bit $r = \sqrt{z^2 + R^2}$, og $\mathrm{d}\vec l$ står fortsatt vinkelrett på $\vec r$. Hvert bidrag $\mathrm{d}\vec B$ har en komponent langs aksen og en på tvers. Komponentene på tvers fra motsatte sider av sløyfa opphever hverandre (samme symmetri som for en [ladet ring](../11-elektrisk-ladning-og-felt/04b-kontinuerlige-ladningsfordelinger.qmd)). Langs aksen blir
+
+::: {.graa}
+$$
+B = \frac{\mu_0 I R^2}{2(z^2 + R^2)^{3/2}}
+$$
+:::
+
+<!-- tillegg: Claude -->
+I sentrum ($z = 0$) gir dette $\mu_0I/(2R)$ igjen. Langt unna ($z \gg R$) avtar feltet som $1/z^3$, slik feltet fra en stavmagnet gjør langs aksen. Med magnetisk dipolmoment $\mu = I\pi R^2$ kan det skrives $B \approx \dfrac{\mu_0}{2\pi}\dfrac{\mu}{z^3}$.
+
 ## Regn det ut selv
 
 <!-- tillegg: Claude -->
@@ -142,6 +156,15 @@ Legg lederen langs $y$-aksen og punktet $P$ i avstanden $r$ på $x$-aksen. Vis m
 
 ::: {.fasit}
 $\frac{\mu_0 I}{2\pi r}$
+:::
+:::
+
+::: {.oppgave tittel="Felt på aksen"}
+<!-- tillegg: Claude -->
+En sløyfe med radius $5.0\ \mathrm{cm}$ fører $2.0\ \mathrm{A}$. Hvor stort er feltet på aksen $5.0\ \mathrm{cm}$ fra sentrum? Hvor mange prosent av feltet i sentrum er det?
+
+::: {.fasit}
+$8.9\cdot10^{-6}\ \mathrm{T}$, som er $35\ \%$
 :::
 :::
 

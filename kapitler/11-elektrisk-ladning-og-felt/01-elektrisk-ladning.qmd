@@ -74,6 +74,29 @@ Det høres ut som svært mange elektroner, men $32\ \mathrm{mC}$ er likevel en g
 :::
 :::
 
+## Ledere, isolatorer og influens
+
+<!-- tillegg: Claude -->
+I noen stoffer kan ladninger flytte seg fritt, i andre sitter de fast.
+
+- I en **leder**, for eksempel et metall, er noen av elektronene ikke bundet til ett atom. Disse **frie elektronene** beveger seg lett gjennom hele materialet.
+- I en **isolator**, for eksempel plast, glass eller tørt tre, er alle elektronene bundet til sine atomer. Ladning som havner på en isolator, blir liggende der den havnet.
+
+<!-- tillegg: Claude -->
+Gir vi en leder ekstra ladning, frastøter de like ladningene hverandre og sprer seg til de ligger så langt fra hverandre som mulig: **på overflaten**. Kobler vi lederen til jorda (**jording**), kan ladningen strømme ut i jorda, som er så stor at den kan ta imot eller gi fra seg nesten hvor mye ladning som helst.
+
+### Ladning ved influens
+
+<!-- tillegg: Claude -->
+Vi kan lade en leder uten å røre den. Holder vi en negativ stav nær en nøytral metallkule, frastøtes de frie elektronene i kula mot den andre siden. Kula er fortsatt nøytral, men ladningen er **forskjøvet**: positiv mot staven, negativ på baksiden. Dette kalles **influens** (eller polarisering).
+
+![Lading ved influens: (1) Staven forskyver elektronene. (2) Kula jordes, og elektronene presses ut i jorda. (3) Jordingen fjernes mens staven fortsatt er der. (4) Staven fjernes, og kula er positivt ladet.](../../bilder/influens.svg){.tikz-fig style="width:560px"}
+
+<!-- tillegg: Claude -->
+Jorder vi kula mens staven er der, presses elektronene ut i jorda. Fjerner vi så jordingen og deretter staven, sitter kula igjen med en **positiv** ladning, motsatt av staven. Staven har ikke mistet noe ladning.
+
+Influens forklarer også hvorfor en ladet ballong trekkes mot en nøytral vegg. Veggen er en isolator, men molekylene i den polariseres litt: den nære siden av hvert molekyl blir motsatt ladet av ballongen. Siden den motsatte ladningen er nærmest, vinner tiltrekningen over frastøtningen.
+
 :::: {.oppgaver}
 
 ::: {.oppgave tittel="Hvor mange elektroner?"}
@@ -97,6 +120,15 @@ To like metallkuler har ladningene $q_1 = +6.0\ \mathrm{nC}$ og $q_2 = -2.0\ \ma
 
 ::: {.fasit}
 $2.0\ \mathrm{nC}$
+:::
+:::
+
+::: {.oppgave tittel="Hvilken ladning får kula?"}
+<!-- tillegg: Claude -->
+En positivt ladet stav holdes nær en nøytral metallkule på en isolerende fot. Kula jordes et øyeblikk med en finger, fingeren fjernes, og så fjernes staven. Hvilket fortegn har ladningen på kula? Forklar hva som skjer med elektronene.
+
+::: {.fasit}
+Negativ: elektroner strømmer inn fra jorda mot staven og blir sittende igjen.
 :::
 :::
 

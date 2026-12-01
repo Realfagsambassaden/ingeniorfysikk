@@ -1,0 +1,84 @@
+---
+title: "Magnetisme i materialer"
+tema: kilder-magnetfelt
+undertema: materialer
+---
+
+<!-- tillegg: Claude -->
+Hvorfor er en jernspiker magnetisk, mens en aluminiumsboks nesten ikke merker en magnet? Svaret ligger i atomene. Hvert elektron oppfører seg som en ørliten strømsløyfe, både fordi det går i bane rundt kjernen og fordi det har sitt eget magnetiske moment (spinn). Et atom kan derfor ha et **magnetisk dipolmoment**, akkurat som [en strømsløyfe](../15-magnetiske-krefter/04-dreiemoment-pa-stromsloyfe.qmd).
+
+## Magnetisering og permeabilitet
+
+<!-- tillegg: Claude -->
+Legger vi et materiale i et ytre felt $B_0$, for eksempel inni en solenoide, kan de atomære dipolene rette seg inn og gi et ekstra felt. Det totale feltet skriver vi som
+$$
+B = (1 + \chi)B_0 = \frac{\mu}{\mu_0}B_0
+$$
+Tallet $\chi$ er materialets **magnetiske susceptibilitet**, og $\mu = (1 + \chi)\mu_0$ er **permeabiliteten**. Forholdet $\mu/\mu_0 = 1 + \chi$ kalles den **relative permeabiliteten**. I en solenoide fylt med materialet blir feltet $B = \mu nI$ i stedet for $\mu_0 nI$.
+
+## Tre typer materialer
+
+| Type | $\chi$ | Hva skjer | Eksempler |
+|---|---|---|---|
+| **paramagnetisk** | liten, positiv ($10^{-5}$ til $10^{-3}$) | atomene har dipoler som delvis retter seg inn langs feltet; svakt tiltrukket av en magnet | aluminium, oksygen, platina |
+| **diamagnetisk** | liten, negativ (ca. $-10^{-5}$) | feltet induserer små dipoler som peker *mot* feltet; svakt frastøtt | vann, kobber, bly, de fleste organiske stoffer |
+| **ferromagnetisk** | svært stor (opptil $10^{3}$–$10^{5}$) | dipolene samarbeider og retter seg inn i store områder; sterkt tiltrukket | jern, nikkel, kobolt |
+
+<!-- tillegg: Claude -->
+Alle stoffer er diamagnetiske, men effekten er så svak at den bare merkes når ingen annen effekt er til stede. Med svært sterke felt kan diamagnetisme likevel løfte ting: frosker og jordbær er blitt holdt svevende i felt på rundt $16\ \mathrm{T}$.
+
+## Ferromagnetisme
+
+<!-- tillegg: Claude -->
+I jern, nikkel og kobolt påvirker nabodipolene hverandre så sterkt at de retter seg inn parallelt i små områder, **domener**, som typisk er brøkdeler av en millimeter. I et umagnetisert jernstykke peker domenene hver sin vei, så de magnetiske feltene opphever hverandre. I et ytre felt vokser domenene som peker langs feltet, på bekostning av de andre. Da blir feltet inni jernet hundrevis eller tusenvis av ganger sterkere enn $B_0$. Derfor har elektromagneter og transformatorer en [jernkjerne](04-solenoide.qmd).
+
+<!-- tillegg: Claude -->
+Når det ytre feltet fjernes, går ikke alle domenene tilbake. Jernet har blitt en **permanent magnet**. Kurven for $B$ når vi øker og minsker $B_0$ går ikke samme vei fram og tilbake; den danner en sløyfe som kalles **hysterese**.
+
+- **Myke** ferromagnetiske materialer (bløtt jern) har smal hysteresesløyfe. De magnetiseres og avmagnetiseres lett og brukes i transformatorer og elektromagneter.
+- **Harde** materialer (for eksempel neodym–jern–bor) har bred sløyfe og holder på magnetiseringen. De brukes i permanente magneter.
+
+<!-- tillegg: Claude -->
+Over en bestemt temperatur, **Curie-temperaturen**, ødelegger varmebevegelsen samarbeidet mellom dipolene, og materialet blir paramagnetisk. For jern er Curie-temperaturen $1043\ \mathrm{K}$ (ca. $770\ \mathrm{^\circ C}$). En magnet som varmes opp over denne temperaturen, mister magnetismen.
+
+::: {.eksempel}
+<!-- tillegg: Claude -->
+**Eksempel: Solenoide med jernkjerne.** En solenoide har $1000$ vindinger per meter og fører $0.50\ \mathrm{A}$. Den fylles med en jernkjerne med relativ permeabilitet $\mu/\mu_0 = 2000$. Hvor sterkt er feltet inni, med og uten kjerne?
+
+::: {.losning}
+$$
+B_0 = \mu_0 nI = 4\pi\cdot10^{-7}\ \mathrm{T\,m/A}\cdot1000\ \mathrm{m^{-1}}\cdot0.50\ \mathrm{A} = 0.63\ \mathrm{mT}
+$$
+$$
+B = 2000\,B_0 = 1.3\ \mathrm{T}
+$$
+Kjernen gjør feltet to tusen ganger sterkere. (I praksis er $\mu$ ikke konstant for jern; den avtar når jernet nærmer seg metning rundt $2\ \mathrm{T}$.)
+:::
+:::
+
+:::: {.oppgaver}
+
+::: {.oppgave tittel="Hvilken type?"}
+<!-- tillegg: Claude -->
+Avgjør om materialet er para-, dia- eller ferromagnetisk: (a) $\chi = -1.0\cdot10^{-5}$, (b) $\chi = 2.2\cdot10^{-5}$, (c) $\mu/\mu_0 = 5000$.
+
+::: {.fasit}
+(a) diamagnetisk, (b) paramagnetisk, (c) ferromagnetisk
+:::
+:::
+
+::: {.oppgave tittel="Aluminiumskjerne"}
+<!-- tillegg: Claude -->
+Aluminium har $\chi = 2.2\cdot10^{-5}$. Hvor mange prosent sterkere blir feltet i en solenoide når den fylles med aluminium?
+
+::: {.fasit}
+$0.0022\ \%$
+:::
+:::
+
+::: {.oppgave tittel="Avmagnetisering"}
+<!-- tillegg: Claude -->
+Forklar med domener hvorfor en permanent magnet mister magnetismen når den varmes opp over Curie-temperaturen, eller når du slår hardt på den med en hammer.
+:::
+
+::::

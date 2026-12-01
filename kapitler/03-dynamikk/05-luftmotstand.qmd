@@ -48,6 +48,38 @@ $$
 :::
 :::
 
+## Stokes' lov: motstand i en seig væske
+
+<!-- tillegg: Claude -->
+For små legemer som beveger seg sakte gjennom en seig (viskøs) væske, for eksempel et sandkorn som synker i vann eller en kule i honning, er motstanden i stedet **proporsjonal med farten**. For en kule med radius $r$ gjelder **Stokes' lov**:
+
+::: {.graa}
+$$
+F_S = 6\pi r\eta v
+$$
+:::
+
+Her er $\eta$ væskens **viskositet** (enhet $\mathrm{Pa\,s}$, se [Viskositet og Reynolds' tall](../08-fluidmekanikk/06-viskositet-og-reynolds-tall.qmd)). Loven gjelder når strømningen rundt kula er laminær, det vil si for lite Reynolds-tall.
+
+<!-- tillegg: Claude -->
+Med oppdrift $F_O = \rho_\text{v}V\mathrm{g}$ og tyngde $G = \rho_\text{k}V\mathrm{g}$, der $V = \tfrac43\pi r^3$, blir terminalfarten for en kule som synker:
+$$
+6\pi r\eta v_t = (\rho_\text{k} - \rho_\text{v})\tfrac43\pi r^3\mathrm{g} \quad\Rightarrow\quad v_t = \frac{2r^2\mathrm{g}(\rho_\text{k} - \rho_\text{v})}{9\eta}
+$$
+Små korn synker altså mye saktere enn store, siden $v_t \propto r^2$. Det er derfor slam kan holde seg svevende i vann lenge.
+
+::: {.eksempel}
+<!-- tillegg: Claude -->
+**Eksempel: Sandkorn i vann.** Et sandkorn med radius $r = 50\ \mathrm{\mu m}$ og massetetthet $2.6\cdot10^{3}\ \mathrm{kg/m^3}$ synker i vann ($\rho_\text{v} = 1.0\cdot10^{3}\ \mathrm{kg/m^3}$, $\eta = 1.0\cdot10^{-3}\ \mathrm{Pa\,s}$). Hvor stor blir terminalfarten?
+
+::: {.losning}
+$$
+v_t = \frac{2(50\cdot10^{-6}\ \mathrm{m})^2\cdot9.81\ \mathrm{m/s^2}\cdot1.6\cdot10^{3}\ \mathrm{kg/m^3}}{9\cdot1.0\cdot10^{-3}\ \mathrm{Pa\,s}} = 8.7\ \mathrm{mm/s}
+$$
+Reynolds-tallet blir $Re = \rho_\text{v}v_t(2r)/\eta \approx 0.9$, så Stokes' lov er en rimelig modell.
+:::
+:::
+
 ## Numerisk løsning med Eulers metode
 
 <!-- fra notatene -->
@@ -115,6 +147,15 @@ c) Bruk Eulers metode med $\Delta t = 0.10\ \mathrm{s}$ til å finne tiden det t
 
 ::: {.fasit}
 $95\ \mathrm{m/s}$ · $33\ \mathrm{m/s}$
+:::
+:::
+
+::: {.oppgave tittel="Kule i olje"}
+<!-- tillegg: Claude -->
+En stålkule med radius $1.0\ \mathrm{mm}$ ($\rho_\text{k} = 7.8\cdot10^{3}\ \mathrm{kg/m^3}$) synker med konstant fart $4.0\ \mathrm{cm/s}$ i en olje med massetetthet $0.90\cdot10^{3}\ \mathrm{kg/m^3}$. Bruk Stokes' lov til å finne viskositeten til oljen.
+
+::: {.fasit}
+$\eta = 0.38\ \mathrm{Pa\,s}$
 :::
 :::
 
