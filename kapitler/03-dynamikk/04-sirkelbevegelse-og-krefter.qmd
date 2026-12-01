@@ -139,4 +139,13 @@ $S = \frac{m\mathrm{g}}{\cos\theta}$
 :::
 :::
 
+::: {.oppgave tittel="Minste fart inn i loopen" variabler="R=5:20:1" avledet="v=sqrt(5*g*R)"}
+<!-- tillegg: Claude -->
+En vogn kjører uten friksjon inn i en sirkulær loop med radius {{R}} m. Hvor stor fart må den minst ha i bunnen av loopen for å holde kontakten med banen på toppen?
+
+::: {.fasit}
+{{v}} m/s (det vil si $\sqrt{5\mathrm{g}R}$)
+:::
+:::
+
 ::::

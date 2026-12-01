@@ -162,4 +162,24 @@ $82\ \mathrm{N}$
 :::
 :::
 
+::: {.oppgave tittel="Skip av stål og en tegnestift"}
+<!-- tillegg: Claude -->
+a) Stål har nesten åtte ganger så stor massetetthet som vann. Hvorfor flyter likevel et skip av stål?
+
+b) Du klemmer en tegnestift mellom pekefingeren (mot det flate hodet) og tommelen (mot spissen). Hvorfor gjør det vondt i tommelen, men ikke i pekefingeren?
+
+::: {.fasit}
+a) Det er skipets *gjennomsnittlige* massetetthet (stål pluss all lufta inni) som teller, og den er mindre enn vannets. b) Kraften er like stor på begge fingrene, men arealet under spissen er mye mindre, så trykket der er mye større.
+:::
+:::
+
+::: {.oppgave tittel="Sugekoppen i taket" variabler="d=40:150:5" avledet="M=101000*pi*(d/1000)^2/(4*g)"}
+<!-- tillegg: Claude -->
+En sirkulær sugekopp med diameter {{d}} mm presses mot et glatt tak, slik at all lufta mellom koppen og taket presses ut. Lufttrykket er $101\ \mathrm{kPa}$. Hvor stor masse kan henge i sugekoppen før den faller ned? Se bort fra massen til selve koppen.
+
+::: {.fasit}
+{{M}} kg
+:::
+:::
+
 ::::

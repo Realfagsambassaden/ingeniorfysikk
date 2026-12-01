@@ -125,4 +125,13 @@ $1.6\ \mathrm{m}$
 :::
 :::
 
+::: {.oppgave tittel="En eller to handlevogner" variabler="m=10:30:2 F=20:80:5" avledet="a1=F/m; a2=F/(2*m)"}
+<!-- tillegg: Claude -->
+Like handlevogner med masse {{m}} kg står på et vannrett, friksjonsfritt golv. Først skyver du én vogn med en konstant vannrett kraft {{F}} N. Så kobler du sammen to vogner og skyver dem med den samme kraften. Hvor stor er akselerasjonen i de to tilfellene, og hvorfor er de forskjellige?
+
+::: {.fasit}
+Én vogn: {{a1}} m/s². To vogner: {{a2}} m/s² (halvparten).
+:::
+:::
+
 ::::

@@ -119,4 +119,22 @@ $6.2\cdot10^{2}\ \mathrm{km}$
 :::
 :::
 
+::: {.oppgave tittel="To øyeblikksbilder" variabler="lam=20:80:5 d=5:60:5 t=1.0:4.0:0.5" avledet="v=d/t; T=lam/v" krav="d<lam"}
+<!-- tillegg: Claude -->
+En bølge går mot høyre. Avstanden mellom to nabotopper er {{lam}} cm. En bestemt bølgetopp flytter seg {{d}} cm fra $t = 0$ til $t = {{t}}$ s. Finn bølgelengden, bølgefarten og perioden.
+
+::: {.fasit}
+$\lambda =$ {{lam}} cm, $v =$ {{v}} cm/s, $T =$ {{T}} s
+:::
+:::
+
+::: {.oppgave tittel="Tauet mot stolpen" variabler="L=10:40:2 f=1.0:4.0:0.5 t=2.0:8.0:0.5" avledet="v=L/t; T=1/f; lam=v/f"}
+<!-- tillegg: Claude -->
+Et tau er {{L}} m langt, og den ene enden er festet til en stolpe. Du holder den andre enden stramt og rister den opp og ned {{f}} ganger per sekund. Den første bølgetoppen når stolpen {{t}} s etter at du begynte. Finn bølgefarten, perioden og bølgelengden.
+
+::: {.fasit}
+$v =$ {{v}} m/s, $T =$ {{T}} s, $\lambda =$ {{lam}} m
+:::
+:::
+
 ::::

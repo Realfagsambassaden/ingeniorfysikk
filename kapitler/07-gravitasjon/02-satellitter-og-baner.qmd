@@ -156,4 +156,13 @@ $5.03\ \mathrm{km/s}$ · $0.202$
 :::
 :::
 
+::: {.oppgave tittel="Satellitt i lav bane" variabler="h=300:900:50" avledet="r=(6370+h)*1000; T=2*pi*sqrt(r^3/(G*5.97e24)); Tm=T/60; v=2*pi*r/(T/60*60)/1000"}
+<!-- tillegg: Claude -->
+En satellitt går i en sirkulær bane {{h}} km over jordoverflaten og bruker {{Tm|3}} minutter på én runde. Jordas radius er $6370\ \mathrm{km}$. Hva er banefarten?
+
+::: {.fasit}
+{{v}} km/s
+:::
+:::
+
 ::::

@@ -117,4 +117,13 @@ Hint: Feltet mellom kulene er som fra en punktladning $Q$ i sentrum.
 
 :::
 
+::: {.oppgave tittel="Dra platene fra hverandre" variabler="U=6:24:2" avledet="U2=2*U"}
+<!-- tillegg: Claude -->
+En luftfylt platekondensator er ladet opp til spenningen {{U}} V av et batteri. Den kobles fra batteriet, og så dobles avstanden mellom platene. Hva blir spenningen?
+
+::: {.fasit}
+{{U2}} V
+:::
+:::
+
 ::::

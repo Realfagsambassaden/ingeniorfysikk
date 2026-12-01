@@ -120,4 +120,21 @@ $0.50\ \mathrm{A}$
 :::
 :::
 
+::: {.oppgave tittel="Batteri med indre resistans" variabler="e=6.0:12.0:0.5 Ri=0.5:2.0:0.5 R1=100:300:10 R2=200:500:10" avledet="Rt=R1*R2/(R1+R2)+Ri; I=e/Rt*1000; U=e-Ri*I/1000; Py=U*I/1000; Pt=e*I/1000"}
+<!-- tillegg: Claude -->
+Et batteri har ems {{e}} V og indre resistans {{Ri}} Ω. Det er koblet til to motstander i parallell, {{R1}} Ω og {{R2}} Ω.
+
+a) Hva er den samlede resistansen i kretsen?
+
+b) Hvor stor er strømmen fra batteriet?
+
+c) Hva er polspenningen?
+
+d) Hvor stor effekt utvikles i de to motstandene, og hvor stor effekt gir batteriet totalt?
+
+::: {.fasit}
+a) {{Rt}} Ω · b) {{I}} mA · c) {{U}} V · d) {{Py}} W og {{Pt}} W
+:::
+:::
+
 ::::

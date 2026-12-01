@@ -100,4 +100,26 @@ $E \approx 18\ \mathrm{N/C}$
 :::
 :::
 
+::: {.oppgave tittel="To ladninger på aksene" variabler="q=1.0:5.0:0.5 a=2.0:10.0:1.0" avledet="E=ke*q*1e-9/(a/100)^2*sqrt(1/16+4)/1000; v=atand(8)"}
+<!-- tillegg: Claude -->
+En punktladning $+q$ ligger i $(2a, 0)$, og en punktladning $+2q$ ligger i $(0, a)$. Her er $q = {{q}}$ nC og $a = {{a}}$ cm.
+
+a) Hvor sterkt er det elektriske feltet i origo?
+
+b) Hvilken retning har det?
+
+::: {.fasit}
+a) {{E}} kN/C · b) {{v|3}}° under den negative $x$-aksen (nesten rett nedover)
+:::
+:::
+
+::: {.oppgave tittel="Feltet midt mellom en dipol"}
+<!-- tillegg: Claude -->
+Ladningen $+Q$ ligger i $(0, a)$ og ladningen $-Q$ i $(0, -a)$. Punktet $P$ ligger på $x$-aksen, i $(b, 0)$ med $b > 0$. Hvilken retning har det samlede feltet i $P$? Begrunn med en skisse.
+
+::: {.fasit}
+I negativ $y$-retning
+:::
+:::
+
 ::::

@@ -209,4 +209,54 @@ Pæra slukner nesten helt; strømmen gjennom amperemeteret blir $90\ \mathrm{A}$
 :::
 :::
 
+::: {.oppgave tittel="Serie eller parallell?" variabler="R1=1:10:1 R2=2:20:1 R3=5:50:5" avledet="Rs=R1+R2+R3; Rp=1/(1/R1+1/R2+1/R3)"}
+<!-- tillegg: Claude -->
+Tre motstander har resistans {{R1}} Ω, {{R2}} Ω og {{R3}} Ω.
+
+a) Hva er den samlede resistansen når de kobles i serie?
+
+b) Hva er den samlede resistansen når de kobles i parallell? Er den alltid mindre enn den minste av motstandene?
+
+::: {.fasit}
+a) {{Rs}} Ω · b) {{Rp}} Ω. Ja, alltid.
+:::
+:::
+
+::: {.oppgave tittel="Strømmene i et knutepunkt" variabler="I1=10:30:1 I2=2:9:1" avledet="I3=I1-I2"}
+<!-- tillegg: Claude -->
+En strøm på {{I1}} A går inn i et knutepunkt. To ledninger går ut. Den ene fører {{I2}} A. Hvor stor strøm går i den andre?
+
+::: {.fasit}
+{{I3}} A
+:::
+:::
+
+::: {.oppgave tittel="Batteri og to motstander" variabler="R1=2.0:10.0:1.0 I=0.5:3.0:0.5 U2=2.0:12.0:1.0" avledet="U1=R1*I; U=U1+U2; P1=U1*I; P2=U2*I"}
+<!-- tillegg: Claude -->
+Et batteri er koblet i serie med to motstander. $R_1 = {{R1}}$ Ω, strømmen er {{I}} A, og spenningen over $R_2$ er {{U2}} V.
+
+a) Hva er den samlede spenningen over de to motstandene, og hva er spenningen over hver?
+
+b) Hvor stor effekt går med i hver motstand?
+
+::: {.fasit}
+a) {{U}} V; $U_1 =$ {{U1}} V, $U_2 =$ {{U2}} V · b) $P_1 =$ {{P1}} W, $P_2 =$ {{P2}} W
+:::
+:::
+
+::: {.oppgave tittel="Campingvogna" variabler="Ub=24:48:12 Is=10:40:2 Pt=100:400:50 Pp=300:1500:100" avledet="Up=2*Ub-Pt/Is; Ip=Pp/Up; IL=Is-Ip" krav="IL>1; Up>10"}
+<!-- tillegg: Claude -->
+En hjemmelaget likestrømskrets i en campingvogn har to batterier på {{Ub}} V hver i serie. Fra batteriene går strømmen {{Is}} A først gjennom en brødrister, og deretter deler den seg mellom en lyspære og en panelovn i parallell. Brødristeren bruker {{Pt}} W og panelovnen {{Pp}} W.
+
+a) Tegn kretsen med standard symboler.
+
+b) Hvor stor er spenningen over panelovnen og over lyspæra?
+
+c) Hvor stor strøm går i panelovnen og i lyspæra?
+
+::: {.fasit}
+b) {{Up}} V over begge · c) {{Ip}} A i ovnen, {{IL}} A i pæra
+:::
+:::
+
 ::::

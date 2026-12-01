@@ -136,4 +136,56 @@ $0.39\ \mathrm{m}$
 :::
 :::
 
+::: {.oppgave tittel="To bølger mot hverandre" variabler="A=0.5:3.0:0.5 k=1.0:6.0:0.5 w=5:60:5" avledet="A2=2*A; lam=2*pi/k; f=w/(2*pi)"}
+<!-- tillegg: Claude -->
+To bølger går mot hverandre: $y_1 = A\sin(kx - \omega t)$ og $y_2 = A\sin(kx + \omega t)$.
+
+a) Vis at summen er $y = 2A\sin(kx)\cos(\omega t)$.
+
+b) Hvorfor kalles dette et stående bølgemønster?
+
+c) Med $A = {{A}}$ cm, $k = {{k}}$ m⁻¹ og $\omega = {{w}}$ s⁻¹: hva er den største amplituden, bølgelengden og frekvensen?
+
+::: {.fasit}
+c) {{A2}} cm, $\lambda =$ {{lam}} m, $f =$ {{f}} Hz
+:::
+:::
+
+::: {.oppgave tittel="Normalmodene på en streng" variabler="L=1.0:4.0:0.5 v=40:120:10" avledet="f1=v/(2*L); l1=2*L; l2=L; f2=v/L; l3=2*L/3; f3=3*v/(2*L)"}
+<!-- tillegg: Claude -->
+En streng er {{L}} m lang og festet i begge ender. Bølgefarten er {{v}} m/s.
+
+a) Hva er grunnfrekvensen og bølgelengden til grunntonen?
+
+b) Hva er bølgelengdene og frekvensene til $n = 2$ og $n = 3$?
+
+c) Hvor mange noder (medregnet endene) har mode nummer $n$? Hvordan beveger strengen seg i en node?
+
+::: {.fasit}
+a) {{f1}} Hz, {{l1}} m · b) {{l2}} m og {{f2}} Hz; {{l3}} m og {{f3}} Hz · c) $n + 1$; den står stille.
+:::
+:::
+
+::: {.oppgave tittel="Pianostrengen" variabler="L=0.80:1.40:0.05 mu=20:80:2 f=50:120:5" avledet="S=mu/1000*(2*L*f)^2" krav="S<3000"}
+<!-- tillegg: Claude -->
+En pianostreng er {{L}} m lang og har lineær massetetthet {{mu}} g/m. Den er spent fast i begge ender og skal ha grunnfrekvensen {{f}} Hz. Hvor hardt må den strammes?
+
+::: {.fasit}
+{{S}} N
+:::
+:::
+
+::: {.oppgave tittel="Hvor mange hørbare overtoner?" variabler="L=0.300:0.800:0.050 m=2.00:6.00:0.25 f1=200:500:10" avledet="F=m/1000/L*(2*L*f1)^2; n=floor(20000/f1)" krav="F<2000; F>100"}
+<!-- tillegg: Claude -->
+En pianostreng er {{L}} m lang, har massen {{m}} g og grunnfrekvensen {{f1}} Hz.
+
+a) Hvor hardt er strengen strammet?
+
+b) Øret hører frekvenser opp til $20\ \mathrm{kHz}$. Hva er den høyeste ordenen $n$ på et stående bølgemønster på strengen som gir en hørbar frekvens?
+
+::: {.fasit}
+a) {{F}} N · b) $n =$ {{n|h}}
+:::
+:::
+
 ::::

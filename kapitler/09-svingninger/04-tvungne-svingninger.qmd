@@ -149,4 +149,37 @@ Ved resonans er farten i fase med kraften. Vis at den gjennomsnittlige effekten 
 
 :::
 
+::: {.oppgave tittel="Lekeapparatet" variabler="m=30:70:5 F0=60:150:10 w=0.8:2.5:0.1 A=0.3:1.5:0.1" avledet="w0=sqrt(100/m); b=sqrt(abs((F0/A)^2-(100-m*w^2)^2))/w; Ar=F0/(b*w0)" krav="(F0/A)^2>(100-m*w^2)^2+1; abs(w-w0)>0.15; b>5; Ar<6"}
+<!-- tillegg: Claude -->
+Et lekeapparat med barn har samlet masse {{m}} kg og henger i en fjær med fjærkonstant $100\ \mathrm{N/m}$. En demper gir kraften $-b\dot x$, og en ytre kraft $F(t) = {{F0}}\sin(\omega t)$ (i newton) driver apparatet med $\omega = {{w}}$ rad/s.
+
+a) Hvor stor må $b$ være for at amplituden etter lang tid skal bli {{A}} m?
+
+b) Hva er resonansfrekvensen $\omega_0$? Treffer vi den?
+
+c) Hvor stor ville amplituden blitt ved resonans, med den samme $b$?
+
+::: {.fasit}
+a) {{b}} kg/s · b) $\omega_0 =$ {{w0}} rad/s · c) {{Ar}} m
+:::
+:::
+
+::: {.oppgave tittel="Halvveis til resonans" variabler="c=2.0:10.0:0.5" avledet="r=1/(c*sqrt(9/16+1/(4*c^2)))"}
+<!-- tillegg: Claude -->
+En kloss i en fjær drives av en kraft $F_0\sin(\omega t)$. Dempingen er $b = m\omega_0/{{c}}$, der $\omega_0$ er resonansfrekvensen. Ved resonans er amplituden $A_\text{maks}$. Hvor stor er amplituden når $\omega = \omega_0/2$, uttrykt ved $A_\text{maks}$?
+
+::: {.fasit}
+{{r}} $A_\text{maks}$
+:::
+:::
+
+::: {.oppgave tittel="Dempingen fra resonanskurven" variabler="A0=2.0:6.0:0.5 A1=10:60:5 w0=5:40:5" avledet="gam=w0*A0/(2*A1)" krav="A1>2*A0"}
+<!-- tillegg: Claude -->
+En resonanskurve for en kloss i en fjær viser amplituden {{A0}} mm når $\omega$ er nesten null, og {{A1}} mm ved resonans, $\omega_0 = {{w0}}$ rad/s. Finn $b/(2m)$.
+
+::: {.fasit}
+$b/(2m) =$ {{gam}} s⁻¹
+:::
+:::
+
 ::::

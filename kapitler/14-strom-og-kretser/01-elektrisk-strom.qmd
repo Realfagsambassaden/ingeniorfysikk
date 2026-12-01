@@ -96,4 +96,22 @@ $2.0\ \mathrm{A}$ · $4.0\ \mathrm{s}$
 :::
 :::
 
+::: {.oppgave tittel="Elektroner gjennom brødristeren" variabler="U=12:48:6 P=100:400:50" avledet="N=P/U/qe"}
+<!-- tillegg: Claude -->
+Et batteri på {{U}} V driver en brødrister på {{P}} W. Hvor mange elektroner går gjennom brødristeren hvert sekund?
+
+::: {.fasit}
+{{N}} elektroner
+:::
+:::
+
+::: {.oppgave tittel="Ladning når strømmen øker" variabler="a=1.0:8.0:0.5 t1=0:3:1 t2=4:10:1" avledet="Q=0.5*a*(t2^2-t1^2)"}
+<!-- tillegg: Claude -->
+Strømmen i en leder øker jevnt: $I(t) = ({{a}}\ \mathrm{A/s})\,t$. Hvor mye ladning går forbi et punkt i lederen fra $t = {{t1}}$ s til $t = {{t2}}$ s?
+
+::: {.fasit}
+{{Q}} C
+:::
+:::
+
 ::::

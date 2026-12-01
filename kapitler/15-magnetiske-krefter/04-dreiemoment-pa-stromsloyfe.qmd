@@ -110,4 +110,32 @@ $1.1\cdot10^{-3}\ \mathrm{A}$ · $9.3\cdot10^{-24}\ \mathrm{A\,m^2}$
 :::
 :::
 
+::: {.oppgave tittel="Dreiemomentet på en strømsløyfe"}
+<!-- tillegg: Claude -->
+En plan strømsløyfe omslutter arealet $A$ og fører strømmen $I$. Den står i et homogent magnetfelt $\vec B$, og normalvektoren $\hat n$ danner vinkelen $\varphi$ med feltet. Bruk $\vec\tau = \vec r\times\vec F$ på hver side av en rektangulær sløyfe og vis at kraftmomentet om en akse gjennom midten er $\vec\tau = \vec\mu\times\vec B$, der $\vec\mu = IA\hat n$.
+
+::: {.fasit}
+$\tau = IAB\sin\varphi$
+:::
+:::
+
+::: {.oppgave tittel="Den enkle likestrømsmotoren" variabler="a=5:20:1 B=0.10:1.00:0.05 I=2:20:1" avledet="F=I*a/100*B; tm=I*(a/100)^2*B"}
+<!-- tillegg: Claude -->
+En kvadratisk ledersløyfe med side {{a}} cm kan rotere om en akse gjennom midten i et homogent magnetfelt på {{B}} T. Ved $t = 0$ ligger sløyfas plan parallelt med feltet, og strømmen {{I}} A slås på. $\varphi$ er vinkelen mellom sløyfas normalvektor og feltet.
+
+a) Hvor stor er magnetkraften på hver av de to sidene som er parallelle med feltet, og på hver av de to som står vinkelrett på det?
+
+b) Hvor stor er den samlede magnetkraften på sløyfa?
+
+c) Finn $\tau(\varphi)$. For hvilke $\varphi$ er dreiemomentet størst?
+
+d) Roterer sløyfa med konstant vinkelakselerasjon?
+
+e) Motoren blir varm, og feltet avtar med 5.0 %. Hvor mye avtar det største dreiemomentet?
+
+::: {.fasit}
+a) 0 og {{F}} N · b) 0 · c) $\tau =$ {{tm}} N m $\cdot\sin\varphi$, størst for $\varphi = \pi/2$ og $3\pi/2$ · d) Nei, $\tau$ varierer med $\varphi$ · e) 5.0 %
+:::
+:::
+
 ::::

@@ -111,4 +111,24 @@ Vis at $P = \mathcal{E}^2R/(R + r)^2$ har maksimum ved $R = r$.
 
 :::
 
+::: {.oppgave tittel="Hurtigladeren" variabler="P=20:350:10 U=200:800:50" avledet="I=P*1000/U" krav="I<600"}
+<!-- tillegg: Claude -->
+a) Hva er elektrisk strøm, og hvordan henger strøm, spenning og effekt sammen?
+
+b) En hurtiglader for elbil leverer {{P}} kW ved {{U}} V. Hvor stor strøm går i ladekabelen?
+
+::: {.fasit}
+a) Ladning per tid; $P = UI$ · b) {{I}} A
+:::
+:::
+
+::: {.oppgave tittel="Hva koster lampa?" variabler="I=0.10:0.50:0.05 p=0.50:3.00:0.10 t=1:24:1" avledet="k=230*I/1000*t*p"}
+<!-- tillegg: Claude -->
+En lampe på $230\ \mathrm{V}$ trekker {{I}} A. Strømmen koster {{p}} kr per kWh. Hva koster det å ha lampa på i {{t}} timer?
+
+::: {.fasit}
+{{k}} kr
+:::
+:::
+
 ::::

@@ -166,4 +166,86 @@ $0.90\ \mathrm{s}$
 :::
 :::
 
+::: {.oppgave tittel="Den matematiske pendelen" variabler="m=0.10:1.00:0.05 L=0.50:3.00:0.25 th=4:15:1" avledet="Tp=2*pi*sqrt(L/g); E=m*g*L*(1-cosd(th))*1000"}
+<!-- tillegg: Claude -->
+En liten kule med masse {{m}} kg henger i en lett snor med lengde {{L}} m og svinger med største vinkelutslag {{th}}°.
+
+a) Bruk Newtons 2. lov langs banen og vis at $\ddot\theta + (\mathrm{g}/L)\theta = 0$ for små vinkler.
+
+b) Finn løsningen $\theta(t)$ når kula slippes fra ro ved $\theta_0$. Hva er perioden?
+
+c) Hvor stor er den mekaniske energien, regnet fra laveste punkt?
+
+::: {.fasit}
+b) $\theta(t) = \theta_0\cos(\sqrt{\mathrm{g}/L}\,t)$, $T =$ {{Tp}} s · c) {{E}} mJ
+:::
+:::
+
+::: {.oppgave tittel="Gyngen som fysisk pendel"}
+<!-- tillegg: Claude -->
+En gynge har masse $m$, treghetsmoment $I$ om opphengingspunktet, og massesenteret ligger avstanden $d$ under opphenget. Den svinger med små utslag.
+
+a) Bruk Newtons 2. lov for rotasjon og vis at $\ddot\theta + \dfrac{m\mathrm{g}d}{I}\theta = 0$.
+
+b) Bestem $\omega$ slik at $\theta(t) = \theta_0\sin(\omega t + \varphi)$ løser likningen.
+
+c) Hva blir likningen og $\omega$ hvis nesten all massen sitter i setet, slik at $I \approx md^2$?
+
+::: {.fasit}
+b) $\omega = \sqrt{m\mathrm{g}d/I}$ · c) $\ddot\theta + (\mathrm{g}/d)\theta = 0$ og $\omega = \sqrt{\mathrm{g}/d}$
+:::
+:::
+
+::: {.oppgave tittel="Tre pendler"}
+<!-- tillegg: Claude -->
+Tre pendler svinger med små utslag:
+
+- A: en liten kule med masse $m$ i enden av en lett snor med lengde $L$,
+- B: en tynn stang med masse $m$ og lengde $L$ som svinger om den ene enden,
+- C: en homogen kule med masse $m$ og radius $r$ som henger i en lett snor med lengde $L$ (snora festes i overflaten av kula).
+
+Ranger periodene $T_A$, $T_B$ og $T_C$. Begrunn uten å regne ut alt.
+
+::: {.fasit}
+$T_C > T_A > T_B$
+:::
+:::
+
+::: {.oppgave tittel="Kvadrat av fire staver" variabler="L=0.20:1.00:0.01" avledet="f=1/(2*pi)*sqrt(6*sqrt(2)/10*g/L)"}
+<!-- tillegg: Claude -->
+Fire like, tynne staver med lengde {{L}} m og masse $m$ hver er satt sammen til et kvadrat. Kvadratet henges opp i det ene hjørnet og svinger med små utslag i sitt eget plan.
+
+a) Vis at treghetsmomentet om opphengingspunktet er $I = \tfrac{10}{3}mL^2$.
+
+b) Hva er frekvensen til svingningene?
+
+::: {.fasit}
+b) {{f}} Hz
+:::
+:::
+
+::: {.oppgave tittel="Torsjonspendelen" variabler="M=0.50:3.00:0.25 R=5.0:20.0:1.0 T0=1.0:6.0:0.5 tm=0.010:0.200:0.010" avledet="kap=2*pi^2*M*(R/100)^2/T0^2; T2=T0/sqrt(2); n=tm/kap/(2*pi)" krav="n>0.3; n<30"}
+<!-- tillegg: Claude -->
+En tynn, sirkulær metallskive med masse {{M}} kg og radius {{R}} cm henger i en tynn kabel festet i sentrum. Når skiva vris og slippes, svinger den med perioden {{T0}} s. Kabelen gir et dreiemoment $\tau = -\kappa\theta$.
+
+a) Finn torsjonskonstanten $\kappa$.
+
+b) Skiva henges i en kabel med dobbelt så stor $\kappa$. Hva blir perioden?
+
+c) Kabelen ryker ved dreiemomentet {{tm}} N m. Hvor mange hele omdreininger kan skiva vris før kabelen ryker?
+
+::: {.fasit}
+a) {{kap|2}} N m/rad · b) {{T2}} s · c) {{n|2}} omdreininger
+:::
+:::
+
+::: {.oppgave tittel="Hvor lang er huska?" variabler="T=2.0:4.0:0.1" avledet="l=g*(T/(2*pi))^2"}
+<!-- tillegg: Claude -->
+Ei huske svinger med små utslag og bruker {{T}} s på én hel svingning. Anslå lengden.
+
+::: {.fasit}
+{{l}} m
+:::
+:::
+
 ::::

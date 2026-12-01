@@ -161,4 +161,35 @@ $14\ \mathrm{g}$
 :::
 :::
 
+::: {.oppgave tittel="Trekloss holdt nede av et tau" variabler="a=8:15:1 rho=450:900:50" avledet="V=(a/100)^3; B=1000*g*V; S=(1000-rho)*g*V"}
+<!-- tillegg: Claude -->
+En terning av tre har sidekant {{a}} cm og massetetthet {{rho}} kg/m³. Den holdes helt under vann av et tau festet i bunnen av bassenget. Tauet står loddrett.
+
+a) Hvor stor er oppdriften på terningen?
+
+b) Hvor stort er snordraget i tauet? Tegn alle kreftene på terningen først.
+
+::: {.fasit}
+a) {{B}} N · b) {{S}} N
+:::
+:::
+
+::: {.oppgave tittel="Finn tettheten med en flottør" variabler="dv=40:80:2 dx=36:90:2" avledet="rho=1000*dv/dx" krav="rho>700; rho<1500; abs(dx-dv)>3"}
+<!-- tillegg: Claude -->
+En flottør er et rett prisme av et homogent materiale. Når den flyter i ferskvann ($1000\ \mathrm{kg/m^3}$) med sidekantene loddrette, er {{dv}} mm av høyden under vann. I en ukjent væske er {{dx}} mm under vann. Hva er massetettheten til den ukjente væska?
+
+::: {.fasit}
+{{rho}} kg/m³
+:::
+:::
+
+::: {.oppgave tittel="To like store legemer" variabler="n=1.5:4.0:0.5 p=25:90:5" avledet="r=1/(n*p/100)"}
+<!-- tillegg: Claude -->
+To legemer har samme form og volum, men legeme 2 har {{n}} ganger så stor masse som legeme 1. Legeme 1 flyter i væske 1 med andelen {{p}} % av volumet under overflaten. Legeme 2 svever i ro helt nedsenket i væske 2. Hva er forholdet $\rho_1/\rho_2$ mellom massetetthetene til væskene?
+
+::: {.fasit}
+$\rho_1/\rho_2 =$ {{r}}
+:::
+:::
+
 ::::

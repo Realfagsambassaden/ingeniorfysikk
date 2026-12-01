@@ -193,4 +193,47 @@ $1.4\ \mathrm{m/s}$ og $12\ \mathrm{m/s^2}$
 :::
 :::
 
+::: {.oppgave tittel="Hva betyr symbolene?"}
+<!-- tillegg: Claude -->
+En harmonisk svingning kan skrives $x(t) = A\cos(\omega t + \varphi)$.
+
+a) Hva er $A$, $\omega$ og $\varphi$? Hvordan henger $\omega$ sammen med perioden $T$?
+
+b) Plott funksjonen (for eksempel i Python) for noen ulike verdier av $A$, $\omega$ og $\varphi$. Hva skjer med grafen når du endrer hver av dem?
+
+::: {.fasit}
+a) $A$ er amplituden (største utslag), $\omega$ vinkelfrekvensen og $\varphi$ fasekonstanten (hvor i svingningen vi er ved $t = 0$). $\omega = 2\pi/T$. b) $A$ strekker grafen loddrett, $\omega$ presser den sammen vannrett, $\varphi$ forskyver den sidelengs.
+:::
+:::
+
+::: {.oppgave tittel="Kloss på fjær fra start til periode" variabler="m=20:200:10 k=1.0:6.0:0.5 x0=2.0:8.0:0.5" avledet="Tp=2*pi*sqrt(m/1000/k)"}
+<!-- tillegg: Claude -->
+En kloss med masse {{m}} g er festet til en fjær med fjærkonstant {{k}} N/m og glir friksjonsfritt om likevektspunktet $x = 0$.
+
+a) Skriv opp Newtons 2. lov for klossen, og vis at $x(t) = A\cos(\omega t + \varphi)$ er en løsning når $\omega$ har en bestemt verdi. Hvilken?
+
+b) Ved $t = 0$ er $x = {{x0}}$ cm og $v = 0$. Finn $A$ og $\varphi$ (med $0 \le \varphi < \pi$).
+
+c) Er den mekaniske energien bevart? Hva er perioden?
+
+::: {.fasit}
+a) $\omega = \sqrt{k/m}$ · b) $A =$ {{x0}} cm, $\varphi = 0$ · c) Ja (ingen friksjon). $T =$ {{Tp}} s
+:::
+:::
+
+::: {.oppgave tittel="Hvor er farten og akselerasjonen størst?" variabler="m=0.20:2.00:0.10 k=20:200:10 A=2.0:10.0:0.5" avledet="vm=A/100*sqrt(k/m); am=k*A/100/m"}
+<!-- tillegg: Claude -->
+En kloss med masse {{m}} kg ligger på et friksjonsfritt underlag og er festet til en fjær med fjærkonstant {{k}} N/m. Den trekkes ut {{A}} cm og slippes.
+
+a) Hvor i bevegelsen er farten størst, og hvor er akselerasjonen størst: ved $x = \pm A$, ved $x = A/2$ eller ved $x = 0$?
+
+b) Hvor stor er den største farten?
+
+c) Hvor stor er den største akselerasjonen?
+
+::: {.fasit}
+a) Farten er størst i $x = 0$, akselerasjonen i $x = \pm A$. · b) {{vm}} m/s · c) {{am}} m/s²
+:::
+:::
+
 ::::
