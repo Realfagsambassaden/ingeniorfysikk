@@ -24,7 +24,7 @@ Endringen er proporsjonal med det som er igjen. Det gir eksponentiell nedgang, a
 ::: {.callout-important title="Utlading av en kondensator"}
 <!-- tillegg: Claude -->
 $$
-q(t) = Q_0e^{-t/\tau}, \qquad V_C(t) = V_0e^{-t/\tau}, \qquad I(t) = \frac{V_0}{R}e^{-t/\tau}
+q(t) = Q_0\mathrm{e}^{-t/\tau}, \qquad V_C(t) = V_0\mathrm{e}^{-t/\tau}, \qquad I(t) = \frac{V_0}{R}\mathrm{e}^{-t/\tau}
 $$
 der $\tau = RC$ er **tidskonstanten**.
 :::
@@ -37,7 +37,7 @@ En uladet kondensator kobles til en spenningskilde $\mathcal{E}$ gjennom en mots
 ::: {.callout-important title="Opplading av en kondensator"}
 <!-- tillegg: Claude -->
 $$
-V_C(t) = \mathcal{E}\left(1 - e^{-t/\tau}\right), \qquad I(t) = \frac{\mathcal{E}}{R}e^{-t/\tau}, \qquad \tau = RC
+V_C(t) = \mathcal{E}\left(1 - \mathrm{e}^{-t/\tau}\right), \qquad I(t) = \frac{\mathcal{E}}{R}\mathrm{e}^{-t/\tau}, \qquad \tau = RC
 $$
 :::
 
@@ -49,7 +49,7 @@ $$
 Tidskonstanten $\tau = RC$ har enheten $\Omega\cdot\mathrm{F} = (\mathrm{V/A})\cdot(\mathrm{C/V}) = \mathrm{C/A} = \mathrm{s}$. Den sier hvor fort kretsen reagerer:
 
 ::: {.kort}
-- **Etter $\tau$** er utladingen kommet ned til $e^{-1} \approx 37\ \%$.
+- **Etter $\tau$** er utladingen kommet ned til $\mathrm{e}^{-1} \approx 37\ \%$.
 - **Halveringstiden** er $t_{1/2} = \tau\ln2 \approx 0.69\,\tau$.
 - **Etter ca. $5\tau$** er kondensatoren i praksis helt utladet (eller ladet), under 1 % igjen.
 - **Stor $R$ eller stor $C$** gir langsom opplading og utlading.
@@ -70,7 +70,7 @@ $$
 $$
 **b)**
 $$
-V_C = 12\,e^{-2.0/1.0}\ \mathrm{V} = \underline{\underline{1.6\ \mathrm{V}}}
+V_C = 12\,\mathrm{e}^{-2.0/1.0}\ \mathrm{V} = \underline{\underline{1.6\ \mathrm{V}}}
 $$
 **c)**
 $$
