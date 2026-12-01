@@ -2,6 +2,7 @@
 title: "Dreiemoment på strømsløyfe"
 tema: magnetisme
 undertema: dreiemoment
+begreper: ["magnetisk dipolmoment", "dipolmoment", "strømsløyfe", "strømsløyfa", "likestrømsmotor"]
 ---
 
 <!-- video: kommer (videoer/ingeniorfysikk/15-04-dreiemoment-pa-stromsloyfe) -->

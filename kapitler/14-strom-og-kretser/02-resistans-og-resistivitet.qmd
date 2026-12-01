@@ -2,6 +2,7 @@
 title: "Resistans og resistivitet"
 tema: kretser
 undertema: motstand
+begreper: ["resistans", "resistansen", "resistivitet", "resistiviteten", "Ohms lov", "konduktivitet", "superleder", "superledere"]
 ---
 
 <!-- video: kommer (videoer/ingeniorfysikk/14-02-resistans-og-resistivitet) -->

@@ -2,6 +2,7 @@
 title: "Tvungne svingninger og resonans"
 tema: svingninger
 undertema: tvungen
+begreper: ["resonans", "resonansfrekvens", "resonansfrekvensen", "tvungen svingning", "tvungne svingninger"]
 ---
 
 <!-- video: kommer (videoer/ingeniorfysikk/09-04-tvungne-svingninger) -->

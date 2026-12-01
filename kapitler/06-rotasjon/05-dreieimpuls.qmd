@@ -3,6 +3,7 @@ title: "Dreieimpuls"
 tema: rotasjon
 undertema: dreieimpuls
 aliases: ["04-dreieimpuls.html"]
+begreper: ["dreieimpuls", "dreieimpulsen", "bevaring av dreieimpuls"]
 ---
 
 <!-- video: kommer (videoer/ingeniorfysikk/06-05-dreieimpuls) -->

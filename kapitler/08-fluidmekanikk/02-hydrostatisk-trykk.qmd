@@ -2,6 +2,7 @@
 title: "Hydrostatisk trykk og Pascals lov"
 tema: hydrostatikk
 undertema: trykk
+begreper: ["hydrostatisk trykk", "Pascals lov", "manometer"]
 ---
 
 <!-- video: kommer (videoer/ingeniorfysikk/08-02-hydrostatisk-trykk) -->

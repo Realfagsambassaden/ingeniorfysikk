@@ -2,6 +2,7 @@
 title: "Gjeldende siffer og standardform"
 tema: maling-og-usikkerhet
 undertema: gjeldende-siffer
+begreper: ["gjeldende siffer", "signifikante siffer", "standardform"]
 ---
 
 {{< video https://www.youtube.com/watch?v=EwD-_OH2gLo >}}

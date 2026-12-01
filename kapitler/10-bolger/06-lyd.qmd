@@ -2,6 +2,7 @@
 title: "Lyd og lydnivå"
 tema: bolger-og-lyd
 undertema: lyd
+begreper: ["lydnivå", "lydnivået", "desibel", "lydfart", "lydfarten"]
 ---
 
 <!-- video: kommer (videoer/ingeniorfysikk/10-06-lyd) -->

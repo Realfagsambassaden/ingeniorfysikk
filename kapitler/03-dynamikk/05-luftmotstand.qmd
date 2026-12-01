@@ -2,6 +2,7 @@
 title: "Luftmotstand, terminalfart og Eulers metode"
 tema: newtons-lover
 undertema: luftmotstand
+begreper: ["luftmotstand", "luftmotstanden", "terminalfart", "terminalfarten", "Eulers metode", "Stokes' lov"]
 ---
 
 <!-- video: kommer (videoer/ingeniorfysikk/03-05-luftmotstand) -->

@@ -2,6 +2,7 @@
 title: "Dopplereffekten"
 tema: bolger-og-lyd
 undertema: doppler
+begreper: ["dopplereffekten", "dopplereffekt"]
 ---
 
 <!-- video: kommer (videoer/ingeniorfysikk/10-07-dopplereffekten) -->

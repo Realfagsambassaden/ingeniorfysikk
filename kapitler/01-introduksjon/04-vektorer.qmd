@@ -2,6 +2,7 @@
 title: "Vektorer og dekomponering"
 tema: vektorer
 undertema: dekomponering
+begreper: ["vektor", "vektorer", "dekomponering", "skalarprodukt", "prikkprodukt", "kryssprodukt", "vektorprodukt", "enhetsvektor", "enhetsvektorer"]
 ---
 
 {{< video https://www.youtube.com/watch?v=c3yv7fgCnwA >}}

@@ -2,6 +2,7 @@
 title: "Bølgefunksjonen og bølgefart"
 tema: bolger-og-lyd
 undertema: bolgefart
+begreper: ["bølgefunksjonen", "bølgefart", "bølgefarten", "bølgetall", "bølgetallet", "bølgelikningen"]
 ---
 
 <!-- video: kommer (videoer/ingeniorfysikk/10-02-bolgefunksjonen) -->

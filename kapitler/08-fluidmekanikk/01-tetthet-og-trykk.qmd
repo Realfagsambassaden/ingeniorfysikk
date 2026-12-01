@@ -2,6 +2,7 @@
 title: "Tetthet og trykk"
 tema: hydrostatikk
 undertema: trykk
+begreper: ["massetetthet", "massetettheten", "lufttrykket"]
 ---
 
 <!-- video: kommer (videoer/ingeniorfysikk/08-01-tetthet-og-trykk) -->

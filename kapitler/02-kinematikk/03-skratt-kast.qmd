@@ -2,6 +2,7 @@
 title: "Bevegelse i to dimensjoner: skrått kast"
 tema: kinematikk
 undertema: to-dimensjoner
+begreper: ["skrått kast", "kastebevegelse", "kastelengde"]
 ---
 
 <!-- video: kommer (videoer/ingeniorfysikk/02-03-skratt-kast) -->

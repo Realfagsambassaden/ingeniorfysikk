@@ -2,6 +2,7 @@
 title: "Sirkelbevegelse og sentripetalakselerasjon"
 tema: sirkelbevegelse
 undertema: sentripetal
+begreper: ["sentripetalakselerasjon", "sentripetalakselerasjonen", "banefart", "banefarten", "baneakselerasjon"]
 ---
 
 {{< video https://www.youtube.com/watch?v=fVp15sFO1sE >}}

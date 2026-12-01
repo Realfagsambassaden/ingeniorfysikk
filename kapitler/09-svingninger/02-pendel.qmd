@@ -2,6 +2,7 @@
 title: "Matematisk og fysisk pendel"
 tema: svingninger
 undertema: pendel
+begreper: ["matematisk pendel", "fysisk pendel", "torsjonspendel"]
 ---
 
 <!-- video: kommer (videoer/ingeniorfysikk/09-02-pendel) -->

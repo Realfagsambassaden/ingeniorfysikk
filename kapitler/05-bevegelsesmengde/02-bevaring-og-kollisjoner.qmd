@@ -2,6 +2,7 @@
 title: "Bevaring av bevegelsesmengde og kollisjoner"
 tema: bevegelsesmengde
 undertema: kollisjoner
+begreper: ["bevaring av bevegelsesmengde", "elastisk støt", "uelastisk støt", "fullstendig uelastisk"]
 ---
 
 <!-- video: kommer (videoer/ingeniorfysikk/05-02-bevaring-og-kollisjoner) -->

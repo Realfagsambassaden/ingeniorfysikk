@@ -2,6 +2,7 @@
 title: "Bølger: begreper og typer"
 tema: bolger-og-lyd
 undertema: bolger
+begreper: ["bølgelengde", "bølgelengden", "transversal bølge", "longitudinal bølge", "tverrbølge", "langsbølge"]
 ---
 
 <!-- video: kommer (videoer/ingeniorfysikk/10-01-bolgebeskrivelse) -->

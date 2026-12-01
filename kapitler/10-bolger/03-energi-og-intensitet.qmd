@@ -2,6 +2,7 @@
 title: "Energi og intensitet"
 tema: bolger-og-lyd
 undertema: bolgeenergi
+begreper: ["intensiteten"]
 ---
 
 <!-- video: kommer (videoer/ingeniorfysikk/10-03-energi-og-intensitet) -->

@@ -2,6 +2,7 @@
 title: "Kraft og Newtons tre lover"
 tema: newtons-lover
 undertema: newtons-lover
+begreper: ["Newtons 1. lov", "Newtons første lov", "Newtons 2. lov", "Newtons andre lov", "Newtons 3. lov", "Newtons tredje lov", "Newtons lover", "kraftsum", "kraftsummen", "normalkraft", "normalkraften"]
 ---
 
 {{< video https://www.youtube.com/watch?v=i6viZK9dZxI >}}

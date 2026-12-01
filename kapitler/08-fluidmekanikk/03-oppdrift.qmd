@@ -2,6 +2,7 @@
 title: "Oppdrift og Arkimedes' lov"
 tema: hydrostatikk
 undertema: oppdrift
+begreper: ["oppdrift", "oppdriften", "Arkimedes' lov", "Arkimedes’ lov"]
 ---
 
 <!-- video: kommer (videoer/ingeniorfysikk/08-03-oppdrift) -->

@@ -2,6 +2,7 @@
 title: "Potensiell energi og bevaring av energi"
 tema: arbeid-og-energi
 undertema: energibevaring
+begreper: ["potensiell energi", "potensielle energien", "energibevaring", "bevaring av energi", "mekanisk energi", "mekaniske energien", "konservativ kraft", "konservative krefter"]
 ---
 
 {{< video https://www.youtube.com/watch?v=ZJvMVO8RaZQ >}}

@@ -2,6 +2,7 @@
 title: "Bevegelsesindusert emf"
 tema: induksjon
 undertema: bevegelses-emf
+begreper: ["bevegelsesindusert emf", "bevegelses-emf"]
 ---
 
 <!-- video: kommer (videoer/ingeniorfysikk/17-02-bevegelses-emf) -->

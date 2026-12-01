@@ -2,6 +2,7 @@
 title: "Enkel harmonisk svingning"
 tema: svingninger
 undertema: harmoniske
+begreper: ["amplitude", "amplituden", "harmonisk svingning", "harmoniske svingninger", "harmonisk oscillator", "vinkelfrekvens", "vinkelfrekvensen"]
 ---
 
 <!-- video: kommer (videoer/ingeniorfysikk/09-01-harmonisk-svingning) -->

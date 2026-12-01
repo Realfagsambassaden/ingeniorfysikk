@@ -2,6 +2,7 @@
 title: "Bevegelsesmengde og kraftstøt"
 tema: bevegelsesmengde
 undertema: kraftstot
+begreper: ["bevegelsesmengde", "bevegelsesmengden", "kraftstøt", "kraftstøtet"]
 ---
 
 <!-- video: kommer (videoer/ingeniorfysikk/05-01-bevegelsesmengde-og-kraftstot) -->

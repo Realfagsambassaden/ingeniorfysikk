@@ -3,6 +3,7 @@ title: "Friksjon, fjærer og trinser"
 tema: newtons-lover
 undertema: friksjon-fjaer-snorer
 aliases: ["03-friksjon-fjaer-trinser.html"]
+begreper: ["friksjonskraft", "friksjonskraften", "friksjonstall", "friksjonstallet", "friksjonskoeffisient", "Hookes lov", "fjærkraft", "fjærkraften", "fjærkonstant", "fjærkonstanten", "snordrag", "snordraget"]
 ---
 
 <!-- video: kommer (videoer/ingeniorfysikk/03-02-friksjon-fjaer-trinser) -->

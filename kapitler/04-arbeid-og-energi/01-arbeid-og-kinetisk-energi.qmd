@@ -2,6 +2,7 @@
 title: "Arbeid og kinetisk energi"
 tema: arbeid-og-energi
 undertema: arbeid
+begreper: ["kinetisk energi", "kinetiske energien", "arbeid-energi-setningen"]
 ---
 
 {{< video https://www.youtube.com/watch?v=RDi3DD0Cehk >}}

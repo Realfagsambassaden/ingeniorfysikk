@@ -2,6 +2,7 @@
 title: "Serie, parallell og Kirchhoffs lover"
 tema: kretser
 undertema: kirchhoff
+begreper: ["Kirchhoffs lover", "Kirchhoffs 1. lov", "Kirchhoffs 2. lov", "seriekobling", "parallellkobling", "amperemeter", "voltmeter"]
 ---
 
 <!-- video: kommer (videoer/ingeniorfysikk/14-04-kirchhoffs-lover) -->

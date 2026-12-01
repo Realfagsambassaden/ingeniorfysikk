@@ -2,6 +2,7 @@
 title: "Dempede svingninger"
 tema: svingninger
 undertema: dempet
+begreper: ["dempet svingning", "dempede svingninger", "kritisk demping", "underkritisk", "overkritisk", "dempingskonstant"]
 ---
 
 <!-- video: kommer (videoer/ingeniorfysikk/09-03-dempede-svingninger) -->

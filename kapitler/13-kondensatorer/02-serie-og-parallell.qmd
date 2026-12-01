@@ -2,6 +2,7 @@
 title: "Serie- og parallellkobling"
 tema: kondensatorer
 undertema: kobling
+begreper: ["kondensatorer i serie", "kondensatorer i parallell"]
 ---
 
 <!-- video: kommer (videoer/ingeniorfysikk/13-02-serie-og-parallell) -->

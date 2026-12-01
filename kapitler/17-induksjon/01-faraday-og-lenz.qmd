@@ -2,6 +2,7 @@
 title: "Faradays og Lenz' lov"
 tema: induksjon
 undertema: faraday
+begreper: ["Faradays lov", "Lenz' lov", "indusert emf", "induksjonsloven"]
 ---
 
 <!-- video: kommer (videoer/ingeniorfysikk/17-01-faraday-og-lenz) -->

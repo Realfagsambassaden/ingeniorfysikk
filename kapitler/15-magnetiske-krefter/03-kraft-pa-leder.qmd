@@ -2,6 +2,7 @@
 title: "Kraft på strømførende leder"
 tema: magnetisme
 undertema: kraft-leder
+begreper: ["kraft på en leder", "kraft på strømførende leder"]
 ---
 
 <!-- video: kommer (videoer/ingeniorfysikk/15-03-kraft-pa-leder) -->

@@ -2,6 +2,7 @@
 title: "Ampères lov"
 tema: kilder-magnetfelt
 undertema: ampere
+begreper: ["Ampères lov", "Amperes lov"]
 ---
 
 <!-- video: kommer (videoer/ingeniorfysikk/16-03-amperes-lov) -->

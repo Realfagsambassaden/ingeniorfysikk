@@ -2,6 +2,7 @@
 title: "Massesenter og systemer av legemer"
 tema: statikk
 undertema: massesenter
+begreper: ["massesenter", "massesenteret", "tyngdepunkt", "tyngdepunktet"]
 ---
 
 <!-- video: kommer (videoer/ingeniorfysikk/05-03-massesenter) -->

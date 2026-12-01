@@ -2,6 +2,7 @@
 title: "Kraftmoment, rulling og arbeid ved rotasjon"
 tema: rotasjon
 undertema: rulling
+begreper: ["kraftmoment", "kraftmomentet", "dreiemoment", "ren rulling", "Newtons 2. lov for rotasjon"]
 ---
 
 <!-- video: kommer (videoer/ingeniorfysikk/06-03-kraftmoment-og-rulling) -->

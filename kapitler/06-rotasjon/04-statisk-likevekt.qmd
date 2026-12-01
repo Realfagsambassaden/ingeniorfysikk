@@ -2,6 +2,7 @@
 title: "Statisk likevekt"
 tema: statikk
 undertema: kraftlikevekt
+begreper: ["statisk likevekt", "likevektsbetingelsene"]
 ---
 
 <!-- video: kommer (videoer/ingeniorfysikk/06-04-statisk-likevekt) -->
