@@ -1,0 +1,30 @@
+\begin{tikzpicture}
+\tikzset{kule/.style={thick,fill=black!6}, stav/.style={thick,fill=black!20,rounded corners=1pt}}
+\newcommand{\stav}[1]{\draw[stav] (#1-2.0,-0.25) rectangle (#1-1.15,0.25); \foreach \y in {-0.12,0.12} \node[bla] at (#1-1.55,\y) {\tiny$-$};}
+\newcommand{\jord}[1]{\draw[thick] (#1,-0.75) -- (#1,-1.4); \draw[thick] (#1-0.3,-1.4) -- (#1+0.3,-1.4); \draw[thick] (#1-0.2,-1.5) -- (#1+0.2,-1.5); \draw[thick] (#1-0.1,-1.6) -- (#1+0.1,-1.6);}
+% 1
+\stav{0}\draw[kule] (0,0) circle (0.75);
+\foreach \a in {150,180,210} \node[rod] at (\a:0.55) {\scriptsize$+$};
+\foreach \a in {-30,0,30} \node[bla] at (\a:0.55) {\scriptsize$-$};
+\node at (0,1.1) {(1)};
+% 2
+\begin{scope}[xshift=4cm]
+\stav{0}\draw[kule] (0,0) circle (0.75);
+\foreach \a in {150,180,210} \node[rod] at (\a:0.55) {\scriptsize$+$};
+\draw[thick] (0.53,-0.53) -- (0.9,-0.9) -- (0.9,-1.4); \draw[thick] (0.6,-1.4) -- (1.2,-1.4); \draw[thick] (0.7,-1.5) -- (1.1,-1.5); \draw[thick] (0.8,-1.6) -- (1.0,-1.6);
+\draw[->,bla] (0.2,-0.2) -- (0.75,-1.1) node[left,font=\scriptsize]{$e^-$};
+\node at (0,1.1) {(2)};
+\end{scope}
+% 3
+\begin{scope}[xshift=8cm]
+\stav{0}\draw[kule] (0,0) circle (0.75);
+\foreach \a in {150,180,210} \node[rod] at (\a:0.55) {\scriptsize$+$};
+\node at (0,1.1) {(3)};
+\end{scope}
+% 4
+\begin{scope}[xshift=11.3cm]
+\draw[kule] (0,0) circle (0.75);
+\foreach \a in {90,210,330} \node[rod] at (\a:0.5) {\scriptsize$+$};
+\node at (0,1.1) {(4)};
+\end{scope}
+\end{tikzpicture}

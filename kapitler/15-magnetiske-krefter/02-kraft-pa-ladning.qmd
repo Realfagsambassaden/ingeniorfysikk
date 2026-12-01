@@ -110,6 +110,39 @@ v = \frac EB
 $$
 Bare partikler med denne farten går rett gjennom. De andre bøyes av. Dette kalles en **hastighetsvelger** (Wienfilter), og den brukes ofte foran et massespektrometer.
 
+## Hall-effekten
+
+<!-- tillegg: Claude -->
+Send en strøm $I$ gjennom en flat leder og legg et magnetfelt $B$ vinkelrett på den. Ladningsbærerne som går gjennom lederen, får en magnetisk kraft sidelengs og hoper seg opp på den ene kanten. Da oppstår et elektrisk felt $E_H$ på tvers av lederen. Oppsamlingen stopper når den elektriske kraften balanserer den magnetiske, akkurat som i hastighetsvelgeren:
+$$
+qE_H = qv_dB \quad\Rightarrow\quad E_H = v_dB
+$$
+der $v_d$ er driftsfarten. Over bredden $w$ av lederen gir det en målbar spenning, **Hall-spenningen**:
+
+::: {.graa}
+$$
+V_H = E_Hw = v_dBw = \frac{IB}{nqt}
+$$
+:::
+
+<!-- tillegg: Claude -->
+Her er $n$ antall ladningsbærere per volum og $t$ tykkelsen til lederen (vi brukte $I = nqv_dA$ med $A = wt$). Hall-effekten er nyttig på to måter:
+
+- **Måle magnetfelt.** Kjenner vi $I$, $n$ og $t$, gir $V_H$ oss $B$. En **Hall-sonde** er den vanligste magnetfeltmåleren, og den sitter også i mobiltelefoner (kompass) og i bilers hjulsensorer.
+- **Finne fortegnet til ladningsbærerne.** Positive og negative bærere hoper seg opp på samme kant, men gir motsatt fortegn på spenningen. Slik ble det vist at strømmen i metaller føres av negative ladninger.
+
+::: {.eksempel}
+<!-- tillegg: Claude -->
+**Eksempel: Hall-spenning i kobber.** En kobberstrimmel er $2.0\ \mathrm{cm}$ bred og $0.10\ \mathrm{mm}$ tykk og fører $5.0\ \mathrm{A}$ i et felt på $1.2\ \mathrm{T}$. Kobber har $n = 8.5\cdot10^{28}\ \mathrm{m^{-3}}$ frie elektroner. Hvor stor er Hall-spenningen?
+
+::: {.losning}
+$$
+V_H = \frac{IB}{n\mathrm{e}t} = \frac{5.0\ \mathrm{A}\cdot1.2\ \mathrm{T}}{8.5\cdot10^{28}\ \mathrm{m^{-3}}\cdot1.60\cdot10^{-19}\ \mathrm{C}\cdot1.0\cdot10^{-4}\ \mathrm{m}} = 4.4\ \mathrm{\mu V}
+$$
+Spenningen er svært liten i metaller, fordi $n$ er så stor. I halvledere er $n$ mye mindre, og Hall-spenningen blir lett å måle. Derfor lages Hall-sonder av halvledere.
+:::
+:::
+
 :::: {.oppgaver}
 
 ::: {.oppgave tittel="Retningen på kraften"}
@@ -140,6 +173,15 @@ $0.11\ \mathrm{m}$
 <!-- tillegg: Claude -->
 I et massespektrometer dobles akselerasjonsspenningen. Hva skjer med radien? Og hvis i stedet magnetfeltet dobles?
 
+:::
+
+::: {.oppgave tittel="Hall-sonde"}
+<!-- tillegg: Claude -->
+En Hall-sonde av en halvleder er $0.20\ \mathrm{mm}$ tykk og har $n = 1.0\cdot10^{22}\ \mathrm{m^{-3}}$ ladningsbærere med ladning $\mathrm{e}$. Med strømmen $1.0\ \mathrm{mA}$ måles Hall-spenningen $1.5\ \mathrm{mV}$. Hvor sterkt er magnetfeltet?
+
+::: {.fasit}
+$B = 0.48\ \mathrm{T}$
+:::
 :::
 
 ::::

@@ -1,0 +1,14 @@
+\begin{tikzpicture}
+\def\A{2}\def\th{50}
+\draw[thick] (0,0) circle (\A);
+\draw[akse] (-2.8,-3.2) -- (2.9,-3.2) node[right]{$x$};
+\foreach \x/\l in {-2/-A,0/0,2/A} \draw (\x,-3.1) -- (\x,-3.3) node[below]{$\l$};
+\draw[->,thick,lilla] (0.9,0) arc (0:\th:0.9) node[midway,right]{$\theta = \omega t + \varphi$};
+\draw[thick] (0,0) -- (\th:\A) node[midway,above left]{$A$};
+\fill[bla] (\th:\A) circle (2.5pt);
+\draw[vek,bla] (\th:\A) -- ++(\th+90:1.1) node[above]{$v = \omega A$};
+\draw[dashed] (\th:\A) -- ({\A*cos(\th)},-3.2);
+\fill[rod] ({\A*cos(\th)},-3.2) circle (3pt);
+\draw[<->,rod,thick] (-2,-2.7) -- (2,-2.7) node[midway,below,fill=white,inner sep=1pt,yshift=-1pt]{\small skyggen};
+\draw[->,thick] (2.3,0.6) arc (15:45:2.3) node[right]{$\omega$};
+\end{tikzpicture}

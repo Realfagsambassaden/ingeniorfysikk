@@ -80,6 +80,34 @@ Bare $v = \sqrt{2\mathrm{g}h}$ har enheten til en fart. Den andre *kan ikke* væ
 :::
 :::
 
+## Dimensjonsanalyse
+
+<!-- tillegg: Claude -->
+Den første regelen kan brukes mer systematisk. Hver størrelse har en **dimensjon**, uttrykt med grunnstørrelsene lengde $[L]$, masse $[M]$ og tid $[T]$ (og strøm, temperatur … når de trengs). Fart har dimensjonen $[L][T]^{-1}$, kraft har $[M][L][T]^{-2}$. Dimensjonen sier hva slags størrelse noe er, uavhengig av om vi måler i meter eller fot.
+
+::: {.kort}
+- **Hvert ledd har samme dimensjon.** En likning der leddene har ulik dimensjon, er garantert feil.
+- **Argumentet til** $\sin$, $\cos$, $e^x$ og $\ln$ **er dimensjonsløst.** Derfor står det $\omega t$ og ikke $t$ alene i $\cos(\omega t)$.
+- **Tallfaktorer** som $\tfrac12$ eller $2\pi$ har ingen dimensjon, og dimensjonsanalyse kan ikke finne dem.
+:::
+
+::: {.eksempel}
+<!-- tillegg: Claude -->
+**Eksempel: Perioden til en pendel.** Perioden $T$ til en pendel kan bare avhenge av snorlengden $l$, massen $m$ og tyngdeakselerasjonen $\mathrm{g}$. Hvordan må $T$ avhenge av dem?
+
+::: {.losning}
+Vi prøver $T = C\,l^a m^b\mathrm{g}^c$, der $C$ er et dimensjonsløst tall. Dimensjonene må stemme:
+$$
+[T] = [L]^a[M]^b\left([L][T]^{-2}\right)^c = [L]^{a+c}[M]^b[T]^{-2c}
+$$
+Det gir $b = 0$, $-2c = 1$ og $a + c = 0$, altså $c = -\tfrac12$ og $a = \tfrac12$:
+$$
+T = C\sqrt{\frac{l}{\mathrm{g}}}
+$$
+Perioden avhenger ikke av massen! Tallet $C$ kan ikke dimensjonsanalysen gi oss. (Det viser seg å være $2\pi$, se [Matematisk og fysisk pendel](../09-svingninger/02-pendel.qmd).)
+:::
+:::
+
 ## Å regne om enheter
 
 Trikset er å **erstatte hver enhet med det den er lik i SI**, og så regne ut tallet. Enhetene oppfører seg akkurat som bokstaver i algebra: De kan ganges, deles og forkortes.
@@ -145,6 +173,15 @@ Svingetiden $T$ til en pendel kan bare avhenge av snorlengden $L$, massen $m$ og
 
 ::: {.fasit}
 $T = C\sqrt{\frac{L}{\mathrm{g}}}$
+:::
+:::
+
+::: {.oppgave tittel="Dimensjonen til en konstant"}
+<!-- tillegg: Claude -->
+Luftmotstanden på en liten kule i sakte bevegelse kan skrives $F = bv$. Hvilken dimensjon og SI-enhet har $b$?
+
+::: {.fasit}
+$[M][T]^{-1}$, altså $\mathrm{kg/s}$
 :::
 :::
 

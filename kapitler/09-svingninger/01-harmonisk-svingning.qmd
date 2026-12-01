@@ -67,6 +67,25 @@ $$
 - **Faseforskyvning:** Farten er en kvart periode foran posisjonen, akselerasjonen er en halv periode forskjøvet (motsatt fase).
 :::
 
+## Harmonisk svingning og sirkelbevegelse
+
+<!-- tillegg: Claude -->
+Se for deg en ball som går rundt i en sirkel med radius $A$ og konstant vinkelfart $\omega$, og at du ser sirkelen rett fra siden (eller ser skyggen av ballen på en vegg). Vinkelen er $\theta(t) = \omega t + \varphi$, så $x$-koordinaten til ballen er
+$$
+x(t) = A\cos(\omega t + \varphi)
+$$
+Det er nøyaktig harmonisk svingning! **Skyggen av en jevn sirkelbevegelse svinger harmonisk.**
+
+![Ballen går rundt med konstant fart. Projeksjonen ned på $x$-aksen svinger fram og tilbake mellom $-A$ og $A$.](../../bilder/harmonisk-sirkel.svg){.tikz-fig style="width:360px"}
+
+<!-- tillegg: Claude -->
+Bildet forklarer flere ting på en gang:
+
+- **Vinkelfrekvensen** $\omega$ i svingningen er vinkelfarten i sirkelbevegelsen. Én periode er én runde: $T = 2\pi/\omega$.
+- **Farten.** Ballen har banefart $\omega A$. Projeksjonen er størst når ballen passerer $x = 0$, og null i ytterpunktene: $v_x = -\omega A\sin(\omega t + \varphi)$.
+- **Akselerasjonen.** Sentripetalakselerasjonen $\omega^2A$ peker mot sentrum. Dens $x$-komponent er $a_x = -\omega^2 A\cos(\omega t + \varphi) = -\omega^2x$, akkurat bevegelseslikningen for harmonisk svingning.
+- **Fasekonstanten** $\varphi$ er vinkelen ballen startet på.
+
 ## Energi
 
 <!-- tillegg: Claude -->
@@ -162,6 +181,15 @@ Den samme klossen står i likevekt og får et dytt slik at den har farten $0.60\
 
 ::: {.fasit}
 $3.0\ \mathrm{cm}$ · $0.030\sin(20t)\ \mathrm{m}$
+:::
+:::
+
+::: {.oppgave tittel="Skyggen av en pedal"}
+<!-- tillegg: Claude -->
+En pedal på en sykkel går rundt i en sirkel med radius $17\ \mathrm{cm}$, med 80 omdreininger i minuttet. Sola står rett over sykkelen, så skyggen av pedalen svinger fram og tilbake på bakken. Hvor stor er den største farten og den største akselerasjonen til skyggen?
+
+::: {.fasit}
+$1.4\ \mathrm{m/s}$ og $12\ \mathrm{m/s^2}$
 :::
 :::
 

@@ -129,6 +129,42 @@ I = np.linalg.solve(A, b)
 print("I1, I2, I3 =", np.round(I, 3), "A")
 ```
 
+## Måle strøm og spenning
+
+<!-- tillegg: Claude -->
+- Et **amperemeter** måler strømmen *gjennom* en komponent, så det kobles **i serie** med komponenten. Det skal ikke endre strømmen, så det må ha **svært liten** indre resistans.
+- Et **voltmeter** måler spenningen *over* en komponent, så det kobles **i parallell** med komponenten. Det skal ikke stjele strøm, så det må ha **svært stor** indre resistans.
+
+![Amperemeteret (A) står i serie med motstanden, voltmeteret (V) i parallell med den.](../../bilder/maleinstrumenter.svg){.tikz-fig style="width:360px"}
+
+<!-- tillegg: Claude -->
+Et **ideelt** amperemeter har resistans null og et ideelt voltmeter uendelig stor resistans. Ekte instrumenter er nesten ideelle, og et vanlig multimeter kan stilles om mellom de to. Kobler du et amperemeter i parallell over en komponent, kortslutter du den, og det går stor strøm gjennom instrumentet. Derfor har amperemetre ofte en sikring.
+
+::: {.eksempel}
+<!-- tillegg: Claude -->
+**Eksempel: Voltmeter som ikke er ideelt.** To motstander på $10\ \mathrm{k\Omega}$ står i serie over et batteri på $12\ \mathrm{V}$. Et voltmeter med indre resistans $100\ \mathrm{k\Omega}$ kobles over den ene motstanden. Hva viser det?
+
+::: {.losning}
+Uten voltmeteret er det $6.0\ \mathrm{V}$ over hver motstand. Med voltmeteret er motstanden det måler over, parallellkoblet med $100\ \mathrm{k\Omega}$:
+$$
+R_\parallel = \frac{10\cdot100}{10 + 100}\ \mathrm{k\Omega} = 9.09\ \mathrm{k\Omega}, \qquad V = 12\ \mathrm{V}\cdot\frac{9.09}{10 + 9.09} = 5.7\ \mathrm{V}
+$$
+Voltmeteret viser $5.7\ \mathrm{V}$ i stedet for $6.0\ \mathrm{V}$. Jo større indre resistans, desto mindre forstyrrer det kretsen.
+:::
+:::
+
+## Elsikkerhet
+
+<!-- tillegg: Claude -->
+Det er **strømmen gjennom kroppen** som er farlig, ikke spenningen i seg selv. Allerede rundt $10\ \mathrm{mA}$ gjennom kroppen kan musklene krampe slik at du ikke klarer å slippe, og $50$–$100\ \mathrm{mA}$ gjennom hjertet kan gi hjerteflimmer. Tørr hud har stor resistans, men våt hud har mye mindre. Derfor er strøm og vann en farlig kombinasjon.
+
+<!-- tillegg: Claude -->
+Hjemme beskytter vi oss på tre måter:
+
+- **Sikringen** (eller automatsikringen) bryter kretsen når strømmen blir større enn ledningene tåler, for eksempel ved kortslutning eller for mange apparater på én kurs. Den beskytter ledningene mot overoppheting og brann.
+- **Jording:** Apparater med metallkasse har en jordledning. Kommer en strømførende ledning borti kassa, går strømmen til jord gjennom jordledningen i stedet for gjennom den som tar på kassa.
+- **Jordfeilbryteren** sammenligner strømmen som går ut og inn av en kurs. Er det forskjell, lekker strøm et annet sted, kanskje gjennom en person, og bryteren slår av på brøkdelen av et sekund ved bare noen få milliampere forskjell.
+
 :::: {.oppgaver}
 
 ::: {.oppgave tittel="Julelys"}
@@ -161,6 +197,15 @@ I kretsen med to batterier: Hvor stor må $\mathcal{E}_2$ være for at det ikke 
 
 ::: {.fasit}
 $9.0\ \mathrm{V}$
+:::
+:::
+
+::: {.oppgave tittel="Feil kobling"}
+<!-- tillegg: Claude -->
+En student kobler et amperemeter i parallell over en lyspære i en krets med et batteri på $9.0\ \mathrm{V}$. Amperemeteret har resistans $0.10\ \Omega$, og pæra har resistans $45\ \Omega$. Hva skjer med pæra, og hvor stor blir strømmen gjennom amperemeteret? (Se bort fra den indre resistansen i batteriet.)
+
+::: {.fasit}
+Pæra slukner nesten helt; strømmen gjennom amperemeteret blir $90\ \mathrm{A}$ (i praksis går sikringen)
 :::
 :::
 
