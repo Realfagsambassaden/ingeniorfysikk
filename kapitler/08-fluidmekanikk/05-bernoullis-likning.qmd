@@ -201,4 +201,42 @@ $3.0\ \mathrm{kW}$
 :::
 :::
 
+::: {.oppgave tittel="Tanken tømmes" variabler="D=2.0:4.0:0.5 h1=3.0:8.0:0.5 d=2.0:5.0:0.5 h2=0.30:1.00:0.10" avledet="Q=pi*(d/100)^2/4*sqrt(2*g*(h1-h2))*1000"}
+<!-- tillegg: Claude -->
+En åpen tank med sirkulært tverrsnitt har diameter {{D}} m. Vannflaten ligger {{h1}} m over bunnen. Vannet renner ut gjennom et tapperør med diameter {{d}} cm, med sentrum {{h2}} m over bunnen. Hvor stor er volumstrømmen ut idet tømmingen starter? Se bort fra tap, og begrunn at farten til vannflaten kan neglisjeres.
+
+::: {.fasit}
+{{Q}} L/s
+:::
+:::
+
+::: {.oppgave tittel="Hvor stor er tanken?" variabler="p=0.05:0.50:0.01" avledet="r=0.5/sqrt(p/100)"}
+<!-- tillegg: Claude -->
+En sylinderformet tank med radius $R$ tømmes gjennom et rør med diameter $d$ nær bunnen. Se bort fra all friksjon. Vannflaten synker med en fart som er {{p}} % av farten til vannet ut av røret. Hva er forholdet $R/d$?
+
+::: {.fasit}
+$R/d =$ {{r}}
+:::
+:::
+
+::: {.oppgave tittel="Utløp under vannflaten" variabler="h=3.0:12.0:0.1" avledet="v=sqrt(2*g*h)"}
+<!-- tillegg: Claude -->
+Et vannrett rør går ut fra en stor tank. Røret ligger {{h}} m under vannflaten. Det er lufttrykk både over vannflaten og ved utløpet, og vi ser bort fra friksjon. Hvor stor er farten til vannet ut av røret?
+
+::: {.fasit}
+{{v}} m/s
+:::
+:::
+
+::: {.oppgave tittel="Lengst mulig vannstråle"}
+<!-- tillegg: Claude -->
+Et åpent pappbeger med høyde $H$ står på et bord og er helt fullt av vann. Du stikker et lite hull i sideveggen i høyden $y$ over bunnen. Strålen kommer ut vannrett og treffer bordet i avstanden $x$ fra begeret. Se bort fra tap.
+
+Hvor må hullet være for at $x$ skal bli størst mulig? Hvor langt når strålen da?
+
+::: {.fasit}
+$y = H/2$, og da er $x = H$.
+:::
+:::
+
 ::::

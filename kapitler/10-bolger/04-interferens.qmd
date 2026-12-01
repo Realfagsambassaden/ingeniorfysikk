@@ -123,4 +123,19 @@ $3.4\cdot10^{2}\ \mathrm{Hz}$
 :::
 :::
 
+::: {.oppgave tittel="To bølger med faseforskjell" variabler="A=1.0:5.0:0.5 phi=20:160:10" avledet="As=2*A*cosd(phi/2)"}
+<!-- tillegg: Claude -->
+To harmoniske bølger går samme vei: $y_1 = A\sin(kx - \omega t + \varphi)$ og $y_2 = A\sin(kx - \omega t)$.
+
+a) Bruk $\sin u + \sin v = 2\sin\frac{u+v}{2}\cos\frac{u-v}{2}$ og vis at $y = 2A\cos\frac{\varphi}{2}\sin\left(kx - \omega t + \frac{\varphi}{2}\right)$.
+
+b) Hvilken faseforskjell gir total utslukking, og hvilken gir størst mulig amplitude?
+
+c) Med $A = {{A}}$ cm og $\varphi = {{phi}}°$: hvor stor er den samlede amplituden?
+
+::: {.fasit}
+b) $\varphi = \pi$ (utslukking), $\varphi = 0$ (amplitude $2A$) · c) {{As}} cm
+:::
+:::
+
 ::::

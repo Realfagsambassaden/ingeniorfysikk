@@ -218,4 +218,43 @@ $5.4\ \mathrm{kW}$
 :::
 :::
 
+::: {.oppgave tittel="Reservoar med langt utløpsrør" variabler="L=40:120:10 D=0.60:1.00:0.05 e=0.20:1.00:0.05 Q=4.0:10.0:0.5 K=0.5:1.0:0.1" avledet="v=Q/(pi*D^2/4); Re=v*D/1.0e-6; er=e/1000/D; f=(-1.8*log((er/3.7)^1.11+6.9/Re))^(-2); h1=v^2/(2*g)*(1+f*L/D); h2=v^2/(2*g)*(1+f*L/D+K)" krav="h2<60"}
+<!-- tillegg: Claude -->
+Et stort vannreservoar tømmes gjennom et rør med lengde {{L}} m, diameter {{D}} m og ruhet {{e}} mm. Det er lufttrykk over vannflaten og ved utløpet. Volumstrømmen skal være {{Q}} m³/s. Bruk $\nu = 1.0\cdot10^{-6}\ \mathrm{m^2/s}$ for vann.
+
+a) Finn friksjonsfaktoren $f$ (Moody-diagrammet eller Haalands formel).
+
+b) Hvor høyt over utløpet må vannflaten ligge når bare rørfriksjonen tas med?
+
+c) Hvor høyt må den ligge når det i tillegg er et innløpstap med $K = {{K}}$?
+
+::: {.fasit}
+a) $f \approx$ {{f|2}} · b) {{h1}} m · c) {{h2}} m
+:::
+:::
+
+::: {.oppgave tittel="Kort rør med tap i innløp og utløp" variabler="v=2.0:6.0:0.5 L=0.20:0.50:0.05 D=0.8:2.0:0.2" avledet="Re=v*D/100/1.0e-6; er=0.050/1000/(D/100); f=(-1.8*log((er/3.7)^1.11+6.9/Re))^(-2); hL=(f*L/(D/100)+1.5)*v^2/(2*g)"}
+<!-- tillegg: Claude -->
+Vann strømmer med farten {{v}} m/s gjennom et rør med lengde {{L}} m, diameter {{D}} cm og ruhet $0.050\ \mathrm{mm}$. Innløpet har tapskoeffisient $K = 0.5$, og utløpet har $K = 1.0$. Bruk $\nu = 1.0\cdot10^{-6}\ \mathrm{m^2/s}$. Hvor stor er den samlede tapshøyden?
+
+::: {.fasit}
+{{hL}} m
+:::
+:::
+
+::: {.oppgave tittel="Vannkraftverket" variabler="h=200:600:50 D=1.2:2.0:0.1 L=1.0:3.0:0.5 Q=8:16:1" avledet="v=Q/(pi*D^2/4); Re=v*D/1.0e-6; er=0.10/1000/D; f=(-1.8*log((er/3.7)^1.11+6.9/Re))^(-2); hf=f*L*1000/D*v^2/(2*g); P=1000*g*Q*(h-hf)/1e6" krav="hf<0.3*h"}
+<!-- tillegg: Claude -->
+En turbin ligger {{h}} m lavere enn vannflaten i et magasin. Røret ned til turbinen har innvendig diameter {{D}} m, lengde {{L}} km og ruhet $0.10\ \mathrm{mm}$. Volumstrømmen er {{Q}} m³/s. Ta bare med rørfriksjonen, og bruk $\nu = 1.0\cdot10^{-6}\ \mathrm{m^2/s}$.
+
+a) Finn friksjonsfaktoren $f$.
+
+b) Hvor stor er tapshøyden på grunn av rørfriksjonen?
+
+c) Hvor stor effekt kan turbinen høyst hente ut?
+
+::: {.fasit}
+a) $f \approx$ {{f|2}} · b) {{hf}} m · c) {{P}} MW
+:::
+:::
+
 ::::

@@ -134,4 +134,56 @@ $-2.0\ \mathrm{cm}$ · $-0.085\ \mathrm{m/s}$
 :::
 :::
 
+::: {.oppgave tittel="Havbølgen" variabler="T=3:10:1 lam=10:60:5 H=0.6:3.0:0.2 t1=1:2:1" avledet="A=H/2; k=2*pi/lam; w=2*pi/T; v=lam/T; dx=v*t1"}
+<!-- tillegg: Claude -->
+En havbølge beskrives av $y(x,t) = A\sin(kx - \omega t)$. Perioden er {{T}} s, bølgelengden {{lam}} m og bølgehøyden (fra bølgedal til bølgetopp) {{H}} m.
+
+a) Finn $A$, $k$ og $\omega$. Hva er bølgefarten?
+
+b) Tegn $y(x)$ ved $t = 0$ og ved $t = {{t1}}$ s. Hvor langt har bølgen flyttet seg?
+
+::: {.fasit}
+a) $A =$ {{A}} m, $k =$ {{k}} m⁻¹, $\omega =$ {{w}} s⁻¹, $v =$ {{v}} m/s · b) {{dx}} m
+:::
+:::
+
+::: {.oppgave tittel="Når løser en sinus bølgelikningen?"}
+<!-- tillegg: Claude -->
+Den endimensjonale bølgelikningen er
+$$
+\frac{\partial^2 y}{\partial t^2} = v^2\frac{\partial^2 y}{\partial x^2}
+$$
+Hva må gjelde for at $y(x,t) = A\sin(kx \pm \omega t)$ skal løse den?
+
+::: {.fasit}
+$\omega/k = v$
+:::
+:::
+
+::: {.oppgave tittel="Les av bølgefunksjonen" variabler="A=1.0:5.0:0.5 k=0.5:5.0:0.5 w=2:40:2" avledet="lam=2*pi/k; T=2*pi/w; v=w/k; vy=A/100*w"}
+<!-- tillegg: Claude -->
+En bølge på en streng er
+$$
+y(x,t) = ({{A}}\ \mathrm{cm})\sin\big(({{k}}\ \mathrm{m^{-1}})x - ({{w}}\ \mathrm{s^{-1}})t\big)
+$$
+Finn bølgelengden, perioden, bølgefarten og den største farten et punkt på strengen får.
+
+::: {.fasit}
+$\lambda =$ {{lam}} m, $T =$ {{T}} s, $v =$ {{v}} m/s, $v_{y,\text{maks}} =$ {{vy}} m/s
+:::
+:::
+
+::: {.oppgave tittel="Tynn og tykk streng" variabler="mu=2.0:8.0:0.5 n=2.0:5.0:0.5 S=40:120:5" avledet="v=sqrt(S/(mu/1000)); S2=n*S"}
+<!-- tillegg: Claude -->
+To strenger på en bassgitar har lineær massetetthet {{mu}} g/m og {{n}} ganger så mye.
+
+a) Den tynne strengen er strammet med kraften {{S}} N. Hva er bølgefarten i den?
+
+b) Hvor stor må strammingen i den tykke strengen være for at bølgefarten skal bli den samme?
+
+::: {.fasit}
+a) {{v}} m/s · b) {{S2}} N
+:::
+:::
+
 ::::

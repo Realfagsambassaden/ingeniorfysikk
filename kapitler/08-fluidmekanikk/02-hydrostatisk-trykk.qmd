@@ -170,4 +170,19 @@ $1.8\ \mathrm{cm}$
 :::
 :::
 
+::: {.oppgave tittel="Hydraulisk billøfter" variabler="M=900:2000:100 d2=200:400:20 d1=40:80:5 h=1.0:2.5:0.5" avledet="p1=M*g/(pi*(d2/1000)^2/4)/1000; mp=M*(d1/d2)^2; p2=p1+900*g*h/1000" krav="mp<120; mp>15"}
+<!-- tillegg: Claude -->
+En billøfter er fylt med olje med massetetthet $900\ \mathrm{kg/m^3}$. En bil på {{M}} kg står på et sirkulært stempel med diameter {{d2}} mm. Det lille stempelet har diameter {{d1}} mm. Se bort fra massen til stemplene, og regn trykk som overtrykk.
+
+a) Stemplene står like høyt. Hvor stort trykk må det være på det lille stempelet?
+
+b) I stedet for trykkluft står en person på det lille stempelet. Hvor stor masse må personen ha for at stemplene skal stå like høyt?
+
+c) Hvor stort trykk trengs på det lille stempelet for at det store stempelet skal stå {{h}} m høyere enn det lille?
+
+::: {.fasit}
+a) {{p1}} kPa · b) {{mp}} kg · c) {{p2}} kPa
+:::
+:::
+
 ::::

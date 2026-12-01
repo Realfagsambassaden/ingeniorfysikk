@@ -161,4 +161,43 @@ Vis at $x(t) = A\mathrm{e}^{-\gamma t}\cos(\omega_dt)$ er en løsning av $\ddot 
 
 :::
 
+::: {.oppgave tittel="Dørlukkeren" variabler="m=3.0:8.0:0.5 k=80:200:10" avledet="bk=2*sqrt(k*m)"}
+<!-- tillegg: Claude -->
+En dørlukker kan modelleres som en masse $m = {{m}}$ kg (døra) i en fjær med fjærkonstant $k = {{k}}$ N/m og en demper med dempingskraft $-b\dot x$.
+
+a) Vis at Newtons 2. lov kan skrives $\ddot x + 2\delta\dot x + \omega_0^2 x = 0$, og finn $\delta$ og $\omega_0$.
+
+b) Hvor stor må $b$ være for kritisk demping?
+
+c) Døra starter i $x = 0$ med farten $v_0$. Skriv opp løsningen for underkritisk, kritisk og overkritisk demping, og forklar hvilken som passer best for en dør.
+
+::: {.fasit}
+a) $\delta = b/(2m)$, $\omega_0 = \sqrt{k/m}$ · b) {{bk}} kg/s · c) Kritisk demping: døra lukker seg raskest uten å slå.
+:::
+:::
+
+::: {.oppgave tittel="To dempede klosser" variabler="m=0.20:1.00:0.05 k=10:60:5" avledet="dl=m*g/k*100" krav="dl<40"}
+<!-- tillegg: Claude -->
+To like klosser med masse {{m}} kg henger i hver sin fjær med fjærkonstant {{k}} N/m, nedsenket i samme væske. Væska gir en bremsekraft $bv$, og dempingen er underkritisk. Kloss A svinger vannrett, kloss B loddrett.
+
+a) Har klossene samme svingefrekvens? Hvordan endres frekvensen når dempingen øker?
+
+b) Hvor mye er fjæra til B strukket når klossen henger i ro?
+
+c) Kloss A trekkes ut til $x = A$ og slippes ved $t = 0$. Skriv opp $x(t)$.
+
+::: {.fasit}
+a) Samme frekvens; den avtar når $b$ øker. · b) {{dl}} cm · c) $x(t) \approx Ae^{-bt/(2m)}\cos(\omega_d t)$ med $\omega_d = \sqrt{k/m - (b/2m)^2}$
+:::
+:::
+
+::: {.oppgave tittel="Lasten i kranen" variabler="t0=8:15:1 t1=3.0:7.5:0.5 t=5:20:1" avledet="a=ln(t0/t1)/t" krav="t1<t0-1"}
+<!-- tillegg: Claude -->
+En container henger i en kabel fra en kran og pendler som en svakt dempet pendel, $\theta(t) = \theta_0 e^{-at}\cos(\omega t)$. Den starter med utslaget {{t0}}° fra ro. Etter {{t}} s er det største utslaget redusert til {{t1}}°. Finn dempingskonstanten $a$.
+
+::: {.fasit}
+$a =$ {{a}} s⁻¹
+:::
+:::
+
 ::::
