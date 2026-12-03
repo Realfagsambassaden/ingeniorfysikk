@@ -2,6 +2,7 @@
 title: "Statisk likevekt"
 tema: statikk
 undertema: kraftlikevekt
+aliases: ["../06-rotasjon/04-statisk-likevekt.html"]
 begreper: ["statisk likevekt", "likevektsbetingelsene"]
 ---
 
@@ -21,7 +22,7 @@ $$
 $$
 :::
 
-Den første er Newtons 2. lov med $\vec a_\text{cm} = \vec 0$ (se *massesenter*). Den andre er Newtons 2. lov for rotasjon med $\alpha = 0$ (se *kraftmoment*). I planet gir det tre likninger: $\sum F_x = 0$, $\sum F_y = 0$ og $\sum\tau = 0$.
+Den første er Newtons 2. lov med $\vec a_\text{cm} = \vec 0$ (se *massesenter*). Den andre er Newtons 2. lov for rotasjon med $\alpha = 0$ (se [kraftmoment og treghetsmoment](01-kraftmoment-og-treghetsmoment.qmd)). I planet gir det tre likninger: $\sum F_x = 0$, $\sum F_y = 0$ og $\sum\tau = 0$.
 
 ::: {.callout-tip title="Velg aksen selv"}
 Er kraftsummen null, er kraftmomentsummen den samme om *hvilket som helst* punkt. Velg derfor aksen der den ukjente kraften du *ikke* vil finne, angriper. Den får arm null og forsvinner fra momentlikningen.

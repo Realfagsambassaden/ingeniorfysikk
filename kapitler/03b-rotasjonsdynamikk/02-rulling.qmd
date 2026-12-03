@@ -1,0 +1,97 @@
+---
+title: "Rulling: translasjon og rotasjon sammen"
+tema: rotasjon
+undertema: rulling
+begreper: ["ren rulling", "rulling uten å gli"]
+---
+
+<!-- video: kommer (videoer/ingeniorfysikk/04-02-rulling) -->
+![Video kommer](../../bilder/video-kommer.png){fig-alt="Video kommer"}
+
+<!-- tillegg: Claude: egen side (3. des. 2026), skilt ut fra den tidligere siden om kraftmoment og rulling. Energimetoden for rulling står under arbeid og energi. -->
+
+Et hjul som ruller, både flytter seg og roterer. Da trenger vi begge versjonene av Newtons 2. lov på en gang: $\sum\vec F = m\vec a_\text{cm}$ for massesenteret og $\sum\tau = I_\text{cm}\alpha$ for rotasjonen om massesenteret. Ruller legemet **uten å gli**, henger de sammen gjennom rullebetingelsen fra [rotasjonskinematikken](../02-kinematikk/05-rotasjonskinematikk.qmd): $v_\text{cm} = R\omega$ og $a_\text{cm} = R\alpha$.
+
+## Rulling ned et skråplan
+
+![](../../bilder/rulling.svg){.tikz-fig style="width:420px"}
+
+<!-- fra notatene -->
+Et legeme med masse $M$, radius $R$ og treghetsmoment $I$ ruller uten å gli ned et skråplan med helning $\theta$. Vi trenger begge versjonene av Newtons 2. lov:
+
+::: {.steg}
+1. **Langs planet** $\sum F_x = G\sin\theta - f = Ma_\text{cm}$
+2. **Rotasjon om massesenteret** Bare friksjonen har arm, så $fR = I\alpha$.
+3. **Ren rulling** $a_\text{cm} = R\alpha$, slik at $f = \dfrac{I}{R^2}a_\text{cm}$.
+:::
+
+Setter vi den tredje inn i den første:
+$$
+M\mathrm{g}\sin\theta - \frac{I}{R^2}a_\text{cm} = Ma_\text{cm}
+$$
+
+::: {.graa}
+$$
+a_\text{cm} = \frac{\mathrm{g}\sin\theta}{1 + c}, \qquad c = \frac{I}{MR^2}
+$$
+:::
+
+Jo mer av massen som sitter ytterst (større $c$), jo tregere ruller legemet:
+
+| Legeme | $c$ | $a_\text{cm}$ |
+|---|---|---|
+| massiv kule | $2/5$ | $\frac57\mathrm{g}\sin\theta$ |
+| massiv sylinder (disk) | $1/2$ | $\frac23\mathrm{g}\sin\theta$ |
+| hul sylinder (ring) | $1$ | $\frac12\mathrm{g}\sin\theta$ |
+
+Legg merke til at massen og radien forsvinner: alle massive sylindre ruller like fort, uansett størrelse.
+
+::: {.eksempel}
+<!-- fra notatene -->
+**Eksempel: Disk mot ring.** En massiv sylinder (A) og en hul sylinder (B) med samme masse og radius ruller fra ro ned samme skråplan, høyde $h$ og lengde $s$.
+
+**a)** Hvem kommer først?\
+**b)** Hvor stor er friksjonskraften på hver av dem?\
+**c)** Hvor stor fart har de i bunnen?
+
+::: {.losning}
+**a)** Fra $s = \frac12 at^2$ er $t = \sqrt{2s/a}$. Disken har størst akselerasjon ($\frac23\mathrm{g}\sin\theta$ mot $\frac12\mathrm{g}\sin\theta$), så **disken kommer først**.
+
+**b)** Friksjonen er $f = \frac{I}{R^2}a_\text{cm} = cMa_\text{cm}$: for disken $\frac12 M\cdot\frac23\mathrm{g}\sin\theta = \frac13 M\mathrm{g}\sin\theta$, for ringen $M\cdot\frac12\mathrm{g}\sin\theta = \frac12 M\mathrm{g}\sin\theta$. Friksjonen er det som får legemet til å rotere. Uten friksjon ville det gli uten å rulle.
+
+**c)** Med $v^2 = 2a_\text{cm}s$ og $s\sin\theta = h$: disken $v = \sqrt{\frac43\mathrm{g}h}$, ringen $v = \sqrt{\mathrm{g}h}$. Det samme finner vi mye raskere med energibevaring, se [energibevaring med rulling](../04-arbeid-og-energi/05-energibevaring-med-rulling.qmd).
+:::
+:::
+
+:::: {.oppgaver}
+
+::: {.oppgave tittel="Jo-jo" niva="Middels"}
+En jo-jo er en massiv sylinder (masse $M$, radius $R$) med en tråd tvunnet rundt. Tråden holdes i ro, og sylinderen faller mens tråden ruller av uten å gli.
+
+a) Tegn kreftene. b) Finn akselerasjonen. c) Finn snordraget.
+
+::: {.fasit}
+b) $a = \tfrac23\mathrm{g}$ · c) $\tfrac13 M\mathrm{g}$
+:::
+:::
+
+
+::: {.oppgave tittel="Snøballen"}
+En snøball ruller uten å gli ned en bakke med konstant helning og blir større underveis: $R = R(t)$. Snøballen er en homogen kule. Hva skjer med akselerasjonen?
+
+A. Den avtar. B. Den øker. C. Den er konstant. D. Det avhenger av $R(t)$. E. Den øker lineært.
+
+:::
+
+
+::: {.oppgave tittel="Kule som ruller ned" variabler="m=0.5:5.0:0.5 R=0.05:0.20:0.01 h=0.5:3.0:0.1" avledet="v=sqrt(10*g*h/7)"}
+<!-- tillegg: Claude -->
+En massiv kule med masse {{m}} kg og radius {{R}} m ruller uten å gli ned et skråplan med høyde {{h}} m. Hvor stor fart har den i bunnen? Spiller massen og radien noen rolle?
+
+::: {.fasit}
+{{v}} m/s. Nei, massen og radien forkortes.
+:::
+:::
+
+
+::::

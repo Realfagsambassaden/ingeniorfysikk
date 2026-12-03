@@ -1,0 +1,106 @@
+---
+title: "Rotasjonsenergi, arbeid og effekt ved rotasjon"
+tema: rotasjon
+undertema: treghetsmoment
+begreper: ["rotasjonsenergi", "rotasjonsenergien"]
+---
+
+<!-- video: kommer (videoer/ingeniorfysikk/05-04-rotasjonsenergi) -->
+![Video kommer](../../bilder/video-kommer.png){fig-alt="Video kommer"}
+
+<!-- tillegg: Claude: samlet her (3. des. 2026) fra de tidligere sidene om treghetsmoment og kraftmoment, så energikapitlet også dekker rotasjon. Treghetsmomentet er innført under kraftmoment og treghetsmoment. -->
+
+## Rotasjonsenergi
+
+<!-- fra notatene -->
+Mekanisk energi kan også ligge i rotasjon. Del et roterende legeme i små masse-elementer $\mathrm{d}m$. Et element i avstand $r$ fra aksen har fart $v = r\omega$ og kinetisk energi
+$$
+\mathrm{d}E_K = \tfrac12 v^2\,\mathrm{d}m = \tfrac12(r\omega)^2\,\mathrm{d}m
+$$
+Alle elementene har samme $\omega$, så
+$$
+E_K = \int\mathrm{d}E_K = \tfrac12\omega^2\int r^2\,\mathrm{d}m
+$$
+Integralet er **treghetsmomentet** fra [Newtons 2. lov for rotasjon](../03b-rotasjonsdynamikk/01-kraftmoment-og-treghetsmoment.qmd):
+
+::: {.graa}
+$$
+I = \int r^2\,\mathrm{d}m \quad\left(\text{diskret: } I = \sum_i r_i^2m_i\right), \qquad (E_K)_\text{rot} = \tfrac12 I\omega^2
+$$
+:::
+
+Rotasjonsenergien er tvillingen til $\tfrac12 mv^2$, med $m \to I$ og $v \to \omega$. Et legeme som både flytter seg og roterer, har begge: $E_K = \tfrac12 Mv_\text{cm}^2 + \tfrac12 I_\text{cm}\omega^2$.
+
+::: {.eksempel}
+<!-- fra notatene -->
+**Eksempel: Energi i sykkeldekket.** En sykkel holder $40\ \mathrm{km/h}$. Dekket veier $800\ \mathrm{g}$ med all massen mellom $R_1 = 30\ \mathrm{cm}$ og $R_2 = 35\ \mathrm{cm}$.
+
+**a)** Hvor stor er rotasjonsenergien i dekket?\
+**b)** Hva er treghetsmomentet om en akse $0.50\ \mathrm{m}$ fra sentrum?
+
+::: {.losning}
+**a)** $I_\text{cm} = \frac12 M(R_1^2 + R_2^2) = \frac12\cdot0.800\,(0.30^2 + 0.35^2)\ \mathrm{kg\,m^2} \approx 0.085\ \mathrm{kg\,m^2}$. Ren rulling gir $\omega = v/R_2 = 11.1/0.35\ \mathrm{s^{-1}} \approx 31.7\ \mathrm{s^{-1}}$, og
+$$
+(E_K)_\text{rot} = \tfrac12\cdot0.085\cdot31.7^2\ \mathrm{J} \approx 43\ \mathrm{J}
+$$
+
+**b)** Om en akse $d = 0.50\ \mathrm{m}$ fra sentrum: $I_L = 0.085 + 0.800\cdot0.50^2 \approx 0.29\ \mathrm{kg\,m^2}$. Større enn $I_\text{cm}$, som det skal være.
+:::
+:::
+
+## Arbeid og effekt ved rotasjon
+
+<!-- fra notatene -->
+En kraft som får noe til å rotere, virker langs en bue $\mathrm{d}s = r\,\mathrm{d}\theta$. Bare kraftdelen vinkelrett på armen gjør arbeid, og $F_\perp r = \tau$:
+
+::: {.graa}
+$$
+W = \int_{\theta_1}^{\theta_2}\tau\,\mathrm{d}\theta, \qquad W = \Delta E_\text{rot} = \tfrac12 I\omega_2^2 - \tfrac12 I\omega_1^2, \qquad P = \tau\omega
+$$
+:::
+
+::: {.eksempel}
+<!-- fra notatene -->
+**Eksempel: Treningssykkel.** Du må bruke et kraftmoment $\tau = 50\ \mathrm{N\,m}$ for å holde $30\ \mathrm{km/h}$. Hjulet har radius $35\ \mathrm{cm}$.
+
+**a)** Hvor stor effekt yter du?\
+**b)** Hvor lenge må du sykle for å lade en Tesla med $75\ \mathrm{kWh}$?\
+**c)** Hvor stort arbeid gjør du per pedalomdreining?\
+**d)** Pedalen er $15\ \mathrm{cm}$ fra navet. Hvor stor kraft må du tråkke med? Er det realistisk?
+
+::: {.losning}
+**a)** Effekten: $\omega = v/r = (30/3.6)/0.35\ \mathrm{rad/s} \approx 23.8\ \mathrm{rad/s}$, så $P = \tau\omega \approx 1.2\ \mathrm{kW}$.
+
+**b)** $75\ \mathrm{kWh}/1.2\ \mathrm{kW} \approx 63$ timer.
+
+**c)** Arbeidet per pedalomdreining: $W = \int_0^{2\pi}50\,\mathrm{d}\theta = 2\pi\cdot50\ \mathrm{J} \approx 0.31\ \mathrm{kJ}$.
+
+**d)** $F = \tau/r = 50/0.15\ \mathrm{N} \approx 0.33\ \mathrm{kN}$, som tilsvarer tyngden av $34\ \mathrm{kg}$. Realistisk?
+:::
+:::
+
+:::: {.oppgaver}
+
+::: {.oppgave tittel="Sykkelhjul i 40 km/h"}
+All massen i et sykkelhjul ($700\ \mathrm{g}$) ligger jevnt mellom $R_I = 33\ \mathrm{cm}$ og $R_Y = 37\ \mathrm{cm}$. Sykkelen kjører i $40\ \mathrm{km/h}$ med ren rulling.
+
+a) Finn treghetsmomentet. b) Finn rotasjonsenergien. c) Finn translasjonsenergien.
+
+::: {.fasit}
+a) $0.086\ \mathrm{kg\,m^2}$ · b) $39\ \mathrm{J}$ · c) $43\ \mathrm{J}$
+:::
+:::
+
+
+::: {.oppgave tittel="Vinsjen"}
+En vinsj med radius $R = 50\ \mathrm{cm}$ trekker en buss opp fra grøfta med konstant kraft $F = 30\ \mathrm{kN}$. Den snurrer 5 omdreininger med vinkelfart $\omega = 1.1\ \mathrm{s^{-1}}$.
+
+a) Hvor stort arbeid gjør vinsjen? b) Hva er effekten?
+
+::: {.fasit}
+a) $0.47\ \mathrm{MJ}$ · b) $17\ \mathrm{kW}$ <!-- tillegg: Claude: notasjon (avrunding, 16.5 kW) -->
+:::
+:::
+
+
+::::
