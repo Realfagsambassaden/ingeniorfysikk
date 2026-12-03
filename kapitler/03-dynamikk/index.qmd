@@ -5,14 +5,16 @@ del: "Mekanikk"
 ---
 
 <!-- fra notatene -->
-I kinematikken beskrev vi *hvordan* ting beveger seg. Nå spør vi *hvorfor*. Svaret er **krefter**, og sammenhengen mellom kraft og bevegelse er **Newtons lover**.
+I kinematikken beskrev vi *hvordan* ting beveger seg. Nå spør vi *hvorfor*. Vi starter med et mål på hvor mye bevegelse et legeme har, **bevegelsesmengden**. En **kraft** er det som endrer den, og reglene for krefter er **Newtons lover**.
 
 ::: {.kort}
+- **[Bevegelsesmengde og kraft](00-bevegelsesmengde-og-kraft.qmd)** Bevegelsesmengden $\vec p = m\vec v$, kraft som endring av bevegelsesmengde, og kraftstøt.
 - **[Newtons lover](01-newtons-lover.qmd)** Hva en kraft er, de tre lovene, og forskjellen på tyngde og masse.
 - **[Friksjon, fjærer og trinser](02-friksjon-fjaer-trinser.qmd)** De vanligste kreftene, og systemer av legemer koblet med snorer.
 - **[Krefter i planet](03-krefter-i-planet.qmd)** Kraftdiagram, dekomponering og Newtons 2. lov i hver retning.
 - **[Sirkelbevegelse](04-sirkelbevegelse-og-krefter.qmd)** Hvilken kraftsum som trengs for å holde noe i en sirkelbane.
 - **[Luftmotstand](05-luftmotstand.qmd)** Terminalfart og numerisk løsning av bevegelseslikningen i Python.
+- **[Bevaring av bevegelsesmengde](06-bevaring-av-bevegelsesmengde.qmd)** Hvorfor bevegelsesmengden er bevart i et lukket system, med rekyl, eksplosjoner og kollisjoner.
 :::
 
-Tilsvarende stoff finnes i OpenStax *University Physics*, bind 1, kapittel 5 og 6.
+Tilsvarende stoff finnes i OpenStax *University Physics*, bind 1, kapittel 5, 6 og 9.
