@@ -2,7 +2,7 @@
 title: "Dreieimpuls"
 tema: rotasjon
 undertema: dreieimpuls
-aliases: ["04-dreieimpuls.html"]
+aliases: ["../06-rotasjon/05-dreieimpuls.html", "../06-rotasjon/04-dreieimpuls.html"]
 begreper: ["dreieimpuls", "dreieimpulsen", "bevaring av dreieimpuls"]
 ---
 
@@ -10,7 +10,7 @@ begreper: ["dreieimpuls", "dreieimpulsen", "bevaring av dreieimpuls"]
 ![Video kommer](../../bilder/video-kommer.png){fig-alt="Video kommer"}
 
 <!-- fra notatene -->
-**Dreieimpulsen** (spinnet, angulærmomentet) er rotasjonens svar på bevegelsesmengden:
+**Dreieimpulsen** (spinnet, angulærmomentet) er rotasjonens svar på [bevegelsesmengden](../03-dynamikk/00-bevegelsesmengde-og-kraft.qmd). Akkurat som kraft endrer bevegelsesmengden, endrer kraftmoment dreieimpulsen:
 
 ::: {.graa}
 $$

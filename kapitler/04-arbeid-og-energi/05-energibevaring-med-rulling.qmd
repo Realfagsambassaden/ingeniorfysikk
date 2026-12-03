@@ -2,6 +2,7 @@
 title: "Energibevaring med rotasjon og rulling"
 tema: rotasjon
 undertema: rulling
+aliases: ["../06-rotasjon/03b-energibevaring-med-rulling.html"]
 begreper: ["rullebetingelsen", "rulling uten å gli", "rotasjonsenergi"]
 ---
 
@@ -62,7 +63,7 @@ $$
 | ring | $1$ | $3.8\ \mathrm{m/s}$ |
 | kloss uten friksjon | $0$ | $5.4\ \mathrm{m/s}$ |
 
-Kula vinner, fordi minst av energien går til rotasjon. Massen og radien forsvinner, akkurat som med kraftmetoden under [rulling ned et skråplan](03-kraftmoment-og-rulling.qmd). Svaret avhenger heller ikke av formen på bakken.
+Kula vinner, fordi minst av energien går til rotasjon. Massen og radien forsvinner, akkurat som med kraftmetoden under [rulling](../03b-rotasjonsdynamikk/02-rulling.qmd). Svaret avhenger heller ikke av formen på bakken.
 :::
 :::
 
@@ -140,5 +141,35 @@ To hjul med samme masse og radius ruller uten å gli med samme fart. Det ene er 
 Ringen, $4/3$ ganger så mye.
 :::
 :::
+
+::: {.oppgave tittel="Kule i loop" niva="Utfordrende"}
+En massiv kule (masse $m$, radius $r \ll R$) ruller uten å gli inn i en loop med radius $R$. Den starter fra ro i høyden $h = 3R$ over bunnen.
+
+a) Hva er farten i bunnen av loopen?
+
+b) Hva er normalkraften i bunnen, uttrykt ved tyngden $G$?
+
+c) Hva er den minste starthøyden for at kula skal komme rundt?
+
+::: {.fasit}
+a) $v = \sqrt{\tfrac{30}{7}\mathrm{g}R}$ · b) $N = \tfrac{37}{7}G$ · c) $h_\text{min} = 2.7R$
+:::
+:::
+
+
+::: {.oppgave tittel="Trekanten som faller" niva="Utfordrende"}
+En likebeint trekant med grunnlinje $2H = 20\ \mathrm{cm}$ og lengde $L = 30\ \mathrm{cm}$ har flatetetthet $\sigma = 1.0\ \mathrm{g/cm^2}$. Massesenteret er $h_\text{cm} = 4.0\ \mathrm{m}$ over bakken.
+
+a) Finn den potensielle energien. (Den potensielle energien til et utstrakt legeme er $m\mathrm{g}h_\text{cm}$, se *massesenter*.)
+
+b) Trekanten slippes fra ro (massesenteret har null fart), men samtidig settes den i rotasjon med $\omega = 2.0\ \mathrm{rad/s}$ om massesenteret. Treghetsmomentet om massesenteret er $I = \frac{m}{36}(L^2 + 4H^2)$. Hvor stor er rotasjonsenergien?
+
+c) Hvor stor er farten til massesenteret etter at det har falt $2.0\ \mathrm{m}$? Endrer rotasjonen seg underveis? Se bort fra luftmotstand.
+
+::: {.fasit}
+a) $12\ \mathrm{J}$ · b) $2.2\ \mathrm{mJ}$ · c) $6.3\ \mathrm{m/s}$
+:::
+:::
+
 
 ::::

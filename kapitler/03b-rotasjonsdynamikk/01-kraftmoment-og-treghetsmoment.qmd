@@ -1,0 +1,213 @@
+---
+title: "Kraftmoment, treghetsmoment og Newtons 2. lov for rotasjon"
+tema: rotasjon
+undertema: treghetsmoment
+aliases: ["../06-rotasjon/03-kraftmoment-og-rulling.html", "../06-rotasjon/02-treghetsmoment.html", "../06-rotasjon/02-treghetsmoment-og-massesenter.html"]
+begreper: ["kraftmoment", "kraftmomentet", "dreiemoment", "treghetsmoment", "treghetsmomentet", "Steiners sats", "parallellakseteoremet", "Newtons 2. lov for rotasjon"]
+---
+
+<!-- video: kommer (videoer/ingeniorfysikk/06-03-kraftmoment-og-rulling) -->
+![Video kommer](../../bilder/video-kommer.png){fig-alt="Video kommer"}
+
+<!-- tillegg: Claude: satt sammen av de tidligere sidene om treghetsmoment og kraftmoment (3. des. 2026). Treghetsmomentet innføres nå gjennom Newtons 2. lov for rotasjon. Rotasjonsenergien står under arbeid og energi. -->
+
+## Kraftmoment
+
+<!-- fra notatene -->
+For massesenteret gjelder fortsatt $\sum\vec F_\text{ytre} = m\vec a_\text{cm}$. Men det som får et legeme til å *rotere*, er ikke kraften alene, men **kraftmomentet**: hvor langt fra aksen kraften virker, og i hvilken retning.
+
+::: {.graa}
+$$
+\vec\tau = \vec r\times\vec F, \qquad \tau = rF\sin\varphi
+$$
+:::
+
+Her er $\vec r$ vektoren fra aksen til punktet der kraften angriper, og $\varphi$ i $rF\sin\varphi$ er vinkelen mellom $\vec r$ og $\vec F$. (Kryssproduktet er forklart under *vektorer*.) Bare den delen av kraften som står vinkelrett på $\vec r$, gir dreiing.
+
+<!-- tillegg: Claude -->
+Det samme kan skrives $\tau = F\,d$, der **armen** $d = r\sin\varphi$ er den vinkelrette avstanden fra aksen til kraftens virkelinje. I planet regner vi kraftmoment mot klokka som positivt og med klokka som negativt. Enheten er $\mathrm{N\,m}$ (ikke joule, selv om enheten er den samme: Kraftmoment er ikke energi).
+
+<!-- tillegg: Claude -->
+Derfor sitter håndtaket på en dør langt fra hengslene, og derfor er det lettere å løsne en mutter med en lang nøkkel.
+
+## Newtons 2. lov for rotasjon
+
+<!-- tillegg: Claude -->
+Hvor stor vinkelakselerasjon gir et kraftmoment? Del legemet i små masse-elementer $\mathrm{d}m$. Et element i avstanden $r$ fra aksen går i en sirkel og har baneakselerasjonen $a_\parallel = r\alpha$ (se [rotasjonskinematikk](../02-kinematikk/05-rotasjonskinematikk.qmd)). Newtons 2. lov for elementet sier at den tangentielle kraften på det er $\mathrm{d}F_\parallel = r\alpha\,\mathrm{d}m$, og den gir kraftmomentet $\mathrm{d}\tau = r\,\mathrm{d}F_\parallel = r^2\alpha\,\mathrm{d}m$. Alle elementene har samme $\alpha$. Summerer vi over hele legemet, nuller de indre kraftmomentene hverandre ut (Newtons 3. lov), og vi står igjen med de ytre:
+
+::: {.graa}
+$$
+\sum\tau_\text{ytre} = \left(\int r^2\,\mathrm{d}m\right)\alpha = I\alpha
+$$
+:::
+
+Størrelsen i parentes er **treghetsmomentet** om aksen:
+
+::: {.graa}
+$$
+I = \int r^2\,\mathrm{d}m \quad\left(\text{diskret: } I = \sum_i r_i^2m_i\right)
+$$
+:::
+
+Treghetsmomentet er *rotasjonstreghet*: det sier hvor vanskelig det er å endre rotasjonen, slik massen sier hvor vanskelig det er å endre farten. Det avhenger både av massen og av **hvordan massen er fordelt**: masse langt fra aksen teller mye ($r^2$). Sammenlign med den rettlinjede bevegelsen:
+
+::: {.graa}
+| Rettlinjet | Rotasjon |
+|---|---|
+| kraft $F$ | kraftmoment $\tau$ |
+| masse $m$ | treghetsmoment $I$ |
+| $\sum F = ma$ | $\sum\tau = I\alpha$ |
+:::
+
+## Vanlige treghetsmomenter
+
+| Legeme | Akse | $I$ |
+|---|---|---|
+| tynn ring | gjennom sentrum | $MR^2$ |
+| tykk ring (sylinderskall) | gjennom sentrum | $\frac12 M(R_1^2 + R_2^2)$ |
+| massiv sylinder eller skive | gjennom sentrum | $\frac12 MR^2$ |
+| tynn stav, lengde $L$ | gjennom midten | $\frac1{12}ML^2$ |
+| tynn stav, lengde $L$ | gjennom enden | $\frac13 ML^2$ |
+| massiv kule | gjennom sentrum | $\frac25 MR^2$ |
+| tynt kuleskall | gjennom sentrum | $\frac23 MR^2$ |
+| rektangulær plate $a\times b$ | normalt på, gjennom sentrum | $\frac1{12}M(a^2 + b^2)$ |
+
+::: {.eksempel}
+<!-- fra notatene -->
+**Eksempel: Treghetsmomentet til en skive.** En skive med radius $R$ har flatetetthet $\sigma = \mathrm{d}M/\mathrm{d}A$.
+
+Finn treghetsmomentet om aksen gjennom sentrum.
+
+::: {.losning}
+Del den i tynne ringer med radius $r$ og tykkelse $\mathrm{d}r$: $\mathrm{d}M = \sigma\cdot2\pi r\,\mathrm{d}r$.
+$$
+I = \int_0^R r^2\,\sigma\,2\pi r\,\mathrm{d}r = 2\pi\sigma\left[\frac{r^4}{4}\right]_0^R = \tfrac12\,\underbrace{\pi R^2\sigma}_{M}\,R^2 = \tfrac12 MR^2
+$$
+Skiva har halvparten av treghetsmomentet til en ring med samme masse og radius, fordi mye av massen er nær aksen.
+:::
+:::
+
+::: {.eksempel}
+<!-- tillegg: Claude -->
+**Eksempel: Treghetsmomentet til en stav.** En tynn, jevn stav har masse $M$ og lengde $L$. Finn treghetsmomentet om en akse vinkelrett på staven gjennom enden, og gjennom midten.
+
+::: {.losning}
+Staven har massen $\lambda = M/L$ per lengde. En bit med lengde $\mathrm{d}x$ i avstanden $x$ fra aksen har massen $\mathrm{d}m = \lambda\,\mathrm{d}x$.
+
+Gjennom enden går $x$ fra $0$ til $L$:
+$$
+I_\text{ende} = \int_0^L x^2\lambda\,\mathrm{d}x = \lambda\frac{L^3}{3} = \tfrac13 ML^2
+$$
+Gjennom midten går $x$ fra $-L/2$ til $L/2$:
+$$
+I_\text{midt} = \int_{-L/2}^{L/2} x^2\lambda\,\mathrm{d}x = \lambda\frac{2}{3}\left(\frac L2\right)^3 = \tfrac1{12}ML^2
+$$
+Oppskriften er alltid den samme: del legemet i biter $\mathrm{d}m$ som alle har (nesten) samme avstand $r$ til aksen, uttrykk $\mathrm{d}m$ med en koordinat, og integrer $r^2\,\mathrm{d}m$.
+:::
+:::
+
+## Steiners sats
+
+Treghetsmomentet om en akse $L$ som er parallell med en akse gjennom massesenteret, i avstand $d$:
+
+::: {.graa}
+$$
+I_L = I_\text{cm} + Md^2
+$$
+:::
+
+::: {.eksempel}
+<!-- fra notatene -->
+**Eksempel: En plate («slabb»).** En plate med sider $a$ og $b$ og konstant tetthet $\sigma$ roterer om en akse normalt på platen gjennom sentrum.
+
+Finn treghetsmomentet om denne aksen.
+
+::: {.losning}
+Med $\mathrm{d}m = \sigma\,\mathrm{d}x\,\mathrm{d}y$ og $r^2 = x^2 + y^2$:
+$$
+I_\text{cm} = \sigma\int_{-b/2}^{b/2}\int_{-a/2}^{a/2}(x^2 + y^2)\,\mathrm{d}x\,\mathrm{d}y = \frac{\sigma}{12}(a^3b + ab^3) = \tfrac1{12}M(a^2 + b^2)
+$$
+Om et hjørne er avstanden til sentrum $d^2 = (a/2)^2 + (b/2)^2$, og Steiners sats gir
+$$
+I_\text{hjørne} = \tfrac1{12}M(a^2 + b^2) + \tfrac14 M(a^2 + b^2) = \tfrac13 M(a^2 + b^2)
+$$
+:::
+:::
+
+::: {.eksempel}
+<!-- fra notatene -->
+**Eksempel: Hvordan feste staven?** En maskin gir et bestemt kraftmoment $\tau$. Vi vil gi en metallstav (lengde $L$, radius $R$) størst mulig vinkelakselerasjon. Skal maskinen feste staven ved enden (A), på midten (B) eller rotere den om sin egen lengdeakse (C)?
+
+::: {.losning}
+Fra $\alpha = \tau/I$ vil vi ha **minst mulig** $I$:
+$$
+I_A = \tfrac1{12}ML^2 + M\left(\tfrac L2\right)^2 = \tfrac13 ML^2, \qquad I_B = \tfrac1{12}ML^2, \qquad I_C = \tfrac12 MR^2
+$$
+$I_A > I_B$ alltid. $I_C < I_B$ når $\frac12 MR^2 < \frac1{12}ML^2$, altså når $L > \sqrt6\,R$. For en vanlig stav (lang og tynn) gir **C** størst vinkelakselerasjon.
+:::
+:::
+
+::: {.eksempel}
+<!-- fra notatene -->
+**Eksempel: Stav som faller.** En stav holdes vannrett, festet i den ene enden, og slippes.
+
+Hvor stor blir vinkelakselerasjonen, og akselerasjonen til enden av staven?
+
+::: {.losning}
+Tyngden virker i massesenteret, $L/2$ fra aksen:
+$$
+\tau = M\mathrm{g}\frac{L}{2} = I\alpha = \tfrac13 ML^2\,\alpha \quad\Rightarrow\quad \alpha = \frac{3\mathrm{g}}{2L}
+$$
+<!-- tillegg: Claude -->
+Enden av staven får da akselerasjonen $a = L\alpha = \frac32\mathrm{g}$, *større* enn i fritt fall. Det er derfor et høyt tre som brekker ved roten, kan knekke på veien ned: toppen vil falle raskere enn resten av stammen klarer å følge med.
+:::
+:::
+
+:::: {.oppgaver}
+
+::: {.oppgave tittel="Lineært og roterende"}
+Hva tilsvarer disse størrelsene ved ren rotasjon? a) masse, b) fart, c) akselerasjon, d) bevegelsesmengde og e) kraft.
+
+:::
+
+
+::: {.oppgave tittel="Kraftmoment"}
+En kraft $F = 400\ \mathrm{N}$ virker i avstanden $r = 0.50\ \mathrm{m}$ fra aksen, med vinkelen $\theta = 30^\circ$ mellom arm og kraft. Hvor stort er kraftmomentet om punktet?
+
+::: {.fasit}
+$0.10\ \mathrm{kN\,m}$
+:::
+:::
+
+
+::: {.oppgave tittel="Treghetsmomentet til et menneske" niva="Middels"}
+En enkel modell av et menneske med masse $m$ som står med armene inntil kroppen (akse loddrett gjennom midten):
+
+1. hode (5 %): kule med radius $r$,
+2. overkropp (55 %): sylinder med radius $2r$,
+3. armer (5 % hver): tynne stenger i avstand $2r$ fra aksen,
+4. bein (15 % hver): sylindre med radius $2r/3$, med senterlinje i avstand $r$ fra aksen.
+
+a) Hvorfor avhenger ikke treghetsmomentet av lengden på armer og bein?
+
+b) Finn treghetsmomentet uttrykt ved $m$ og $r$.
+
+c) Hva blir det for en person på $70\ \mathrm{kg}$ med hodeomkrets $60\ \mathrm{cm}$?
+
+::: {.fasit}
+b) $1.9\,mr^2$ · c) $1.2\ \mathrm{kg\,m^2}$
+:::
+:::
+
+
+::: {.oppgave tittel="Kule som roterer om en akse på overflaten" variabler="M=1.0:10.0:0.5 R=5:30:1" avledet="I=7/5*M*(R/100)^2"}
+<!-- tillegg: Claude -->
+En massiv, homogen kule med masse {{M}} kg og radius {{R}} cm kan rotere om en fast akse som tangerer overflaten. Hva er treghetsmomentet om denne aksen?
+
+::: {.fasit}
+$\tfrac75 MR^2 =$ {{I}} kg m²
+:::
+:::
+
+
+::::

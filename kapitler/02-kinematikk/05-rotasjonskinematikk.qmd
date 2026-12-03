@@ -1,5 +1,6 @@
 ---
-title: "Vinkelfart og vinkelakselerasjon"
+title: "Rotasjonskinematikk: vinkelfart og vinkelakselerasjon"
+aliases: ["../06-rotasjon/01-rotasjonskinematikk.html"]
 tema: rotasjon
 undertema: rotasjonskinematikk
 begreper: ["vinkelfart", "vinkelfarten", "vinkelakselerasjon", "vinkelakselerasjonen"]
@@ -7,6 +8,9 @@ begreper: ["vinkelfart", "vinkelfarten", "vinkelakselerasjon", "vinkelakselerasj
 
 <!-- video: kommer (videoer/ingeniorfysikk/06-01-rotasjonskinematikk) -->
 ![Video kommer](../../bilder/video-kommer.png){fig-alt="Video kommer"}
+
+<!-- tillegg: Claude: flyttet hit fra rotasjonskapitlet (3. des. 2026), etter Bens ønske: rotasjon tas med i hvert kapittel, kinematikken her. -->
+Under [sirkelbevegelse](04-sirkelbevegelse.qmd) fulgte vi ett punkt rundt en sirkel. Nå ser vi på et helt legeme som roterer: et hjul, en vifte, en trommel. Beskrivelsen er den samme som for rettlinjet bevegelse, bare med vinkler i stedet for posisjoner.
 
 <!-- fra notatene -->
 Når et stivt legeme roterer om en fast akse, går alle punktene i sirkler rundt aksen. Vi beskriver bevegelsen med vinkelen $\theta$ legemet har rotert.
@@ -21,6 +25,18 @@ $$
 :::
 
 Én runde er $2\pi$ radianer, så antall omdreininger er $n = \theta/(2\pi)$. Og $1\ \text{rpm}$ (omdreining per minutt) er $2\pi/60\ \mathrm{rad/s}$.
+
+Hver størrelse i rotasjonen har en «tvilling» fra den rettlinjede bevegelsen:
+
+::: {.graa}
+| Rettlinjet bevegelse | Rotasjon om fast akse |
+|---|---|
+| posisjon $s$ | vinkel $\theta$ |
+| fart $v = \mathrm{d}s/\mathrm{d}t$ | vinkelfart $\omega = \mathrm{d}\theta/\mathrm{d}t$ |
+| akselerasjon $a = \mathrm{d}v/\mathrm{d}t$ | vinkelakselerasjon $\alpha = \mathrm{d}\omega/\mathrm{d}t$ |
+:::
+
+Tvillingene for kraft, masse og bevegelsesmengde kommer i [rotasjonsdynamikken](../03b-rotasjonsdynamikk/index.qmd).
 
 ## Konstant vinkelakselerasjon
 

@@ -1,0 +1,30 @@
+---
+title: "Rotasjonsdynamikk"
+aliases: ["../06-rotasjon/index.html"]
+tegning: rakett
+del: "Mekanikk"
+---
+
+<!-- tillegg: Claude: eget kapittel rett etter dynamikken (3. des. 2026), etter Bens ønske. Rotasjonskinematikken står i kinematikken, og rotasjonsenergien under arbeid og energi. -->
+Hittil har vi behandlet legemer som **punktmasser**. Men et legeme med utstrekning kan også **rotere**. Vinkel, vinkelfart og vinkelakselerasjon har vi alt fra [rotasjonskinematikken](../02-kinematikk/05-rotasjonskinematikk.qmd). Her spør vi hva som *endrer* rotasjonen, akkurat som dynamikken spør hva som endrer bevegelsen. Hver størrelse har en tvilling fra den rettlinjede bevegelsen:
+
+::: {.graa}
+| Rettlinjet bevegelse | Rotasjon |
+|---|---|
+| fart $v$, akselerasjon $a$ | vinkelfart $\omega$, vinkelakselerasjon $\alpha$ |
+| kraft $\vec F$ | kraftmoment $\vec\tau = \vec r\times\vec F$ |
+| masse $m$ | treghetsmoment $I = \int r^2\,\mathrm{d}m$ |
+| $\sum\vec F = m\vec a$ | $\sum\tau = I\alpha$ |
+| bevegelsesmengde $\vec p = m\vec v$ | dreieimpuls $\vec L = I\vec\omega$ |
+| $\sum\vec F = \mathrm{d}\vec p/\mathrm{d}t$ | $\sum\vec\tau = \mathrm{d}\vec L/\mathrm{d}t$ |
+| likevekt: $\sum\vec F = \vec 0$ | likevekt: $\sum\vec\tau = \vec 0$ |
+:::
+
+::: {.kort}
+- **[Kraftmoment og treghetsmoment](01-kraftmoment-og-treghetsmoment.qmd)** Hva som får noe til å rotere, Newtons 2. lov for rotasjon, treghetsmomenter og Steiners sats.
+- **[Rulling](02-rulling.qmd)** Translasjon og rotasjon på en gang, med kraftmetoden.
+- **[Statisk likevekt](03-statisk-likevekt.qmd)** Når både kraftsummen og kraftmomentet er null.
+- **[Dreieimpuls](04-dreieimpuls.qmd)** Spinn, bevaring av dreieimpuls og gyroskopet.
+:::
+
+Tilsvarende stoff finnes i OpenStax *University Physics*, bind 1, kapittel 10, 11 og 12.

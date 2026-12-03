@@ -12,7 +12,7 @@ Bevegelse kan studeres på to måter:
 - **Dynamikk og statikk** forklarer *hvorfor*, ut fra kreftene $\sum\vec F$. I dynamikken er $\sum\vec F = m\vec a$, i statikken er $\sum\vec F = \vec 0$.
 :::
 
-Her holder vi oss til kinematikken. Vi starter langs en rett linje, går videre til krumlinjet bevegelse i to dimensjoner (skrått kast), og avslutter med sirkelbevegelse. Alt bygger på én kjede av derivasjon og integrasjon:
+Her holder vi oss til kinematikken. Vi starter langs en rett linje, går videre til krumlinjet bevegelse i to dimensjoner (skrått kast), og avslutter med sirkelbevegelse og rotasjon. Alt bygger på én kjede av derivasjon og integrasjon:
 
 ![](../../bilder/kinematikk-kjede.svg){.tikz-fig style="width:640px"}
 
@@ -21,6 +21,7 @@ Her holder vi oss til kinematikken. Vi starter langs en rett linje, går videre 
 - **[Konstant akselerasjon](02-konstant-akselerasjon.qmd)** De fire bevegelseslikningene og fritt fall.
 - **[Skrått kast](03-skratt-kast.qmd)** Bevegelse i to dimensjoner, kastlengde og bane.
 - **[Sirkelbevegelse](04-sirkelbevegelse.qmd)** Vinkelfart, periode og sentripetalakselerasjon.
+- **[Rotasjonskinematikk](05-rotasjonskinematikk.qmd)** Hele legemer som roterer: vinkel, vinkelfart og vinkelakselerasjon, og overgangen til fart og akselerasjon.
 :::
 
-Tilsvarende stoff finnes i OpenStax *University Physics*, bind 1, kapittel 3 og 4.
+Tilsvarende stoff finnes i OpenStax *University Physics*, bind 1, kapittel 3, 4 og 10.1–10.3.

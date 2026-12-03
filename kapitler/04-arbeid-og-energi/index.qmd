@@ -11,6 +11,8 @@ Energi er et av de kraftigste verktøyene i fysikken. Mange problemer som er tun
 - **[Arbeid og kinetisk energi](01-arbeid-og-kinetisk-energi.qmd)** Hvordan en kraft overfører energi, og arbeid-energi-setningen.
 - **[Potensiell energi og energibevaring](02-potensiell-energi-og-energibevaring.qmd)** Lagret energi, konservative krefter og energidiagram.
 - **[Effekt](03-effekt.qmd)** Hvor raskt energien overføres.
+- **[Rotasjonsenergi, arbeid og effekt ved rotasjon](04-rotasjonsenergi.qmd)** Energien i noe som snurrer, og arbeidet et kraftmoment gjør.
+- **[Energibevaring med rulling](05-energibevaring-med-rulling.qmd)** Energimetoden for alt som ruller eller snurrer.
 :::
 
-Tilsvarende stoff finnes i OpenStax *University Physics*, bind 1, kapittel 7 og 8.
+Tilsvarende stoff finnes i OpenStax *University Physics*, bind 1, kapittel 7, 8, 10.4, 10.8 og 11.1.
