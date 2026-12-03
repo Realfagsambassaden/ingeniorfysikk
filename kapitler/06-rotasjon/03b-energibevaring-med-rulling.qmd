@@ -1,0 +1,144 @@
+---
+title: "Energibevaring med rotasjon og rulling"
+tema: rotasjon
+undertema: rulling
+begreper: ["rullebetingelsen", "rulling uten å gli", "rotasjonsenergi"]
+---
+
+<!-- video: kommer (videoer/ingeniorfysikk/06-03b-energibevaring-med-rulling) -->
+![Video kommer](../../bilder/video-kommer.png){fig-alt="Video kommer"}
+
+<!-- tillegg: Claude: ny side (3. des. 2026) for en egen uke om energibevaring med rotasjon, etter Bens plan. -->
+
+Energibevaring er ofte den raskeste veien til farten til noe som beveger seg, fordi vi slipper å finne kreftene underveis. Når legemer også roterer, må vi bare huske at rotasjon også er bevegelse, og at den har energi.
+
+## Kinetisk energi til et legeme som ruller
+
+Et legeme som ruller, både flytter seg og roterer. Den kinetiske energien er summen av translasjonsenergien til massesenteret og rotasjonsenergien om massesenteret:
+$$
+E_K = \tfrac12 Mv_\text{cm}^2 + \tfrac12 I_\text{cm}\,\omega^2
+$$
+
+Ruller legemet **uten å gli**, står kontaktpunktet med underlaget stille et øyeblikk. Da henger farten og vinkelfarten sammen:
+
+::: {.graa}
+$$
+v_\text{cm} = R\omega \qquad\text{(rullebetingelsen)}
+$$
+:::
+
+Skriver vi treghetsmomentet som $I_\text{cm} = cMR^2$ (med $c = 2/5$ for massiv kule, $1/2$ for massiv sylinder og $1$ for ring), blir
+
+::: {.graa}
+$$
+E_K = \tfrac12 Mv_\text{cm}^2 + \tfrac12\,cMR^2\left(\frac{v_\text{cm}}{R}\right)^2 = \tfrac12(1 + c)\,Mv_\text{cm}^2
+$$
+:::
+
+Et rullende legeme har altså «effektivt» større masse, $(1 + c)M$, når vi regner energi. Andelen $c/(1 + c)$ av energien ligger i rotasjonen.
+
+## Energibevaring
+
+Bevaring av mekanisk energi gjelder som før, med rotasjonsenergien tatt med:
+$$
+E_{K,\text{trans}} + E_{K,\text{rot}} + E_p = \text{konstant}
+$$
+så lenge bare konservative krefter gjør arbeid. Det gjelder for rulling uten å gli: friksjonen fra underlaget virker i et punkt som står stille, så den gjør ikke noe arbeid. Den flytter bare energi fra translasjon til rotasjon. Glir legemet, går energi tapt til varme, og da må friksjonsarbeidet tas med.
+
+::: {.eksempel}
+<!-- tillegg: Claude -->
+**Eksempel: Kappløp ned et skråplan.** En massiv kule, en massiv sylinder og en ring slippes fra ro og ruller uten å gli ned en bakke med høydeforskjell $h = 1.5\ \mathrm{m}$. Hvor stor fart har de i bunnen? Sammenlign med en kloss som glir uten friksjon.
+
+::: {.losning}
+Energibevaring fra toppen til bunnen:
+$$
+M\mathrm{g}h = \tfrac12(1 + c)Mv^2 \quad\Rightarrow\quad v = \sqrt{\frac{2\mathrm{g}h}{1 + c}}
+$$
+
+| Legeme | $c$ | $v$ |
+|---|---|---|
+| massiv kule | $2/5$ | $4.6\ \mathrm{m/s}$ |
+| massiv sylinder | $1/2$ | $4.4\ \mathrm{m/s}$ |
+| ring | $1$ | $3.8\ \mathrm{m/s}$ |
+| kloss uten friksjon | $0$ | $5.4\ \mathrm{m/s}$ |
+
+Kula vinner, fordi minst av energien går til rotasjon. Massen og radien forsvinner, akkurat som med kraftmetoden under [rulling ned et skråplan](03-kraftmoment-og-rulling.qmd). Svaret avhenger heller ikke av formen på bakken.
+:::
+:::
+
+::: {.eksempel}
+<!-- tillegg: Claude -->
+**Eksempel: Lodd og trinse med masse.** Et lodd på $m = 2.0\ \mathrm{kg}$ henger i en snor som er viklet rundt en trinse. Trinsa er en massiv sylinder med masse $M = 4.0\ \mathrm{kg}$ og radius $R = 10\ \mathrm{cm}$, og den roterer uten friksjon. Loddet slippes fra ro. Hvor stor fart har det når det har falt $1.2\ \mathrm{m}$?
+
+::: {.losning}
+Snora glir ikke på trinsa, så $v = R\omega$. Energibevaring for systemet lodd og trinse:
+$$
+m\mathrm{g}h = \tfrac12 mv^2 + \tfrac12\left(\tfrac12 MR^2\right)\left(\frac{v}{R}\right)^2 = \tfrac12\left(m + \tfrac12 M\right)v^2
+$$
+$$
+v = \sqrt{\frac{2m\mathrm{g}h}{m + M/2}} = \sqrt{\frac{2\cdot2.0\cdot9.81\cdot1.2}{2.0 + 2.0}}\ \mathrm{m/s} \approx \underline{\underline{3.4\ \mathrm{m/s}}}
+$$
+Uten masse i trinsa ville farten vært $\sqrt{2\mathrm{g}h} = 4.9\ \mathrm{m/s}$. Trinsa «stjeler» halvparten av energien.
+:::
+:::
+
+::: {.eksempel}
+<!-- tillegg: Claude -->
+**Eksempel: Kule i loopen.** En liten massiv kule ruller uten å gli ned en bane og inn i en loop med radius $R$ (kula er mye mindre enn loopen). Fra hvilken høyde $h$ må kula starte for akkurat å klare toppen?
+
+::: {.losning}
+Øverst i loopen må tyngden alene kunne gi sentripetalakselerasjonen, så $v_\text{topp}^2 = \mathrm{g}R$ (se [sirkelbevegelse og krefter](../03-dynamikk/04-sirkelbevegelse-og-krefter.qmd)). Energibevaring fra start til toppen, som ligger i høyden $2R$:
+$$
+M\mathrm{g}h = M\mathrm{g}\cdot2R + \tfrac12\left(1 + \tfrac25\right)M\,\mathrm{g}R \quad\Rightarrow\quad h = 2R + 0.7R = \underline{\underline{2.7R}}
+$$
+En kloss som glir uten friksjon, klarer seg med $h = 2.5R$. Rotasjonen koster altså litt ekstra høyde.
+:::
+:::
+
+:::: {.oppgaver}
+
+::: {.oppgave tittel="Bowlingkule"}
+<!-- tillegg: Claude -->
+En bowlingkule (massiv kule) på $7.0\ \mathrm{kg}$ ruller uten å gli med farten $8.0\ \mathrm{m/s}$.
+
+a) Hvor stor er den totale kinetiske energien?
+
+b) Hvor stor andel av energien er rotasjonsenergi?
+
+::: {.fasit}
+a) $0.31\ \mathrm{kJ}$ · b) $2/7 \approx 29\ \%$
+:::
+:::
+
+::: {.oppgave tittel="Sylinder ned en bakke" variabler="h=0.5:3.0:0.1" avledet="v=sqrt(2*9.81*h/(1+0.5)); vgli=sqrt(2*9.81*h)"}
+<!-- tillegg: Claude -->
+En massiv sylinder slippes fra ro og ruller uten å gli ned en bakke med høydeforskjell {{h}} m. Hvor stor fart har den i bunnen? Hvor stor fart ville den hatt hvis den gled uten friksjon?
+
+::: {.fasit}
+Ruller: {{v|2}} m/s. Glir: {{vgli|2}} m/s.
+:::
+:::
+
+::: {.oppgave tittel="Jojo" niva="Middels"}
+<!-- tillegg: Claude -->
+En jojo er en massiv skive med radius $R = 3.0\ \mathrm{cm}$. Snora er viklet rundt en tynn aksel med radius $r = 0.50\ \mathrm{cm}$. Jojoen slippes fra ro og faller $0.80\ \mathrm{m}$ mens snora vikles av. Se bort fra massen til akselen.
+
+a) Vis at $E_K = \tfrac12 Mv^2\left(1 + \dfrac{R^2}{2r^2}\right)$, der $v$ er farten til massesenteret.
+
+b) Hvor stor fart har jojoen etter $0.80\ \mathrm{m}$?
+
+::: {.fasit}
+b) $0.91\ \mathrm{m/s}$
+:::
+:::
+
+::: {.oppgave tittel="Ring eller skive?" niva="Middels"}
+<!-- tillegg: Claude -->
+To hjul med samme masse og radius ruller uten å gli med samme fart. Det ene er en ring, det andre en massiv skive. Hvilket må du gjøre mest arbeid på for å stoppe, og hvor mye mer?
+
+::: {.fasit}
+Ringen, $4/3$ ganger så mye.
+:::
+:::
+
+::::
