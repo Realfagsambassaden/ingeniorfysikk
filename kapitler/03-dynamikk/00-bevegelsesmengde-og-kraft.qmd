@@ -1,0 +1,147 @@
+---
+title: "Bevegelsesmengde og kraft"
+tema: bevegelsesmengde
+undertema: kraftstot
+aliases: ["../05-bevegelsesmengde/01-bevegelsesmengde-og-kraftstot.html"]
+begreper: ["bevegelsesmengde", "bevegelsesmengden", "kraftstøt", "kraftstøtet", "impuls"]
+---
+
+<!-- video: kommer (videoer/ingeniorfysikk/05-01-bevegelsesmengde-og-kraftstot) -->
+![Video kommer](../../bilder/video-kommer.png){fig-alt="Video kommer"}
+
+<!-- tillegg: Claude: siden er flyttet til starten av dynamikken etter Bens ønske (3. des. 2026), som i TRES-fysikken: bevegelsesmengden er utgangspunktet for kraftbegrepet. -->
+
+Kinematikken beskriver *hvordan* ting beveger seg. Dynamikken spør *hvorfor* bevegelsen endrer seg. For å svare trenger vi først et mål på hvor mye bevegelse et legeme har. Så kan vi definere kraft som det som endrer denne bevegelsen.
+
+## Bevegelsesmengde
+
+Et tungt legeme i stor fart har «mye bevegelse»: en lastebil i $50\ \mathrm{km/h}$ er vanskeligere å stoppe enn en sykkel i samme fart, og en geværkule er farlig fordi farten er enorm, selv om massen er liten. Både masse og hastighet teller. Vi definerer derfor **bevegelsesmengden**:
+
+::: {.callout-note title="Definisjon: Bevegelsesmengde"}
+$$
+\vec p = m\vec v, \qquad [p] = \mathrm{kg\,m/s} = \mathrm{N\,s}
+$$
+Bevegelsesmengden er en vektor med samme retning som hastigheten.
+:::
+
+For et system av flere legemer er bevegelsesmengden summen $\vec P = \sum_i m_i\vec v_i$.
+
+::: {.eksempel}
+<!-- fra notatene -->
+**Eksempel: Båt.** En båt på $M = 4.00$ tonn har fart $3.5$ knop ($1\ \text{knop} = 1.852\ \mathrm{km/h} = 0.5144\ \mathrm{m/s}$) rett østover. Finn bevegelsesmengden til båten.
+
+::: {.losning}
+$v = 3.5\cdot0.5144\ \mathrm{m/s} = 1.80\ \mathrm{m/s}$, så $\vec p = m\vec v = 4.00\cdot10^3\ \mathrm{kg}\cdot1.80\ \mathrm{m/s}\ \hat x \approx 7.2\ \mathrm{kN\,s}\ \hat x$, altså $7.2\ \mathrm{kN\,s}$ østover.
+:::
+:::
+
+## Kraft er det som endrer bevegelsesmengden
+
+Et legeme endrer ikke bevegelsen sin av seg selv. En puck som glir på isen, fortsetter rett fram helt til den treffer noe: en kølle, vantet eller isen selv gjennom friksjon. Bevegelsen endres bare når legemet **vekselvirker** med et annet legeme. Denne vekselvirkningen kaller vi en **kraft**.
+
+Hvor sterk er kraften? Det naturlige målet er hvor raskt den endrer bevegelsesmengden. Et hardt slag med køllen endrer pucken mye på kort tid. Et forsiktig dytt endrer den lite. Summen av kreftene på legemet er derfor
+
+::: {.callout-note title="Definisjon: Kraft (Newtons 2. lov)"}
+$$
+\sum\vec F = \frac{\mathrm{d}\vec p}{\mathrm{d}t}
+$$
+Summen er over de *ytre* kreftene, altså krefter fra legemer utenfor det vi ser på.
+:::
+
+Er massen konstant, er $\mathrm{d}\vec p/\mathrm{d}t = m\,\mathrm{d}\vec v/\mathrm{d}t = m\vec a$, og vi får den kjente formen $\sum\vec F = m\vec a$. Derfor er enheten for kraft
+$$
+\mathrm{N} = \mathrm{kg\cdot\frac{m}{s^2}} = \frac{\mathrm{kg\,m/s}}{\mathrm{s}}
+$$
+altså bevegelsesmengde per tid. Formen med $\vec p$ er den mest generelle. Den gjelder også når massen endrer seg, som for en rakett som brenner drivstoff, eller et transportbånd som får sand drysset på seg.
+
+Fra dette får vi straks to av Newtons lover, som vi ser nærmere på under [Newtons lover](01-newtons-lover.qmd):
+
+- **Ingen kraftsum, ingen endring:** $\sum\vec F = \vec 0 \Rightarrow \vec p$ er konstant. Legemet fortsetter med samme hastighet (Newtons 1. lov).
+- **Vekselvirkning går begge veier:** Når køllen endrer bevegelsesmengden til pucken, endrer pucken bevegelsesmengden til køllen like mye motsatt vei. Kreftene er like store og motsatt rettet (Newtons 3. lov). Det er grunnen til at bevegelsesmengden er bevart i et lukket system, se [bevaring av bevegelsesmengde](06-bevaring-av-bevegelsesmengde.qmd).
+
+## Kraftstøt
+
+Ofte vet vi ikke nøyaktig hvordan kraften varierer, bare hvor lenge den virker. Da integrerer vi Newtons 2. lov over tiden kraften virker, og får **kraftstøtet** (impulsen):
+
+::: {.graa}
+$$
+\vec J = \int_{t_1}^{t_2}\sum\vec F\,\mathrm{d}t = \vec p_2 - \vec p_1 = \Delta\vec p
+$$
+:::
+
+Kraftstøtet er arealet under $F(t)$-grafen, og det er lik endringen i bevegelsesmengde. Deler vi på tiden, får vi **gjennomsnittskraften** $\bar F = J/\Delta t$.
+
+<!-- tillegg: Claude -->
+Dette forklarer kollisjonsputer og knærne du bøyer når du lander: samme $\Delta p$ fordelt over lengre tid gir mindre kraft.
+
+::: {.eksempel}
+<!-- tillegg: Claude -->
+**Eksempel: Fotballspark.** En fotball på $0.43\ \mathrm{kg}$ ligger i ro og sparkes slik at den får farten $25\ \mathrm{m/s}$. Foten er i kontakt med ballen i $8.0\ \mathrm{ms}$. Hvor stor er gjennomsnittskraften på ballen?
+
+::: {.losning}
+$$
+J = \Delta p = 0.43\ \mathrm{kg}\cdot25\ \mathrm{m/s} = 10.75\ \mathrm{N\,s}, \qquad \bar F = \frac{J}{\Delta t} = \frac{10.75\ \mathrm{N\,s}}{8.0\cdot10^{-3}\ \mathrm{s}} \approx \underline{\underline{1.3\ \mathrm{kN}}}
+$$
+Det tilsvarer tyngden av omtrent $140\ \mathrm{kg}$, men bare i noen få millisekunder.
+:::
+:::
+
+::: {.eksempel}
+<!-- fra notatene -->
+**Eksempel: Lastebåt.** To slepebåter drar i en lastebåt. Den ene drar med $\vec F_1 = [50\ \mathrm{kN/s^2}\cdot t^2,\ 0]$ fra $t = 0$ til $2.1\ \mathrm{s}$, den andre med $\vec F_2 = [0,\ -20\ \mathrm{kN/s^3}\cdot t^3]$ fra $t = 1.0\ \mathrm{s}$ til $3.0\ \mathrm{s}$.
+
+**a)** Finn det totale kraftstøtet på lastebåten.\
+**b)** Båten veier $80$ tonn. Hvor stor blir fartsendringen? Er det realistisk?
+
+::: {.losning}
+**a)** Kraftstøtet:
+$$
+\vec J = \left[\int_0^{2.1}50t^2\,\mathrm{d}t,\ -\int_{1.0}^{3.0}20t^3\,\mathrm{d}t\right]\mathrm{kN\,s} = \left[\tfrac{50}{3}(2.1)^3,\ -\tfrac{20}{4}(3^4 - 1^4)\right]\mathrm{kN\,s} \approx [0.15,\ -0.40]\ \mathrm{MN\,s}
+$$
+
+**b)** Fartsendringen er $|\Delta\vec v| = |\vec J|/m = 428.7\cdot10^3\ \mathrm{N\,s}/(80\cdot10^3\ \mathrm{kg}) \approx 5.4\ \mathrm{m/s}$. Realistisk? <!-- tillegg: Claude --> Neppe: vannmotstanden er ikke tatt med, og den er stor for en båt.
+:::
+:::
+
+:::: {.oppgaver}
+
+::: {.oppgave tittel="Lastebil og sykkel"}
+<!-- tillegg: Claude -->
+En lastebil på $12$ tonn kjører i $50\ \mathrm{km/h}$. Hvor fort må en syklist (sykkel og person til sammen $90\ \mathrm{kg}$) kjøre for å ha like stor bevegelsesmengde? Er det mulig?
+
+::: {.fasit}
+$1.9\cdot10^3\ \mathrm{m/s}$ (umulig)
+:::
+:::
+
+::: {.oppgave tittel="Gjennomsnittskraft i et slag" variabler="m=0.10:0.20:0.01 v=20:45:1 t=2:8:0.5" avledet="J=m*v; F=J/(t/1000)"}
+<!-- tillegg: Claude -->
+En ishockeypuck med masse {{m}} kg ligger i ro og blir slått slik at den får farten {{v}} m/s. Køllen er i kontakt med pucken i {{t}} ms.
+
+a) Hvor stort er kraftstøtet på pucken?
+
+b) Hvor stor er gjennomsnittskraften fra køllen?
+
+::: {.fasit}
+a) {{J|2}} N·s · b) {{F|2}} N
+:::
+:::
+
+::: {.oppgave tittel="Kraftstøt fra en fjær"}
+En fjærkraft $F = kx(t)$ med $k = 200\ \mathrm{N/m}$ virker på et legeme med posisjon $x(t) = \cos(\omega t)$ (i meter), der $\omega = 2\pi\ \mathrm{rad/s}$. Hvor stort er kraftstøtet fra $t_1 = 0$ til $t_2 = 0.25\ \mathrm{s}$?
+
+::: {.fasit}
+$32\ \mathrm{N\,s}$
+:::
+:::
+
+::: {.oppgave tittel="Sand på et transportbånd" niva="Utfordrende"}
+<!-- tillegg: Claude -->
+Sand drysses rett ned på et transportbånd som går med konstant fart $v = 2.0\ \mathrm{m/s}$. Det lander $\mu = 15\ \mathrm{kg/s}$ sand på båndet. Hvor stor vannrett kraft må motoren gi for å holde farten konstant? Hint: Bruk $\sum F = \mathrm{d}p/\mathrm{d}t$, der massen på båndet øker.
+
+::: {.fasit}
+$30\ \mathrm{N}$
+:::
+:::
+
+::::

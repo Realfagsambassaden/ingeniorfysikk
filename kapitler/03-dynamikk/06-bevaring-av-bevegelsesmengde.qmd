@@ -1,0 +1,125 @@
+---
+title: "Bevaring av bevegelsesmengde"
+tema: bevegelsesmengde
+undertema: kollisjoner
+begreper: ["bevaring av bevegelsesmengde", "lukket system", "indre krefter", "ytre krefter", "rekyl"]
+---
+
+<!-- video: kommer (videoer/ingeniorfysikk/03-06-bevaring-av-bevegelsesmengde) -->
+![Video kommer](../../bilder/video-kommer.png){fig-alt="Video kommer"}
+
+<!-- tillegg: Claude: bevaringsloven er flyttet hit fra siden om kollisjoner (3. des. 2026), som i TRES-fysikken. Den følger rett av Newtons 2. og 3. lov. Typene støt og energien i dem står på siden om støt. -->
+
+## Loven om bevaring av bevegelsesmengde
+
+<!-- fra notatene -->
+Se på et system av to legemer, A og B. Kreftene *mellom* dem kaller vi **indre krefter**. Etter Newtons 3. lov er de like store og motsatt rettet: $\vec F_{AB} = -\vec F_{BA}$. Bruker vi Newtons 2. lov på hvert legeme og legger sammen, får vi
+$$
+\frac{\mathrm{d}\vec p_A}{\mathrm{d}t} + \frac{\mathrm{d}\vec p_B}{\mathrm{d}t} = \underbrace{\vec F_{BA} + \vec F_{AB}}_{=\,\vec 0} + \sum\vec F_\text{ytre}
+\quad\Rightarrow\quad
+\frac{\mathrm{d}\vec P}{\mathrm{d}t} = \sum\vec F_\text{ytre}
+$$
+der $\vec P = \vec p_A + \vec p_B$ er den totale bevegelsesmengden. Det samme gjelder for et system av mange legemer: de indre kreftene kommer i par og nuller hverandre ut. De kan flytte bevegelsesmengde fra én del av systemet til en annen, men ikke endre summen.
+
+::: {.callout-note title="Bevaring av bevegelsesmengde"}
+Er summen av de ytre kreftene på et system null, er den totale bevegelsesmengden konstant:
+$$
+\sum\vec F_\text{ytre} = \vec 0 \quad\Rightarrow\quad \vec P_\text{før} = \vec P_\text{etter}
+$$
+:::
+
+Et slikt system kalles **lukket** (eller isolert). Hvilke krefter som er indre og ytre, avhenger av hvordan du velger systemet. Velg det slik at de kompliserte kreftene (i en kollisjon, en eksplosjon, et kast) blir indre.
+
+**Korte vekselvirkninger:** Et støt eller et kast varer svært kort, $\Delta t \to 0$. Da blir kraftstøtet fra de *ytre* kreftene (tyngde, friksjon) forsvinnende lite, mens de indre kreftene er enorme. $\Delta\vec P \approx \vec 0$ er da en svært god tilnærming, selv om det finnes ytre krefter.
+
+Bevegelsesmengden er en vektor, så loven gjelder i hver retning for seg. Er det ytre krefter bare loddrett (som tyngde og normalkraft), er bevegelsesmengden likevel bevart vannrett.
+
+::: {.eksempel}
+<!-- fra notatene -->
+**Eksempel: Astronaut og eple.** En astronaut ($m_A = 100\ \mathrm{kg}$) svever i ro og kaster et eple ($m_E = 200\ \mathrm{g}$) med $v_E = 10\ \mathrm{m/s}$. Hvor fort får astronauten?
+
+::: {.losning}
+Ingen ytre krefter, så $P_\text{før} = P_\text{etter}$:
+$$
+0 = m_Ev_E + m_Av_A \quad\Rightarrow\quad v_A = -\frac{m_E}{m_A}v_E = -\frac{0.200}{100}\cdot10\ \mathrm{m/s} = -0.02\ \mathrm{m/s}
+$$
+Astronauten glir sakte motsatt vei. Det er akkurat slik en **rakett** kan bevege seg i tomt rom: den skyter ut eksos bakover og får bevegelsesmengde framover.
+:::
+:::
+
+::: {.eksempel}
+<!-- fra notatene -->
+**Eksempel: Ball i vogn.** En ball ($m = 1.0\ \mathrm{kg}$) kastes med $v = 20\ \mathrm{m/s}$ inn i en vogn ($M = 10\ \mathrm{kg}$) som står i ro på et friksjonsfritt underlag. Ballen blir liggende i en pute i vogna. Hvor fort beveger vogna seg etterpå?
+
+::: {.losning}
+Systemet er ball og vogn. Ingen ytre krefter vannrett, så bevegelsesmengden er bevart vannrett:
+$$
+mv + M\cdot0 = (m + M)V \quad\Rightarrow\quad V = \frac{m}{m + M}v = \frac{1}{11}\cdot20\ \mathrm{m/s} \approx \underline{\underline{1.8\ \mathrm{m/s}}}
+$$
+Hvor mye energi som går tapt i puta, ser vi på under [støt](../05-bevegelsesmengde/02-bevaring-og-kollisjoner.qmd).
+:::
+:::
+
+::: {.eksempel}
+<!-- tillegg: Claude -->
+**Eksempel: Kollisjon i krysset.** En bil på $1200\ \mathrm{kg}$ kjører østover i $15\ \mathrm{m/s}$, og en bil på $1600\ \mathrm{kg}$ kjører nordover i $10\ \mathrm{m/s}$. De kolliderer og henger sammen. Finn farten og retningen rett etter støtet.
+
+::: {.losning}
+$x$-aksen mot øst og $y$-aksen mot nord. Bilene har felles hastighet $\vec V$ etterpå, og bevegelsesmengden er bevart i hver retning:
+$$
+x:\ 1200\cdot15 = 2800\,V_x \Rightarrow V_x = 6.43\ \mathrm{m/s}, \qquad y:\ 1600\cdot10 = 2800\,V_y \Rightarrow V_y = 5.71\ \mathrm{m/s}
+$$
+$$
+V = \sqrt{6.43^2 + 5.71^2}\ \mathrm{m/s} \approx \underline{\underline{8.6\ \mathrm{m/s}}}, \qquad \theta = \arctan\frac{5.71}{6.43} \approx \underline{\underline{42^\circ}}\ \text{nord for øst}
+$$
+Slike beregninger brukes når politiet rekonstruerer ulykker ut fra bremsespor.
+:::
+:::
+
+:::: {.oppgaver}
+
+::: {.oppgave tittel="Skøyteløpere og kasse"}
+To skøyteløpere med masse $M$ står i ro på friksjonsfri is. Løper A kaster en kasse med masse $m$ med vannrett fart $v_0$ til løper B, som tar imot og holder den.
+
+a) Hva blir farten $u_1$ til A?
+
+b) Hva blir farten $u_2$ til B med kassen?
+
+::: {.fasit}
+a) $u_1 = -\dfrac{m}{M}v_0$ · b) $u_2 = \dfrac{m}{M + m}v_0$
+:::
+:::
+
+::: {.oppgave tittel="Kanon på skinner" variabler="M=800:2000:100 m=5:20:1 v=200:500:10" avledet="V=m*v/M"}
+<!-- tillegg: Claude -->
+En kanon med masse {{M}} kg står på skinner uten friksjon. Den skyter en kule med masse {{m}} kg vannrett med farten {{v}} m/s. Hvor stor rekylfart får kanonen?
+
+::: {.fasit}
+{{V|2}} m/s (motsatt vei av kula)
+:::
+:::
+
+::: {.oppgave tittel="Rekyl og rikosjett" niva="Utfordrende"}
+Et gevær med masse $M = 2.0\ \mathrm{kg}$ ligger på et vannrett underlag. En kule med $m = 10\ \mathrm{g}$ skytes ut med $v_0 = 700\ \mathrm{m/s}$.
+
+a) Hvor stor rekylfart får geværet?
+
+b) Kula treffer en betongvegg og spretter rett tilbake med samme fart. Hva er kraften fra veggen, hvis den er konstant og kontakttiden er $\tau = 10\ \mathrm{ms}$?
+
+c) En mer realistisk modell er $F(t) = F_\text{maks}\,\mathrm{e}^{-(t/\tau)^2}$. Finn $F_\text{maks}$ med $\tau = 10\ \mathrm{ms}$. Hint: $\int_{-\infty}^{\infty}\mathrm{e}^{-ax^2}\,\mathrm{d}x = \sqrt{\pi/a}$.
+
+::: {.fasit}
+a) $-3.5\ \mathrm{m/s}$ · b) $1.4\ \mathrm{kN}$ · c) $0.79\ \mathrm{kN}$
+:::
+:::
+
+::: {.oppgave tittel="Eksplosjon i tre deler" niva="Utfordrende"}
+<!-- tillegg: Claude -->
+Et skall i ro eksploderer i tre like store deler. Den ene går østover med $30\ \mathrm{m/s}$, den andre nordover med $40\ \mathrm{m/s}$. Finn størrelsen og retningen på hastigheten til den tredje delen.
+
+::: {.fasit}
+$50\ \mathrm{m/s}$, $53^\circ$ sør for vest
+:::
+:::
+
+::::

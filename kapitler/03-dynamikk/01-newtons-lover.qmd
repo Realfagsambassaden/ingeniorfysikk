@@ -9,6 +9,9 @@ begreper: ["Newtons 1. lov", "Newtons første lov", "Newtons 2. lov", "Newtons a
 
 ## Hva er en kraft?
 
+<!-- tillegg: Claude: knyttet til bevegelsesmengden (3. des. 2026), som i TRES-fysikken -->
+Under [bevegelsesmengde og kraft](00-bevegelsesmengde-og-kraft.qmd) så vi at bevegelsen til et legeme bare endres når det vekselvirker med noe annet, og at kraften er hvor raskt bevegelsesmengden endres. Her ser vi nærmere på hva krefter er, og hvilke regler de følger.
+
 <!-- fra notatene -->
 En **kraft** er en *vekselvirkning mellom to legemer*. Det betyr at krefter alltid opptrer i par: står du på gulvet, dytter gulvet opp på deg med en normalkraft $\vec N$, og du dytter ned på gulvet med en like stor kraft $\vec N'$. Kraft og motkraft virker på **hvert sitt legeme**.
 
@@ -39,12 +42,12 @@ Fordi kraft er en vektor, kan vi **dekomponere** den, og vi kan **legge sammen**
 ## Newtons lover
 
 ::: {.kort}
-- **1. lov: treghet** $\displaystyle\sum\vec F = \vec 0 \;\Rightarrow\; \vec v = \text{konstant}$. Uten kraftsum fortsetter legemet med samme hastighet.
-- **2. lov: akselerasjon** $\displaystyle\sum\vec F = m\vec a$, der summen er over de *ytre* kreftene på legemet.
+- **1. lov: treghet** $\displaystyle\sum\vec F = \vec 0 \;\Rightarrow\; \vec p = m\vec v = \text{konstant}$. Uten kraftsum fortsetter legemet med samme hastighet.
+- **2. lov: endring av bevegelse** $\displaystyle\sum\vec F = \frac{\mathrm{d}\vec p}{\mathrm{d}t}$, som for konstant masse blir $\sum\vec F = m\vec a$. Summen er over de *ytre* kreftene på legemet.
 - **3. lov: kraft og motkraft** $\vec F' = -\vec F$. Kraft og motkraft virker **alltid på to forskjellige legemer**.
 :::
 
-De to første lovene sier hvordan kraft og bevegelse henger sammen. Den tredje sier at krefter er vekselvirkninger.
+De to første lovene sier hvordan kraft og bevegelse henger sammen. Den tredje sier at krefter er vekselvirkninger. Sammen gir 2. og 3. lov at bevegelsesmengden i et lukket system er bevart, se [bevaring av bevegelsesmengde](06-bevaring-av-bevegelsesmengde.qmd).
 
 <!-- tillegg: Claude -->
 ::: {.callout-note title="Treghet er ikke det samme som stillstand"}

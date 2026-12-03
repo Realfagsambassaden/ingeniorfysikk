@@ -9,5 +9,6 @@ Det viktigste, kort:
 - Hver side har `title`, `tema` og `undertema` øverst (se `tema.yml` i plattformen). Si «tema», ikke «emne» («emne» betyr institusjonens emne, f.eks. IFYA1000). Nivået settes for hele læreboka i plattformens `fag.yml`.
 - **Begreper** (se `Plattform/AGENTS.md` §0): dette repoet er en **lærebok** (i koden «fag»). En **løype** er en lesevei for et emne, og et **kurs** er en undervisers semesteropplegg i studieappen. Ordet «fag» brukes bare i vanlig betydning.
 - **Skriv kursnøytralt:** aldri «i dette faget», «i denne læreboka», «i kurset», «i pensum», «i kompendiet» eller «i forrige kapittel» på en innholdsside. Vis heller til nivå («På forkursnivå …», «På ingeniørnivå …»).
+- **Bevegelsesmengde er starten på kraftbegrepet** (Bens beslutning 3. des. 2026), som i TRES-fysikken (`fysikk-forkurs`, kap. 4), men mer avansert: dynamikken åpner med $\vec p = m\vec v$ og kraft som endring av bevegelsesmengde, $\sum\vec F = \mathrm{d}\vec p/\mathrm{d}t$ (med $m\vec a$ som spesialtilfelle), og bevaringsloven utledes fra Newtons 2. og 3. lov i samme kapittel. Typer støt og energien i dem kommer etter arbeid og energi.
 - Bare lærerens egne videoer (DrNormann). Mangler video: plassholder `<!-- video: kommer (videoer/<side-id>) -->`.
 - KI-skrevet stoff merkes `<!-- tillegg: Claude -->`.

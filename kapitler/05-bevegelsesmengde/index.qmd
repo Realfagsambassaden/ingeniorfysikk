@@ -1,15 +1,14 @@
 ---
-title: "Bevegelsesmengde og kollisjoner"
+title: "Støt og massesenter"
 tegning: hockey
 del: "Mekanikk"
 ---
 
 <!-- fra notatene -->
-Når to ting kolliderer, er kreftene mellom dem ofte enorme og kortvarige, og vanskelige å beskrive. Likevel kan vi si nøyaktig hvordan de beveger seg etterpå, takket være **bevegelsesmengden** og loven om at den er bevart.
+Når to ting kolliderer, er kreftene mellom dem ofte enorme og kortvarige, og vanskelige å beskrive. Likevel kan vi si nøyaktig hvordan de beveger seg etterpå, takket være loven om at bevegelsesmengden er bevart (se [bevaring av bevegelsesmengde](../03-dynamikk/06-bevaring-av-bevegelsesmengde.qmd)) og det vi vet om energi.
 
 ::: {.kort}
-- **[Bevegelsesmengde og kraftstøt](01-bevegelsesmengde-og-kraftstot.qmd)** Newtons 2. lov skrevet med $\vec p$, og hva et kortvarig støt gjør.
-- **[Bevaring og kollisjoner](02-bevaring-og-kollisjoner.qmd)** Elastiske og uelastiske støt, i én og to dimensjoner.
+- **[Støt](02-bevaring-og-kollisjoner.qmd)** Elastiske og uelastiske støt, i én og to dimensjoner, og kraftstøtet i et støt.
 - **[Massesenter](03-massesenter.qmd)** Punktet som beveger seg som om all massen og alle de ytre kreftene var samlet der.
 :::
 
