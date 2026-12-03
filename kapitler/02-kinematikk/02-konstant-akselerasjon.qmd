@@ -66,6 +66,47 @@ Den tredje likningen har en fin tolkning som vi kommer tilbake til under *arbeid
 
 {{< video https://www.youtube.com/watch?v=WxmJxCtOBOM >}}
 
+## Fritt fall: $a = \mathrm{g}$
+
+<!-- tillegg: Claude: egen del om fritt fall (3. des. 2026), etter Bens ønske -->
+Det viktigste eksempelet på konstant akselerasjon er **fritt fall**: et legeme som bare påvirkes av tyngden, uten luftmotstand. Målinger viser at alle legemer da faller med den samme akselerasjonen nær jordoverflaten:
+
+::: {.graa}
+$$
+a = \mathrm{g} = 9.81\ \mathrm{m/s^2}, \quad\text{rettet loddrett nedover}
+$$
+:::
+
+Det gjelder like mye for en blykule som for en fjær. At fjæra faller saktere i lufta, skyldes luftmotstand. I et vakuumrør, eller på månen der det ikke er luft, lander en hammer og en fjær samtidig. Hvorfor det er slik, forklarer dynamikken: tyngden er proporsjonal med massen, $G = m\mathrm{g}$ (se [Newtons lover](../03-dynamikk/01-newtons-lover.qmd)).
+
+Fritt fall gjelder også på vei *opp*: en ball som kastes rett opp, har akselerasjonen $\mathrm{g}$ nedover hele tiden, også i toppunktet, der farten er null et øyeblikk.
+
+::: {.eksempel}
+<!-- tillegg: Claude -->
+**Eksempel: Stein fra en bru.** En stein slippes fra en bru, $20\ \mathrm{m}$ over vannet. Hvor lang tid tar fallet, og hvor stor fart har steinen når den treffer vannet? Se bort fra luftmotstand.
+
+::: {.losning}
+Vi velger positiv retning **nedover**, så $a = \mathrm{g}$, $v_0 = 0$ og $s = 20\ \mathrm{m}$. Fra $s = \tfrac12\mathrm{g}t^2$:
+$$
+t = \sqrt{\frac{2s}{\mathrm{g}}} = \sqrt{\frac{2\cdot20\ \mathrm{m}}{9.81\ \mathrm{m/s^2}}} \approx \underline{\underline{2.0\ \mathrm{s}}}, \qquad v = \mathrm{g}t = \sqrt{2\mathrm{g}s} \approx \underline{\underline{20\ \mathrm{m/s}}}
+$$
+Det er ca. $71\ \mathrm{km/h}$. Massen til steinen spiller ingen rolle.
+:::
+:::
+
+::: {.eksempel}
+<!-- tillegg: Claude -->
+**Eksempel: Ball rett opp.** En ball kastes rett opp med farten $15\ \mathrm{m/s}$. Hvor høyt kommer den, og hvor lang tid tar det før den er tilbake i hånda?
+
+::: {.losning}
+Positiv retning **oppover**, så $a = -\mathrm{g}$. I toppunktet er $v = 0$. Fra $2as = v^2 - v_0^2$:
+$$
+s_\text{maks} = \frac{v_0^2}{2\mathrm{g}} = \frac{(15\ \mathrm{m/s})^2}{2\cdot9.81\ \mathrm{m/s^2}} \approx \underline{\underline{11\ \mathrm{m}}}
+$$
+Tiden til toppen er $t = v_0/\mathrm{g} \approx 1.5\ \mathrm{s}$. Bevegelsen ned er speilbildet av bevegelsen opp, så ballen er tilbake etter $2v_0/\mathrm{g} \approx \underline{\underline{3.1\ \mathrm{s}}}$, med farten $15\ \mathrm{m/s}$ nedover.
+:::
+:::
+
 ::: {.callout-important title="Velg positiv retning – og hold deg til den"}
 Bestem deg for hvilken retning som er positiv, og gi alle størrelser riktig fortegn ut fra det. Velger du *oppover* som positiv, er tyngdeakselerasjonen $a = -\mathrm{g} = -9.81\ \mathrm{m/s^2}$.
 :::
