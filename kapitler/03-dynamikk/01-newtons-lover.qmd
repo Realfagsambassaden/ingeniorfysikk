@@ -91,6 +91,15 @@ m = \frac{G}{\mathrm{g}}
 $$
 Forholdet mellom tyngde og masse er altså det samme for alle legemer: $G/m = \mathrm{g} = 9.81\ \mathrm{m/s^2}$.
 
+<!-- tillegg: Claude: koblingen til gravitasjonsloven (3. des. 2026), etter Bens ønske -->
+::: {.callout-note title="Hvor kommer g fra?"}
+Tyngden er gravitasjonskraften fra jorda. Etter [Newtons gravitasjonslov](../07-gravitasjon/01-gravitasjonsloven.qmd) trekker jorda (masse $M_\text{J}$, radius $R_\text{J}$) på et legeme med masse $m$ ved overflaten med kraften
+$$
+G = \mathrm{G}\frac{M_\text{J}m}{R_\text{J}^2} = m\cdot\underbrace{\mathrm{G}\frac{M_\text{J}}{R_\text{J}^2}}_{\mathrm{g}}
+$$
+der $\mathrm{G} = 6.674\cdot10^{-11}\ \mathrm{N\,m^2/kg^2}$ er gravitasjonskonstanten (ikke å forveksle med tyngden $G$). Med $M_\text{J} = 5.97\cdot10^{24}\ \mathrm{kg}$ og $R_\text{J} = 6.37\cdot10^{6}\ \mathrm{m}$ blir $\mathrm{g} \approx 9.8\ \mathrm{m/s^2}$. Derfor er tyngden proporsjonal med massen, og derfor faller alt like fort i vakuum. Formelen $G = m\mathrm{g}$ med konstant $\mathrm{g}$ gjelder nær jordoverflaten. Høyere opp blir $\mathrm{g}$ mindre: i $400\ \mathrm{km}$ høyde, der romstasjonen går, er den ca. $8.7\ \mathrm{m/s^2}$.
+:::
+
 **Fritt fall** betyr at legemet *bare* påvirkes av tyngdekraften. Da er akselerasjonen $a = \mathrm{g}$, konstant nær jordoverflaten og **uavhengig av massen**.
 
 {{< video https://www.youtube.com/watch?v=Co4H1ipYS9s >}}
