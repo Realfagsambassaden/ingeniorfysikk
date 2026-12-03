@@ -145,6 +145,35 @@ Sjekk enheten: $\frac{\mathrm{m^2/s^2}}{\mathrm{m}} = \mathrm{m/s^2}$. ✓ (De t
 :::
 :::
 
+## Når akselerasjonen ikke er konstant
+
+<!-- tillegg: Claude: egen del (3. des. 2026), etter Bens ønske om et eksempel der akselerasjonen ikke er konstant -->
+De fire bevegelseslikningene gjelder **bare** når akselerasjonen er konstant, for de er utledet med $a$ som en konstant. Varierer akselerasjonen, må vi gå tilbake til definisjonene og integrere (se [posisjon, hastighet og akselerasjon](01-posisjon-fart-akselerasjon.qmd)):
+$$
+v(t) = v_0 + \int_0^t a(t')\,\mathrm{d}t', \qquad s(t) = \int_0^t v(t')\,\mathrm{d}t'
+$$
+
+::: {.eksempel}
+<!-- tillegg: Claude -->
+**Eksempel: Elbil som akselererer.** En elbil starter fra ro. Motoren gir størst akselerasjon i starten, og akselerasjonen avtar jevnt: $a(t) = a_0\left(1 - \dfrac{t}{T}\right)$ med $a_0 = 6.0\ \mathrm{m/s^2}$ og $T = 8.0\ \mathrm{s}$, til akselerasjonen er null.
+
+**a)** Finn farten og strekningen etter $T = 8.0\ \mathrm{s}$.\
+**b)** Gjennomsnittsakselerasjonen er $3.0\ \mathrm{m/s^2}$. Hva får du hvis du (feilaktig) bruker $s = \tfrac12 at^2$ med den?
+
+::: {.losning}
+**a)** Vi integrerer to ganger, med $v_0 = 0$ og $s_0 = 0$:
+$$
+v(t) = \int_0^t a_0\left(1 - \frac{t'}{T}\right)\mathrm{d}t' = a_0\left(t - \frac{t^2}{2T}\right), \qquad s(t) = \int_0^t v(t')\,\mathrm{d}t' = a_0\left(\frac{t^2}{2} - \frac{t^3}{6T}\right)
+$$
+Ved $t = T$:
+$$
+v(T) = \frac{a_0T}{2} = \underline{\underline{24\ \mathrm{m/s}}}, \qquad s(T) = \frac{a_0T^2}{3} = \frac{6.0\cdot8.0^2}{3}\ \mathrm{m} = \underline{\underline{128\ \mathrm{m}}}
+$$
+
+**b)** Med konstant $a = 3.0\ \mathrm{m/s^2}$ ville vi fått $s = \tfrac12\cdot3.0\cdot8.0^2\ \mathrm{m} = 96\ \mathrm{m}$. Farten blir riktig (den avhenger bare av gjennomsnittsakselerasjonen), men strekningen blir for kort. Bilen får mesteparten av farten tidlig, og kjører derfor lenger enn om akselerasjonen var jevnt fordelt.
+:::
+:::
+
 ## Strategi
 
 ::: {.steg}
@@ -213,6 +242,44 @@ Kenny mister en appelsin utfor kanten på Preikestolen. Den faller rett ned fra 
 
 ::: {.fasit}
 $0.782\ \mathrm{s}$
+:::
+:::
+
+
+::: {.oppgave tittel="Fritt fall fra et tårn" variabler="h=10:80:1" avledet="t=sqrt(2*h/9.81); v=sqrt(2*9.81*h)"}
+<!-- tillegg: Claude -->
+En stein slippes fra toppen av et tårn som er {{h}} m høyt. Se bort fra luftmotstand.
+
+a) Hvor lang tid bruker steinen ned?
+
+b) Hvor stor fart har den når den treffer bakken?
+
+::: {.fasit}
+a) {{t|2}} s · b) {{v|2}} m/s
+:::
+:::
+
+::: {.oppgave tittel="Rakett med økende akselerasjon" variabler="k=1.0:4.0:0.5 t=2:10:1" avledet="v=k*t^2/2; s=k*t^3/6"}
+<!-- tillegg: Claude -->
+En modellrakett starter fra ro og får en akselerasjon som øker jevnt med tiden, $a(t) = kt$, der $k =$ {{k}} m/s³. Se bort fra tyngden. Finn farten og strekningen etter {{t}} s. Kan du bruke bevegelseslikningene for konstant akselerasjon her?
+
+::: {.fasit}
+$v = \tfrac12 kt^2 =$ {{v|2}} m/s, $s = \tfrac16 kt^3 =$ {{s|2}} m. Nei, akselerasjonen er ikke konstant, så vi må integrere.
+:::
+:::
+
+::: {.oppgave tittel="Akselerasjon som dør ut" niva="Middels"}
+<!-- tillegg: Claude -->
+En bil starter fra ro med akselerasjonen $a(t) = a_0\mathrm{e}^{-t/\tau}$, der $a_0 = 3.0\ \mathrm{m/s^2}$ og $\tau = 4.0\ \mathrm{s}$.
+
+a) Finn $v(t)$. Hvilken fart nærmer bilen seg når $t$ blir stor?
+
+b) Hvor stor er farten etter $4.0\ \mathrm{s}$ og etter $8.0\ \mathrm{s}$?
+
+c) Finn strekningen bilen har kjørt etter $8.0\ \mathrm{s}$.
+
+::: {.fasit}
+a) $v(t) = a_0\tau\left(1 - \mathrm{e}^{-t/\tau}\right) \to 12\ \mathrm{m/s}$ · b) $7.6\ \mathrm{m/s}$ og $10\ \mathrm{m/s}$ · c) $54\ \mathrm{m}$
 :::
 :::
 
